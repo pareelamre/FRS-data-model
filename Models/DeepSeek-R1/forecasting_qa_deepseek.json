@@ -1,0 +1,496 @@
+[
+    {
+        "id": 1,
+        "question": "Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",
+        "prediction": {
+            "answer": "Yes (probable)",
+            "confidence": 0.7,
+            "timeframe": "March 28 – April 3, 2024",
+            "uncertainty_sources": ["2024 winter/spring temperatures", "unpredictable rainfall"]
+        },
+        "rationale": {
+            "historical_data": {
+            "avg_full_bloom_date": "March 28–31 (2013–2023)",
+            "earliest_recent_bloom": "March 14 (2023)",
+            "latest_recent_bloom": "April 11 (2014)"
+            },
+            "model_limitations": {
+            "training_cutoff": "December 2023",
+            "lack_of_2024_weather_data": true
+            }
+        },
+        "recommendations": [
+            "Monitor JMC forecasts starting March 1, 2024",
+            "Use temperature anomaly data for 2024 (when available)"
+        ]
+
+    },
+    {
+        "id": 2,
+        "question": "Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, shareholder meeting?",
+        "prediction": {
+        "answer": "Uncertain",
+        "confidence": 0.6,
+        "context": "Proxy contest between Disney and activist investors (e.g., Nelson Peltz's Trian Partners)"
+    },
+    "rationale": {
+        "historical_precedent": {
+        "disney_board_history": "Disney's board rarely faces successful external challenges; last major proxy fight was in 2004",
+        "activist_success_rate": "Activist investors win ~30% of board seats in contested votes"
+        },
+        "2024_proxy_battle": {
+        "activist_demands": "Trian Partners sought board seats (as of early 2024) to influence strategy",
+        "disney_response": "Disney board opposed nominations, citing progress in turnaround plans"
+        },
+        "key_factors": {
+        "shareholder_sentiment": "Depends on investor views of CEO Bob Iger's performance and streaming profitability",
+        "voting_mechanics": "Major institutional investors (e.g., Vanguard, BlackRock) often side with management"
+        },
+        "limitations": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_developments": "Cannot analyze final shareholder votes or late-breaking negotiations"
+        }
+    },
+    "recommendation": "Review SEC filings (DEFR14A) and ISS voting recommendations for April 3 meeting specifics"
+    },
+    {
+        "id": 3,
+        "question": "Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 2024?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "historical_patterns": {
+            "recent_confrontations": "Multiple incidents occurred in 2023 near Second Thomas Shoal and Ayungin Reef",
+            "frequency": "Clashes typically occur during Philippine resupply missions to BRP Sierra Madre (every 1-3 months)"
+            },
+            "geopolitical_drivers": {
+            "territorial_claims": "China asserts sovereignty over most of the South China Sea; Philippines rejects this under UNCLOS",
+            "resource_competition": "Disputes over fishing rights and energy exploration"
+            },
+            "operational_factors": {
+            "military_presence": "China's coast guard and maritime militia maintain constant patrols",
+            "philippine_activity": "Regular rotation/resupply missions to disputed outposts"
+            },
+            "mitigating_factors": {
+            "diplomatic_efforts": "Ongoing ASEAN-China negotiations on Code of Conduct (progress uncertain)",
+            "u.s._involvement": "U.S.-Philippine mutual defense treaty may deter escalation"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "real_time_intel": "Cannot account for post-2023 developments or classified military movements"
+            }
+        },
+        "caveats": [
+            "Weather conditions (monsoon season) could delay resupply missions",
+            "Political leadership decisions in Manila/Beijing may prioritize de-escalation"
+        ],
+        "recommendation": "Monitor reports from Philippine Coast Guard and China's Ministry of National Defense for updates"
+
+    },
+    {
+        "id": 4,
+        "question": "Will Oppenheimerwin the most Oscar awards?",
+        "prediction": {
+            "answer": "Likely",
+            "confidence": 0.8,
+            "context": "Prediction based on pre-Oscar buzz and awards season momentum as of December 2023"
+        },
+        "rationale": {
+            "critical_reception": {
+            "acclaim": "Oppenheimer received widespread critical praise for its direction, acting (Cillian Murphy), cinematography, and score",
+            "awards_momentum": "Won multiple Golden Globes, BAFTAs, and Critics' Choice Awards prior to the Oscars"
+            },
+            "competition": {
+            "strong_contenders": "Films like *Killers of the Flower Moon* and *Poor Things* posed competition in key categories",
+            "category_spread": "Oppenheimer was nominated in 13 categories, giving it broad potential"
+            },
+            "historical_trends": {
+            "biopic_success": "Historical dramas often perform well at the Oscars",
+            "nolan_factor": "Christopher Nolan had never won Best Director previously, creating narrative momentum"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_events": "Actual Oscar results (March 10, 2024) occurred after knowledge cutoff"
+            }
+        },
+        "note": "For verified results, check the official 96th Academy Awards winners list. This prediction reflects pre-Oscar analysis."
+
+    },
+    {
+        "id": 5,
+        "question": "Will Sir Lindsay Hoyle remain speaker of the House of Commons until March 1st 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.75,
+            "context": "Prediction based on stability of the Speaker role and pre-2024 political dynamics"
+        },
+        "rationale": {
+            "historical_stability": {
+            "speaker_tenure": "Speakers typically serve full parliamentary terms unless resigning or facing rare no-confidence motions",
+            "hoyle_tenure": "Sir Lindsay Hoyle elected in 2019; no major scandals or challenges reported as of December 2023"
+            },
+            "political_factors": {
+            "crossbench_support": "Speakers traditionally retain cross-party support by maintaining neutrality",
+            "recent_controversies": "Limited public disputes impacting Hoyle's position pre-2024"
+            },
+            "procedural_considerations": {
+            "removal_process": "Requires a majority vote in Commons, historically uncommon for sitting Speakers",
+            "election_timing": "Next general election expected in 2024, but Speaker often retains role until then"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_events": "Cannot account for unforeseen developments (e.g., health issues, scandals) between Jan-Mar 2024"
+            }
+        },
+        "key_risks": [
+            "Unexpected no-confidence motion",
+            "Health-related resignation",
+            "Major political upheaval impacting parliamentary norms"
+        ],
+        "recommendation": "Verify with UK parliamentary records or news updates post-March 1, 2024, for confirmation"
+
+    },
+    {
+        "id": 6,
+        "question": "Will President Biden issue an executive order on immigration before the State of the Union on March 7, 2024?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "political_strategy": {
+            "state_of_the_union_timing": "Presidents often use executive actions ahead of major speeches to signal priorities",
+            "election_year_dynamics": "Immigration is a key voter concern in 2024, incentivizing visible action"
+            },
+            "historical_precedent": {
+            "biden_immigration_actions": "Biden has used executive orders to reverse Trump-era policies (e.g., Remain in Mexico)",
+            "congressional_stalemate": "Legislative gridlock on immigration increases reliance on executive authority"
+            },
+            "legislative_context": {
+            "border_security_negotiations": "As of December 2023, bipartisan Senate talks on border policy were ongoing",
+            "executive_action_urgency": "Failure of congressional deals could prompt unilateral measures"
+            },
+            "uncertainty_factors": {
+            "legal_risks": "Executive orders may face court challenges (e.g., Texas v. Biden precedents)",
+            "diplomatic_considerations": "Cross-border relations with Mexico could influence timing"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_developments": "Cannot account for late-stage negotiations or sudden policy shifts in early 2024"
+            }
+        },
+        "recommendation": "Monitor White House announcements and immigration policy think tanks (e.g., MPI) for updates"
+    },
+    {
+        "id": 7,
+        "question": "Will Nvidia be in the top four companies by market capitalization on March 29, 2024?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.55
+        },
+        "rationale": {
+            "market_trends": {
+            "nvidia_growth": "Nvidia's market cap surged in 2023 due to AI chip demand, reaching ~$1.2T by late 2023",
+            "top_4_as_of_2023": "Apple ($2.8T), Microsoft ($2.7T), Saudi Aramco ($2.1T), Alphabet ($1.7T)"
+            },
+            "key_drivers": {
+            "ai_boom": "Dominance in AI/data center GPUs (80%+ market share) drives revenue growth",
+            "new_product_cycles": "H200 and B100 GPU launches in 2024 could boost financials"
+            },
+            "competitive_risks": {
+            "market_volatility": "Tech valuations sensitive to interest rates and macroeconomic conditions",
+            "competition": "AMD, Intel, and custom AI chips (e.g., Google TPUs) may erode margins"
+            },
+            "hurdles_to_top_4": {
+            "required_growth": "Needs ~40-50% market cap increase to surpass Alphabet/Saudi Aramco (assuming flat growth for incumbents)",
+            "incumbent_stability": "Apple/Microsoft have diversified revenue streams; Saudi Aramco benefits from oil prices"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_events": "Cannot analyze 2024 earnings, geopolitics (e.g., Taiwan tensions), or market shocks"
+            }
+        },
+        "recommendation": "Track quarterly earnings (Feb 21, 2024), AI spending trends, and competitor product roadmaps"
+    },
+    {
+        "id": 8,
+        "question": "Will India enact a law expanding the Minimum Support Price for crops before April 1, 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "political_context": {
+            "election_year_dynamics": "India's general elections are likely in April-May 2024; contentious MSP legislation may be delayed to avoid polarizing voters",
+            "farmer_protests": "Ongoing demands from farmer unions for MSP legalization, but government has historically resisted due to fiscal and logistical concerns"
+            },
+            "policy_considerations": {
+            "fiscal_impact": "Expanding MSP to all 23 crops (as demanded) could strain government finances and disrupt markets",
+            "existing_measures": "Current MSP system covers 23 crops, but procurement is largely limited to rice and wheat"
+            },
+            "legislative_status": {
+            "committee_review": "A government panel was formed in 2022 to explore MSP reforms, but no concrete proposal was finalized by December 2023",
+            "budgetary_signals": "No explicit allocation for expanded MSP in the 2023-24 interim budget (Feb 2024)"
+            },
+            "key_risks": {
+            "pre-election_announcements": "Possible last-minute populist measures to appease farmers ahead of elections",
+            "judicial_intervention": "Supreme Court could pressure the government to address MSP demands"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "real_time_developments": "Cannot account for post-2023 negotiations or sudden policy shifts"
+            }
+        },
+        "recommendation": [
+            "Monitor announcements from the Ministry of Agriculture and Farmers' Welfare",
+            "Track farmer union protests and government responses in early 2024",
+            "Review the full Union Budget post-elections for MSP-related allocations"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Will Israel expand its ground invasion to the city of Rafah on or before the first day of Ramadan (before March 12, 2024)?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.6
+        },
+        "rationale": {
+            "geopolitical_context": {
+            "military_objectives": "Israel has stated goals to dismantle Hamas’s infrastructure, which may include operations in Rafah—a key Hamas stronghold and logistical hub near the Egypt-Gaza border",
+            "international_pressure": "U.S. and regional allies have urged caution due to Rafah’s dense civilian population (~1.4 million displaced Palestinians)"
+            },
+            "operational_factors": {
+            "tactical_necessity": "Rafah’s tunnels and alleged Hamas leadership presence could drive Israeli military calculus",
+            "urban_warfare_risks": "High risk of civilian casualties complicates large-scale ground operations"
+            },
+            "political_timing": {
+            "ramadan_sensitivities": "Escalation during Ramadan (March 12–April 9) risks broader regional unrest and diplomatic backlash",
+            "domestic_pressure": "Netanyahu’s government faces demands from hardline factions to pursue decisive military action"
+            },
+            "humanitarian_considerations": {
+            "aid_access": "Rafah is a critical entry point for humanitarian aid; invasion could disrupt supply routes",
+            "evacuation_plans": "Israel proposed relocating civilians to “humanitarian zones,” but feasibility is disputed"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "real_time_intelligence": "Post-2023 developments (e.g., hostage deals, ceasefire talks) could alter trajectory"
+            }
+        },
+        "recommendation": [
+            "Monitor IDF announcements and U.S.-Israel diplomatic communications",
+            "Track UN Security Council resolutions and regional actor statements (e.g., Egypt, Qatar)"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Before April 1 2024, will the Supreme Court agree to hear an appeal from Donald Trump on the question of presidential immunity?",
+        "prediction": {
+            "answer": "Likely",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "legal_context": {
+            "trump_appeals": "Trump has consistently raised presidential immunity defenses in federal cases (e.g., Jan. 6 prosecution), necessitating Supreme Court clarification",
+            "split_circuit_risk": "Lower courts have ruled against Trump’s immunity claims, raising urgency for SCOTUS to resolve the constitutional question"
+            },
+            "procedural_factors": {
+            "cert_timeline": "Trump’s team filed immunity appeals by December 2023; SCOTUS typically takes 2-4 months to grant/deny cert in high-profile cases",
+            "expedited_review": "SCOTUS may fast-track the case due to its implications for the 2024 election and ongoing federal trials"
+            },
+            "historical_precedent": {
+            "nixon_v_fitzgerald": "SCOTUS has ruled on presidential immunity before (1982), but Trump’s post-office prosecution is unprecedented",
+            "bush_v_gore_parallel": "SCOTUS intervened swiftly in 2000 election cases, suggesting willingness to prioritize politically urgent matters"
+            },
+            "political_sensitivity": {
+            "court_composition": "Conservative 6-3 majority, but justices often avoid overt partisan perceptions in constitutional rulings",
+            "election_impact": "Delaying a ruling could affect trial timelines and 2024 election dynamics"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_developments": "Cannot analyze filings or court orders after 2023 (e.g., Feb-March 2024 motions)"
+            }
+        },
+        "recommendation": [
+            "Monitor SCOTUS orders list (released Mondays) for cert grants",
+            "Review Trump’s D.C. Circuit filings and DOJ responses for case-specific arguments"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Will the submarine cables running through the Red Sea be damaged by a hostile actor before the 15th of March?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "geopolitical_risks": {
+            "regional_tensions": "The Red Sea is a hotspot for conflicts involving Houthi rebels, Saudi-led coalitions, and maritime disputes, increasing risks to critical infrastructure",
+            "target_value": "Submarine cables (e.g., SEA-ME-WE, EIG) carry ~95% of global data traffic, making them high-impact targets"
+            },
+            "historical_precedent": {
+            "past_incidents": "Cables near Yemen were cut in 2020 (blamed on fishing trawlers, not hostile actors), but deliberate sabotage remains rare",
+            "proxy_conflict_risk": "Non-state actors (e.g., Houthis) or state-sponsored groups could exploit instability to disrupt adversaries"
+            },
+            "technical_factors": {
+            "vulnerability": "Cables are buried in shallow waters near coasts, making them accessible to sabotage via anchors, dredging, or submersibles",
+            "repair_challenges": "Red Sea’s geopolitical complexity could delay repairs if damage occurs"
+            },
+            "mitigating_factors": {
+            "naval_patrols": "U.S., EU, and regional navies monitor Red Sea shipping lanes, potentially deterring attacks",
+            "diplomatic_costs": "Sabotage would provoke severe international backlash, risking escalation"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "real_time_intel": "Cannot assess post-2023 developments (e.g., covert threats, new conflicts)"
+            }
+        },
+        "recommendation": [
+            "Monitor reports from submarine cable consortiums (e.g., SubOptic, IRU)",
+            "Track regional naval activity and Houthi/anti-Houthi statements"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Will the National Assembly of Hungary approve Sweden's NATO accession before March 1, 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "political_context": {
+            "fidesz_majority": "Hungary’s ruling Fidesz party holds a majority in the National Assembly, enabling swift ratification if leadership prioritizes it",
+            "orban_stance": "PM Viktor Orbán delayed ratification citing grievances (e.g., Sweden’s criticism of Hungary’s rule of law) but signaled eventual approval"
+            },
+            "procedural_factors": {
+            "delayed_vote": "Hungary postponed the vote multiple times in 2023, but pressure from NATO allies intensified after Turkey ratified Sweden’s bid in January 2024",
+            "negotiation_leverage": "Orbán sought concessions (e.g., EU funds, fighter jet deals) but faced diminishing political returns as last holdout"
+            },
+            "international_pressure": {
+            "nato_unity": "All 31 NATO members except Hungary ratified Sweden’s accession; U.S. and EU urged Hungary to avoid further delays",
+            "diplomatic_backlash": "Continued obstruction risked isolating Hungary within NATO and the EU"
+            },
+            "recent_developments": {
+            "invitation_for_talks": "Orbán invited Swedish PM Ulf Kristersson to Budapest in February 2024, signaling potential resolution",
+            "parliamentary_calendar": "Hungary’s National Assembly could fast-track ratification in a February session ahead of March 1"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "domestic_politics": "Orbán may prolong delays for domestic messaging despite international pressure"
+            }
+        },
+        "recommendation": [
+            "Monitor Hungarian parliamentary agendas and Orbán’s public statements",
+            "Track EU funding negotiations linked to Hungary’s cooperation"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Will a new or extended state of emergency be declared in Ecuador before April 1, 2024?",
+        "prediction": {
+            "answer": "Likely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "security_crisis": {
+            "gang_violence": "Ecuador faced escalating gang violence and drug-trafficking-related instability in 2023, including prison riots and assassinations (e.g., August 2023 killing of presidential candidate Fernando Villavicencio)",
+            "january_2024_state_of_emergency": "President Daniel Noboa declared a 60-day state of emergency in January 2024 to combat armed groups, suggesting ongoing volatility"
+            },
+            "political_context": {
+            "noboa_administration": "President Noboa’s government has prioritized militarized security measures, increasing the likelihood of extending emergency powers",
+            "public_demand_for_action": "High citizen concern over crime may pressure the government to maintain emergency measures"
+            },
+            "precedent": {
+            "past_emergencies": "Ecuador has declared states of emergency multiple times since 2019 (e.g., COVID-19, fuel protests, prison crises)",
+            "duration_patterns": "Prior emergencies were often extended beyond initial terms (e.g., COVID-19 measures lasted 2+ years)"
+            },
+            "external_factors": {
+            "drug_trade_pressure": "Ecuador’s role as a cocaine transit hub fuels violence, requiring sustained state responses",
+            "international_assistance": "U.S. and regional partners may support extended security measures"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_developments": "Cannot assess post-2023 events (e.g., success of January 2024 crackdowns, new crises)"
+            }
+        },
+        "recommendation": [
+            "Monitor decrees from Ecuador’s presidency and National Assembly",
+            "Track reports from human rights groups on emergency measure impacts"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Will Donald Trump win the most delegates in the 2024 New Hampshire primary?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "political_context": {
+            "polling_data": "As of December 2023, Trump led New Hampshire GOP primary polls by ~20-30 points (e.g., 45% support vs. Haley’s ~25% in Emerson College/WMUR polls)",
+            "base_mobilization": "Trump’s core supporters are highly motivated and dominate GOP primary electorates"
+            },
+            "primary_dynamics": {
+            "independent_voters": "New Hampshire allows independents to vote in primaries, potentially boosting Nikki Haley’s numbers, but likely insufficient to overtake Trump",
+            "campaign_strategy": "Trump’s team focused on consolidating MAGA voters, while Haley and DeSantis split moderate/anti-Trump factions"
+            },
+            "historical_precedent": {
+            "2016_results": "Trump won the NH GOP primary with 35% of the vote (2nd place: Kasich at 16%)",
+            "incumbent_advantage": "Trump’s quasi-incumbent status as de facto party leader strengthens his position"
+            },
+            "delegate_math": {
+            "allocation_rules": "NH awards delegates proportionally, but Trump’s large polling lead suggests he will secure the most delegates even without a majority",
+            "competitor_weakness": "Haley and DeSantis struggled to consolidate a unified anti-Trump coalition"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "late-breaking_events": "Cannot analyze post-2023 developments (e.g., Iowa results’ impact, scandals, or voter sentiment shifts)"
+            }
+        },
+        "recommendation": "Verify with post-primary results from the New Hampshire Secretary of State and major news networks"
+    },
+    {
+        "id": 15,
+        "question": "Will a team that has never won the Super Bowl win in 2024?",
+        "prediction": {
+            "answer": "Possible",
+            "confidence": 0.6
+        },
+        "rationale": {
+            "contending_teams": {
+            "never_won": [
+                "Detroit Lions (strong 2023 season, NFC Championship appearance)",
+                "Houston Texans (rising talent, playoff berth in 2023)",
+                "Cleveland Browns (defensive strength, playoff contender)",
+                "Buffalo Bills (consistent contender, but 0-4 in Super Bowls)"
+            ]
+            },
+            "key_factors": {
+            "roster_strength": "Teams like the Lions and Texans have young, ascending rosters with elite coaching (Dan Campbell, DeMeco Ryans)",
+            "playoff_variance": "NFL playoffs are highly unpredictable; even dominant teams can be upset",
+            "historical_trend": "First-time winners are rare but not unprecedented (e.g., Tampa Bay Buccaneers in 2002, New Orleans Saints in 2009)"
+            },
+            "competition": {
+            "established_powers": [
+                "Kansas City Chiefs (reigning champs, Patrick Mahomes)",
+                "San Francisco 49ers (balanced roster, 2023 NFC Champions)",
+                "Baltimore Ravens (MVP-caliber QB Lamar Jackson)"
+            ]
+            },
+            "uncertainty_factors": {
+            "injuries": "Key injuries to star players could derail contenders",
+            "playoff_matchups": "Bracket luck (e.g., avoiding Mahomes/Allen in early rounds)"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_season_developments": "Cannot analyze 2024 playoff results or late-season roster changes"
+            }
+        },
+        "recommendation": "Track regular-season performance of rising teams (Lions, Texans) and injury reports for top contenders"
+    },
+    {
+        
+    }
+    
+]

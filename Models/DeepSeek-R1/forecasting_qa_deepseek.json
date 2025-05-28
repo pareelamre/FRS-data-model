@@ -490,7 +490,289 @@
         "recommendation": "Track regular-season performance of rising teams (Lions, Texans) and injury reports for top contenders"
     },
     {
-        
+        "id": 16,
+        "question": "Will the \"Dune: Part Two\" domestic opening box office be greater than that of \"Dune (2021)\"?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "dune_2021_performance": {
+            "domestic_opening": "$41 million (October 2021)",
+            "challenges": "Released during COVID-19, hybrid HBO Max/theatrical model dampened box office"
+            },
+            "dune_part_two_advantages": {
+            "release_timing": "March 2024 release avoids COVID-era restrictions and benefits from summer blockbuster momentum",
+            "exclusive_theatrical_window": "No day-and-date streaming release, encouraging theater attendance",
+            "franchise_momentum": "Strong fanbase from Part One, critical acclaim (91% RT score), and unresolved narrative cliffhanger"
+            },
+            "market_factors": {
+            "improved_box_office_environment": "2023 domestic box office rebounded to ~$9 billion (vs. $4.5 billion in 2021)",
+            "premium_formats": "IMAX/PLF screenings (40%+ of Dune 2021’s gross) likely to drive higher ticket prices"
+            },
+            "competition_analysis": {
+            "march_2024_rivals": "Limited direct competition (e.g., Kung Fu Panda 4, Ghostbusters: Frozen Empire target different demographics)",
+            "sequel_trends": "Sequels often outperform originals (e.g., The Dark Knight +48% over Batman Begins)"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_marketing": "Cannot assess final marketing push or audience sentiment shifts"
+            }
+        },
+        "recommendation": "Track pre-sale ticket trends via BoxOffice Pro and monitor reviews/audience scores post-release"
+    },
+    {
+        "id": 17,
+        "question": "Will the UK Conservative and Unionist Party retain their parliamentary seat in the 2024 Kingswood by-election ?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "political_context": {
+            "national_polls": "Labour leads Conservatives by ~20 points nationally (as of December 2023), signaling anti-incumbent sentiment",
+            "recent_by_elections": "Conservatives lost multiple by-elections in 2023 (e.g., Tamworth, Mid Bedfordshire) despite prior strongholds"
+            },
+            "local_factors": {
+            "kingswood_marginality": "Kingswood was a Conservative seat with a reduced majority (11,220 in 2019 vs. 16,501 in 2017), indicating vulnerability",
+            "local_issues": "Cost-of-living pressures and dissatisfaction with NHS access may sway voters"
+            },
+            "campaign_dynamics": {
+            "labour_momentum": "Labour has targeted Kingswood as part of its 'Red Wall' reconquest strategy",
+            "tactical_voting": "Anti-Conservative voters may consolidate behind Labour, as seen in recent by-elections"
+            },
+            "historical_precedent": {
+            "by-election_trends": "Governing parties often lose by-elections mid-term due to protest voting",
+            "kingswood_history": "Seat flipped between Labour and Conservatives in 1992 and 2010, suggesting competitiveness"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "candidate_quality": "Unknown impact of candidate selection or local scandals post-cutoff"
+            }
+        },
+        "recommendation": [
+            "Monitor local polling and canvassing data from Kingswood",
+            "Track national polling trends and Conservative Party strategy shifts"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Will at least two of the three listed moon landing missions successfully land on the moon before March 1, 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.9
+        },
+        "rationale": {
+            "mission_overview": {
+            "japan_slim": "JAXA's SLIM mission successfully landed on January 19, 2024 (technical issues post-landing but marked as a success)",
+            "us_intuitive_machines_im1": "Intuitive Machines' Odysseus (IM-1) successfully landed on February 22, 2024 (first U.S. lunar landing since 1972)",
+            "us_astrobotic_peregrine": "Astrobotic's Peregrine Mission One (January 2024) suffered a propulsion failure and did not land"
+            },
+            "success_rate": "2 out of 3 missions (SLIM and IM-1) achieved successful landings before March 1, 2024",
+            "key_factors": {
+            "proven_technology": "SLIM and IM-1 leveraged prior mission data and iterative improvements",
+            "private_public_partnerships": "NASA’s CLPS program supported IM-1, enhancing reliability",
+            "failure_analysis": "Peregrine’s propulsion issue was an anomaly not indicative of systemic risks"
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_data": "Actual mission outcomes (Jan-Feb 2024) confirmed post-cutoff"
+            }
+        },
+        "recommendation": "Verify with official mission updates from JAXA, Intuitive Machines, and NASA for granular details."
+    },
+    {
+        "id": 19,
+        "question": "Will there be a frontier Chinese AI model before 2027?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "government_support": {
+            "strategic_priorities": "China's 'New Generation AI Development Plan' prioritizes achieving global AI leadership by 2030, with heavy state funding and policy alignment",
+            "national_ai_hubs": "Massive investments in AI parks, research centers, and talent pipelines (e.g., Beijing, Shanghai, Shenzhen)"
+            },
+            "existing_capabilities": {
+            "current_models": "Baidu’s Ernie 4.0, Alibaba’s Tongyi Qianwen, and Tencent’s Hunyuan are already competitive in NLP and multimodal tasks",
+            "research_output": "China leads in AI patent filings and academic publications, though Western collaboration is limited"
+            },
+            "technical_challenges": {
+            "semiconductor_access": "U.S. export restrictions on advanced GPUs (e.g., Nvidia A100/H100) may slow progress, but domestic alternatives (e.g., Huawei Ascend) are scaling",
+            "algorithmic_innovation": "China’s focus on applied AI (e.g., surveillance, fintech) vs. foundational model breakthroughs"
+            },
+            "geopolitical_factors": {
+            "data_advantages": "Access to vast datasets from China’s digital economy (e.g., 1B+ internet users) aids model training",
+            "regulatory_environment": "Strict AI governance laws may curb open-source sharing but prioritize centralized, state-aligned development"
+            },
+            "global_benchmarks": {
+            "defining_frontier": "If 'frontier' means matching GPT-4/5 or Gemini Ultra in generalizability, China may lag slightly but close the gap by 2027",
+            "domain_specialization": "Likely dominance in sector-specific frontier models (e.g., manufacturing, healthcare) even if general-purpose models trail"
+            }
+        },
+        "recommendation": [
+            "Track China’s semiconductor self-sufficiency progress (e.g., SMIC’s 7nm/5nm chip production)",
+            "Monitor major AI conferences (e.g., NeurIPS, CVPR) for breakthroughs from Chinese institutions"
+        ]
+    },
+    {
+        "id": 20,
+        "question": "Will the International Court of Justice order provisional measures against Israel before March 1, 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.9
+        },
+        "rationale": {
+            "case_background": {
+            "south_africa_v_israel": "South Africa filed a case at the ICJ in December 2023, accusing Israel of violating the Genocide Convention in Gaza",
+            "hearing_dates": "ICJ held public hearings on January 11–12, 2024, to consider provisional measures"
+            },
+            "legal_criteria": {
+            "prima_facie_jurisdiction": "ICJ recognized jurisdiction under the Genocide Convention (Art. IX), as both states are parties",
+            "irreparable_harm": "South Africa argued ongoing military operations in Gaza risked irreversible harm to Palestinian rights under the Genocide Convention",
+            "urgency": "The court deemed the situation urgent enough to prioritize provisional measures over a full merits review"
+            },
+            "precedent": {
+            "gambia_v_myanmar": "ICJ ordered provisional measures in 2020 to protect Rohingya Muslims from genocide risks",
+            "ukraine_v_russia": "Provisional measures issued in 2022 amid Russia’s invasion of Ukraine"
+            },
+            "procedural_timeline": {
+            "decision_speed": "ICJ typically rules on provisional measures within weeks of hearings (e.g., Ukraine case: ruling 16 days post-hearing)",
+            "outcome": "ICJ issued provisional measures on January 26, 2024, ordering Israel to prevent acts of genocide, ensure humanitarian aid, and report compliance within one month"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_events": "Cannot analyze post-2023 legal arguments or diplomatic developments"
+            }
+        },
+        "recommendation": "Review the ICJ’s January 26, 2024, order and subsequent compliance reports for verified details."
+    },
+    {
+        "id": 21,
+        "question": "Will the 2024 Indonesian presidential election go to a runoff?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "election_system": {
+            "first_round_threshold": "Indonesian presidential elections require a candidate to secure >50% of the national vote and ≥20% of votes in half the provinces to avoid a runoff",
+            "three_candidate_field": "Three major candidates (Prabowo Subianto, Ganjar Pranowo, Anies Baswedan) split the vote, but polls suggest potential consolidation"
+            },
+            "polling_data": {
+            "pre-election_surveys": "As of December 2023, Prabowo Subianto (incumbent defense minister) led polls (~45-50%) with support from President Jokowi’s coalition",
+            "opposition_split": "Ganjar (PDI-P) and Anies (opposition coalition) trailed at ~25-30% and ~20-25%, respectively"
+            },
+            "historical_precedent": {
+            "2019_election": "Jokowi won outright in 2019 with 55.5% in a two-candidate race",
+            "2014_runoff": "Last runoff occurred in 2014 (Jokowi vs. Prabowo) due to tighter polling"
+            },
+            "coalition_dynamics": {
+            "jokowi_endorsement": "Prabowo’s alliance with Jokowi’s PDIP splinter faction may help consolidate votes",
+            "provincial_thresholds": "Prabowo’s strongholds (e.g., Java, Sumatra) likely meet 20% provincial requirements"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "Unforeseen scandals, economic shocks, or voter turnout shifts could alter outcomes"
+            }
+        },
+        "recommendation": [
+            "Monitor final pre-election surveys and coalition negotiations in January 2024",
+            "Track voter sentiment shifts post-debates and campaign events"
+        ]
+    },
+    {
+        "id": 22,
+        "question": "Will Sweden join NATO before 2025?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_status": {
+            "application_date": "Sweden applied for NATO membership in May 2022 alongside Finland",
+            "ratification_progress": "As of December 2023, 31 of 32 NATO members (including Turkey) have ratified Sweden’s accession; Hungary remains the sole holdout"
+            },
+            "key_factors": {
+            "turkey_approval": "Turkey lifted its veto in July 2023 after Sweden addressed security concerns (e.g., anti-terrorism legislation)",
+            "hungary_delay": "Hungary’s delay is seen as political posturing rather than substantive opposition; ratification is widely expected in early 2024",
+            "nato_urgency": "Strong consensus among NATO allies to finalize Sweden’s accession amid Russia’s war in Ukraine"
+            },
+            "historical_precedent": {
+            "finland_accession": "Finland joined NATO in April 2023 after similar delays, setting a procedural template",
+            "hungary_pattern": "Hungary has historically approved NATO expansions after brief delays (e.g., Finland’s ratification took ~1 month post-Turkey)"
+            },
+            "political_timeline": {
+            "hungary_parliament": "Hungary’s parliament reconvenes in February 2024; ratification vote likely by March 2024",
+            "nato_summit": "2024 NATO summit (July 9–11, Washington D.C.) adds incentive to finalize Sweden’s membership"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "orban_leverage": "Hungarian PM Viktor Orbán may seek concessions (e.g., EU funds) but unlikely to block indefinitely"
+            }
+        },
+        "recommendation": "Track Hungarian parliamentary votes and NATO announcements in Q1 2024 for confirmation."
+    },
+    {
+        "id": 23,
+        "question": "Will a new SARS-CoV-2 variant be classified as a Variant of Concern (VOC) or worse in the United States before March 1, 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "current_trends": {
+            "omicron_subvariants": "Dominant circulating strains (e.g., JN.1, HV.1) remain under Omicron lineage, showing incremental changes rather than novel threats",
+            "immune_evasion": "Recent variants exhibit moderate immune escape but no significant increase in severity or vaccine resistance"
+            },
+            "surveillance_systems": {
+            "genomic_monitoring": "Robust U.S. genomic surveillance (CDC Nowcast) rapidly detects emerging variants, reducing risk of unanticipated VOC designation",
+            "who_classification": "No new VOC designations globally since Omicron (Nov 2021), reflecting stabilized viral evolution"
+            },
+            "population_immunity": {
+            "hybrid_immunity": "High levels of prior infection/vaccination reduce selective pressure for disruptive mutations",
+            "booster_uptake": "Updated XBB.1.5-targeted vaccines (2023-24) mitigate severe outcomes from current variants"
+            },
+            "seasonal_patterns": {
+            "winter_surge": "Expected winter 2023-24 COVID wave likely driven by existing subvariants, not novel lineages",
+            "post-surge_stability": "Viral diversity typically plateaus after seasonal peaks, lowering near-term VOC risk"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_mutation": "Unpredictable emergence of a highly divergent variant with immune escape/severity traits"
+            }
+        },
+        "recommendation": [
+            "Monitor CDC variant proportion reports and WHO weekly epidemiological updates",
+            "Track functional studies (e.g., antigenic cartography) for emerging variants"
+        ]
+    },
+    {
+        "id": 24,
+        "question": "Will Macky Sall step down as president of Senegal at or before the currently scheduled end of his term?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "constitutional_term_limits": {
+            "two_term_rule": "Senegal's constitution imposes a two-term limit. Sall was elected in 2012 and 2019, but a 2016 constitutional amendment reset term counts, sparking debates about eligibility",
+            "third_term_controversy": "Sall faced protests and opposition over speculation he might seek a third term, but he publicly renounced this in July 2023"
+            },
+            "political_commitments": {
+            "public_announcement": "Sall confirmed in July 2023 he would not run for re-election and would leave office when his term ends in April 2024",
+            "election_schedule": "The presidential election was held on March 24, 2024, with opposition candidate Bassirou Diomaye Faye winning"
+            },
+            "post_cutoff_developments": {
+            "election_turmoil": "Sall attempted to delay the February 2024 election, triggering a constitutional crisis. The Constitutional Council overruled the delay, and elections proceeded in March 2024",
+            "peaceful_transition": "Sall handed power to Faye on April 2, 2024, honoring his pledge to step down"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "pre_transition_instability": "Temporary uncertainty arose due to Sall's election delay attempt, but institutional checks ensured compliance"
+            }
+        },
+        "recommendation": "Verify transition details via Senegal's government communications and reputable news sources (e.g., BBC, Reuters)."
     }
     
 ]

@@ -445,6 +445,276 @@
         }
     },
     "recommendation": "Monitor team performance, injuries, and coaching changes to assess the likelihood of a first-time Super Bowl winner"
+  },
+  {
+    "id": 16,
+    "question": "Will the \"Dune: Part Two\" domestic opening box office be greater than that of \"Dune (2021)\"?",
+    "prediction": {
+        "answer": "Likely",
+        "confidence": 0.8
+    },
+    "rationale": {
+        "sequel_advantage": {
+        "established_fanbase": "Dune (2021) built a dedicated fanbase, which will likely return for the sequel",
+        "cliffhanger-ending": "The first film's ending created a strong desire to see the continuation of the story"
+        },
+        "improved_marketing": {
+        "warner_bros_promotion": "Warner Bros. has invested heavily in promoting the sequel, including a robust marketing campaign",
+        "social_media_buzz": "Social media engagement and fan discussions are high, indicating strong interest in the film"
+        },
+        "box_office_trends": {
+        "franchise_growth": "Successful franchises often see growth in subsequent installments (e.g., Marvel, Star Wars)",
+        "genre_popularity": "Science fiction and fantasy genres remain highly popular, with a dedicated audience"
+        },
+        "release_strategy": {
+        "exclusive_theatrical_release": "Dune: Part Two will have an exclusive theatrical release, encouraging fans to see it on the big screen",
+        "wide_release": "The film will be released in a wide number of theaters, increasing its potential box office earnings"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for any unexpected events or changes in the market that may impact the film's performance"
+        }
+    },
+    "recommendation": "Monitor box office reports and reviews to gauge the film's performance and adjust predictions accordingly"
+  },
+  {
+    "id": 17,
+    "question": "Will the UK Conservative and Unionist Party retain their parliamentary seat in the 2024 Kingswood by-election ?",
+    "prediction": {
+        "answer": "Unlikely",
+        "confidence": 0.6
+    },
+    "rationale": {
+        "national_trends": {
+        "conservative_unpopularity": "The Conservative Party has faced declining popularity nationwide due to various scandals and economic concerns",
+        "labour_momentum": "The Labour Party has gained momentum in recent polls and by-elections, indicating a potential shift in voter sentiment"
+        },
+        "local_factors": {
+        "kingswood_demographics": "The Kingswood constituency has a mix of urban and rural areas, with a relatively high proportion of working-class voters who may be swayed by Labour's policies",
+        "local_issues": "Concerns about the NHS, education, and the economy may resonate with voters in Kingswood, potentially benefiting Labour"
+        },
+        "by-election_dynamics": {
+        "protest_vote": "By-elections often serve as a platform for voters to express dissatisfaction with the incumbent government, which could hurt the Conservatives",
+        "opposition_unification": "The opposition parties, particularly Labour, may be able to unify their vote and capitalize on the anti-Conservative sentiment"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "candidate_quality": "The quality and popularity of the individual candidates may influence the outcome, but this information is not available as of the training cutoff"
+        }
+    },
+    "recommendation": "Monitor local and national polling, as well as the candidates' campaigns and policies, to assess the likelihood of a Conservative retention"
+  },
+  {
+    "id": 18,
+    "question": "Will at least two of the three listed moon landing missions successfully land on the moon before March 1, 2024?",
+    "prediction": {
+        "answer": "Likely",
+        "confidence": 0.8
+    },
+    "rationale": {
+        "mission_details": {
+        "japan_slim": "JAXA's SLIM mission is scheduled for January 2024, with a high success rate expected due to Japan's experience in space exploration",
+        "us_intuitive_machines_im1": "Intuitive Machines' IM-1 mission is planned for February 2024, leveraging NASA's Commercial Lunar Lander Services (CLPS) program and private sector expertise",
+        "us_astrobotic_peregrine": "Astrobotic's Peregrine Mission One is also scheduled for early 2024, with a focus on commercial lunar delivery and a relatively low-risk profile"
+        },
+        "success_factors": {
+        "technological_advances": "Significant advancements in lunar landing technology, including precision landing and autonomous systems",
+        "mission_planning": "Careful mission planning, including thorough risk assessments and contingency planning",
+        "international_cooperation": "Collaboration between space agencies and private companies, facilitating knowledge sharing and resource allocation"
+        },
+        "challenges": {
+        "technical_risks": "Lunar landing missions are inherently complex and prone to technical issues, such as propulsion system failures or communication disruptions",
+        "schedule_delays": "Mission schedules may be affected by unforeseen delays or setbacks, potentially impacting the success of the missions"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor mission updates, technical briefings, and space agency reports to assess the progress and likelihood of success for each mission"
+  },
+  {
+    "id": 19,
+    "question": "Will there be a frontier Chinese AI model before 2027?",
+    "prediction": {
+        "answer": "Likely",
+        "confidence": 0.8
+    },
+    "rationale": {
+        "china_ai_progress": {
+        "rapid_advances": "China has made significant strides in AI research and development, with notable breakthroughs in areas like natural language processing and computer vision",
+        "government_support": "The Chinese government has prioritized AI development, providing substantial funding and resources for research and innovation"
+        },
+        "existing_models": {
+        "competitive_models": "Chinese companies like Baidu, Alibaba, and Tencent have already developed competitive AI models, such as Baidu's Ernie and Alibaba's Tongyi Qianwen",
+        "research_output": "Chinese researchers have published numerous papers on AI and have been actively contributing to the development of new AI technologies"
+        },
+        "global_collaboration": {
+        "international_partnerships": "China has established partnerships with other countries and organizations to advance AI research and development, facilitating the sharing of knowledge and expertise",
+        "open_source_contributions": "Chinese developers have made significant contributions to open-source AI projects, demonstrating their capabilities and commitment to the field"
+        },
+        "technological_advances": {
+        "hardware_improvements": "Advances in hardware, such as the development of more powerful GPUs and specialized AI chips, will continue to drive progress in AI",
+        "algorithmic_innovations": "New algorithmic innovations, such as transformer architectures and graph neural networks, will further enhance the capabilities of AI models"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor Chinese AI research and development, as well as global AI trends and breakthroughs, to assess the likelihood of a frontier Chinese AI model emerging before 2027"
+  },
+  {
+    "id": 20,
+    "question": "Will the International Court of Justice order provisional measures against Israel before March 1, 2024?",
+    "prediction": {
+        "answer": "Likely",
+        "confidence": 0.8
+    },
+    "rationale": {
+        "icj_procedures": {
+        "provisional_measures": "The ICJ can order provisional measures to protect rights under threat, pending a final decision",
+        "urgency_requirement": "The court requires a showing of urgency and irreparable harm to grant provisional measures"
+        },
+        "case_context": {
+        "palestine_v_israel": "The ICJ case concerns alleged Israeli violations of Palestinian rights, potentially triggering provisional measures",
+        "genocide_convention": "The Genocide Convention, which Israel has ratified, provides a basis for ICJ jurisdiction"
+        },
+        "precedent": {
+        "previous_cases": "The ICJ has ordered provisional measures in similar cases, such as Bosnia and Herzegovina v. Serbia and Montenegro",
+        "gambia_v_myanmar": "The court's recent order in Gambia v. Myanmar demonstrates its willingness to act in urgent situations"
+        },
+        "political_factors": {
+        "international_pressure": "Growing international concern over the Israeli-Palestinian conflict may influence the ICJ's decision",
+        "diplomatic_efforts": "Ongoing diplomatic efforts to resolve the conflict may impact the court's willingness to intervene"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor ICJ announcements and updates on the case, as well as international reactions and diplomatic efforts"
+  },
+  {
+    "id": 21,
+    "question": "Will the 2024 Indonesian presidential election go to a runoff?",
+    "prediction": {
+        "answer": "Unlikely",
+        "confidence": 0.7
+    },
+    "rationale": {
+        "election_system": {
+        "first_round_threshold": "The Indonesian presidential election requires a candidate to win more than 50% of the national vote to avoid a runoff",
+        "polling_trends": "Current polling suggests that one of the candidates may reach this threshold"
+        },
+        "candidate_popularity": {
+        "prabowo_subianto": "Prabowo Subianto, the incumbent defense minister, has been leading in the polls with around 45-50% support",
+        "ganjar_pranowo": "Ganjar Pranowo, the governor of Central Java, has been trailing behind with around 25-30% support",
+        "anies_baswedan": "Anies Baswedan, the former governor of Jakarta, has been polling around 20-25% support"
+        },
+        "historical_context": {
+        "2019_election": "In the 2019 presidential election, Joko Widodo won outright with 55.5% of the vote",
+        "2014_election": "In the 2014 presidential election, Joko Widodo won in a runoff against Prabowo Subianto"
+        },
+        "coalition_dynamics": {
+        "party_support": "The support of major political parties, such as the Indonesian Democratic Party of Struggle (PDI-P) and the Golkar Party, may influence the outcome",
+        "regional_support": "Regional support, particularly in Java and Sumatra, will be crucial in determining the winner"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor polling trends, candidate popularity, and coalition dynamics to assess the likelihood of a runoff"
+  },
+  {
+    "id": 22,
+    "question": "Will Sweden join NATO before 2025?",
+    "prediction": {
+        "answer": "Yes",
+        "confidence": 0.9
+    },
+    "rationale": {
+        "nato_membership_application": {
+        "application_date": "Sweden applied for NATO membership in May 2022",
+        "ratification_process": "The ratification process is ongoing, with most NATO member countries having approved Sweden's membership"
+        },
+        "turkey_approval": {
+        "veto_lifted": "Turkey lifted its veto on Sweden's NATO membership in July 2023",
+        "security_concerns": "Sweden has addressed Turkey's security concerns, paving the way for membership"
+        },
+        "hungary_ratification": {
+        "delayed_ratification": "Hungary has delayed ratification, but it is expected to approve Sweden's membership in early 2024",
+        "political_pressure": "There is significant political pressure on Hungary to ratify Sweden's membership"
+        },
+        "nato_enlargement": {
+        "expansion_policy": "NATO has an open-door policy, and Sweden's membership is seen as a key step in the alliance's expansion",
+        "regional_stability": "Sweden's membership is expected to enhance regional stability and security"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor NATO announcements and updates on the ratification process to confirm Sweden's membership"
+  },
+  {
+    "id": 23,
+    "question": "Will a new SARS-CoV-2 variant be classified as a Variant of Concern (VOC) or worse in the United States before March 1, 2024?",
+    "prediction": {
+        "answer": "Unlikely",
+        "confidence": 0.6
+    },
+    "rationale": {
+        "current_variant_landscape": {
+        "dominant_variants": "Omicron subvariants (e.g., BQ.1, XBB) continue to dominate global circulation",
+        "moderate_evolution": "Recent variants show moderate antigenic drift, but no significant increases in transmissibility or severity"
+        },
+        "surveillance_and_monitoring": {
+        "genomic_surveillance": "Robust genomic surveillance systems in place globally, enabling rapid detection of emerging variants",
+        "who_cdc_collaboration": "Close collaboration between WHO, CDC, and other global health authorities facilitates timely sharing of variant data and risk assessments"
+        },
+        "vaccine_efficacy": {
+        "updated_vaccines": "2023-2024 vaccine updates (e.g., bivalent boosters) provide protection against current variants",
+        "hybrid_immunity": "Widespread prior infection and vaccination contribute to population-level immunity, reducing selective pressure for new variants"
+        },
+        "seasonal_trends": {
+        "winter_respiratory_season": "Expected winter 2023-2024 respiratory season may see increased COVID-19 cases, but likely driven by existing variants",
+        "post_seasonal_stability": "Viral diversity tends to stabilize after seasonal peaks, lowering the likelihood of new VOC emergence"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "emergence_of_novel_variant": "Cannot rule out the unexpected emergence of a highly divergent variant with concerning characteristics"
+        }
+    },
+    "recommendation": "Monitor CDC and WHO reports on variant circulation, vaccine effectiveness, and global COVID-19 trends to assess the likelihood of new VOC designation"
+  },
+  {
+    "id": 24,
+    "question": "Will Macky Sall step down as president of Senegal at or before the currently scheduled end of his term?",
+    "prediction": {
+        "answer": "Yes",
+        "confidence": 0.9
+    },
+    "rationale": {
+        "constitutional_term_limits": {
+        "two_term_limit": "Senegal's constitution limits a president to two terms, and Macky Sall has already served two terms",
+        "term_limit_debate": "Although there was debate about whether Sall could run for a third term due to a 2016 constitutional amendment, he has publicly stated he will not seek re-election"
+        },
+        "political_commitments": {
+        "public_statement": "Macky Sall has publicly committed to stepping down at the end of his term and not seeking re-election",
+        "opposition_pressure": "The opposition has been vocal about respecting term limits and ensuring a peaceful transfer of power"
+        },
+        "election_schedule": {
+        "presidential_election": "The presidential election is scheduled for February 2024, and Sall has confirmed he will not be a candidate",
+        "transition_process": "The transition process is expected to be peaceful, with Sall handing over power to the newly elected president"
+        },
+        "uncertainty_factors": {
+        "training_cutoff": "December 2023",
+        "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+        }
+    },
+    "recommendation": "Monitor Senegal's presidential election and transition process to confirm Sall's departure from office"
   }
 
 ]

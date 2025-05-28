@@ -769,5 +769,188 @@
             }
         },
         "recommendation": "Monitor Senegal's presidential election and transition process to confirm Sall's departure from office"
+    },
+    {
+        "id": 25,
+        "question": "Will Victor Wembanyama make the NBA All-Star Game in his rookie season?",
+        "prediction": {
+            "answer": "Likely",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "talent_and_hype": {
+            "generational_talent": "Victor Wembanyama is considered a generational talent with a unique combination of size, skill, and athleticism",
+            "preseason_attention": "He has generated significant attention and hype even before entering the league"
+            },
+            "performance_expectations": {
+            "stats_projections": "Wembanyama is expected to have a strong rookie season with impressive stats (e.g., 18-20 PPG, 9-11 RPG, 3+ BPG)",
+            "team_contribution": "His contributions to the Spurs are likely to be significant, given his talent and role on the team"
+            },
+            "all_star_selection_process": {
+            "fan_vote": "The NBA All-Star Game includes a fan vote, which Wembanyama is likely to win in significant numbers due to his popularity and global appeal",
+            "media_and_player_votes": "Media and players also vote, and Wembanyama's performance and reputation could secure their votes"
+            },
+            "historical_context": {
+            "rookie_all_stars": "Several rookies have made the All-Star Game in the past, including some who did so in their first season (e.g., Yao Ming, Blake Griffin)"
+            },
+            "uncertainty_factors": {
+            "injury_risk": "Injury could impact his performance and availability, potentially affecting his All-Star chances",
+            "team_performance": "The Spurs' overall performance could influence Wembanyama's individual accolades, including All-Star selection"
+            }
+        },
+        "recommendation": "Monitor Wembanyama's performance, fan vote totals, and official NBA announcements for updates on his All-Star chances"
+    },
+    {
+        "id": 26,
+        "question": "Will there be 400 or more deaths due to armed conflict between Israel and Hezbollah before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "historical_context": {
+            "previous_conflicts": "The 2006 Lebanon War resulted in ~1,200 deaths over 34 days. Current clashes are lower-intensity and localized.",
+            "recent_skirmishes": "As of December 2023, sporadic exchanges have caused dozens of deaths, not hundreds."
+            },
+            "deterrence_balance": {
+            "israeli_military_power": "Israel’s military superiority likely deters large-scale Hezbollah attacks.",
+            "hezbollah_rocket_capability": "Hezbollah’s rocket arsenal poses a threat but is unlikely to trigger a war it can’t win."
+            },
+            "diplomatic_restraint": {
+            "international_pressure": "U.S., UN, and regional actors urge restraint to prevent escalation.",
+            "lebanon’s_stability": "Lebanon’s fragile economy and political situation make large-scale conflict costly."
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "Only weeks remain in 2023; reaching 400 deaths requires rapid escalation."
+            },
+            "risk_factors": {
+            "miscalculation_risk": "Accidental escalation via miscalculation or proxy actions.",
+            "external_linkages": "Spillover from Israel-Hamas conflict in Gaza."
+            }
+        },
+        "recommendation": [
+            "Monitor IDF and Hezbollah statements for shifts in posture",
+            "Track UN reports on casualties and humanitarian impacts"
+        ]
+    },
+    {
+        "id": 27,
+        "question": "Before 2024, will the US government state that Iran likely helped Hamas plan the October 7 attack on Israel?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.6
+        },
+        "rationale": {
+            "public_statements": {
+            "current_position": "The US has not directly implicated Iran in planning the October 7 attack, focusing instead on Iran's general support for Hamas"
+            },
+            "intelligence_evaluations": {
+            "classified_assessments": "US intelligence likely has classified assessments on Iran's involvement, but these have not been made public"
+            },
+            "geopolitical_context": {
+            "escalation_avoidance": "The US may avoid making public accusations against Iran to prevent escalating tensions"
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "With only weeks left in 2023, a major shift in the US position would require sudden, high-confidence intelligence"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_events": "Cannot account for new intelligence or diplomatic developments post-cutoff"
+            }
+        },
+        "recommendation": [
+            "Monitor statements from the White House and State Department",
+            "Track developments in US-Iran relations and the Israel-Hamas conflict"
+        ]
+    },
+    {
+        "id": 28,
+        "question": "Will Israel carry out and explicitly acknowledge a deadly attack on Iran before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "strategic_preferances": {
+            "covert_operations": "Israel favors covert actions (e.g., Stuxnet, assassinations) over overt military strikes to minimize escalation risks",
+            "plausible_deniability": "Covert actions allow Israel to maintain plausible deniability, reducing Iran’s retaliation incentives"
+            },
+            "regional_risks": {
+            "iranian_retribution": "A direct Israeli attack could trigger Iranian retaliation against Israel or its interests abroad",
+            "proxy_war_escalation": "Escalation could draw in Hezbollah, Hamas, and other regional proxies"
+            },
+            "international_pressure": {
+            "diplomatic_costs": "An overt attack would provoke international condemnation, complicating Israel’s diplomatic relationships"
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "Only weeks remain in 2023; an overt strike would require a significant escalation trigger"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "Unforeseen events (e.g., Iranian nuclear breakthrough, direct attack on Israel) could force Israel’s hand"
+            }
+        },
+        "recommendation": [
+            "Monitor Israeli and Iranian military statements for shifts in posture",
+            "Track reports from international diplomats and NGOs on escalation risks"
+        ]
+    },
+    {
+        "id": 29,
+        "question": "Will Hamas lose control of Gaza before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "entrenched_presence": {
+            "tunnel_networks": "Hamas has invested heavily in tunnel infrastructure, making it difficult for Israel to fully control Gaza",
+            "popular_support": "Hamas retains significant popular support among Gazans, which complicates efforts to replace it"
+            },
+            "israeli_military_efforts": {
+            "limited_success": "Israel has had limited success in dismantling Hamas's military capabilities in previous conflicts; a similar outcome is possible in 2023-2024"
+            },
+            "international_pressure": {
+            "ceasefire_calls": "The international community has called for a ceasefire, which could limit Israel's military actions and allow Hamas to maintain control"
+            },
+            "regional_dynamics": {
+            "iranian_support": "Hamas receives support from Iran, which could help it maintain its presence in Gaza"
+            },
+            "governance_vacuum": {
+            "no_clear_alternative": "There is no clear alternative to Hamas's governance in Gaza, making it unlikely that it will lose control completely"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "unforeseen_events": "Unforeseen events, such as a significant escalation of violence or a major diplomatic shift, could impact Hamas's control of Gaza"
+            }
+        },
+        "recommendation": "Monitor the situation in Gaza, including Israeli military operations, humanitarian developments, and regional diplomatic efforts"
+    },
+    {
+        "id": 30,
+        "question": "Will a second round of voting be held in the 2024 Finnish presidential elections?",
+        "prediction": {
+            "answer": "Likely",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "electoral_system": {
+            "two_round_system": "Finland's presidential election uses a two-round system, where a second round is held if no candidate secures a majority in the first round"
+            },
+            "candidate_landscape": {
+            "multiple_strong_candidates": "Several strong candidates from major parties are competing, increasing the likelihood of a fragmented first-round vote"
+            },
+            "polling_data": {
+            "no_clear_front_runner": "Pre-election polls suggest no single candidate leads with over 50% support, indicating a probable second round"
+            },
+            "historical_precedent": {
+            "previous_elections": "Second rounds were held in 2006, 2012, and 2018, suggesting this pattern may continue"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "voter_turnout": "High turnout or last-minute shifts could alter first-round results"
+            }
+        },
+        "recommendation": "Monitor election results and news coverage to confirm whether a second round will be held"
     }
 ]

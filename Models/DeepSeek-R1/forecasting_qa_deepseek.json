@@ -773,6 +773,198 @@
             }
         },
         "recommendation": "Verify transition details via Senegal's government communications and reputable news sources (e.g., BBC, Reuters)."
+    },
+    {
+        "id": 25,
+        "question": "Will Victor Wembanyama make the NBA All-Star Game in his rookie season?",
+        "prediction": {
+            "answer": "Possible, but unlikely",
+            "confidence": 0.4
+        },
+        "rationale": {
+            "historical_precedent": {
+            "rookie_all-stars": "Only 3 rookies have made the All-Star Game since 2000 (Yao Ming, Blake Griffin, and Zion Williamson* *injured replacement)",
+            "high_bar": "Rookies face stiff competition from established stars, even with strong individual stats"
+            },
+            "performance_factors": {
+            "stats": "Wembanyama’s projected stats (e.g., 18-22 PPG, 9-11 RPG, 3+ BPG) are All-Star-caliber for a big man",
+            "team_record": "Spurs’ likely low win total in 2023-24 could hurt his case, as team success often influences selections"
+            },
+            "voting_dynamics": {
+            "fan_vote": "Global hype could propel him into the top 10 frontcourt players in fan voting (West)",
+            "coach/player_vote": "Coaches/players may prioritize proven veterans over a rookie, even with impressive numbers"
+            },
+            "competition": {
+            "western_conference_frontcourt": "LeBron, Jokić, Durant, Davis, George, Kawhi, Sabonis, Markkanen, etc., crowd the ballot",
+            "positional_flexibility": "NBA’s positionless voting helps, but he’d still need to outpace household names"
+            },
+            "intangibles": {
+            "nba_marketing_push": "The league may incentivize his inclusion to capitalize on his generational hype",
+            "health": "Durability concerns (7’4” frame, physical NBA grind) could limit availability or impact"
+            }
+        },
+        "recommendation": "Track his stats, Spurs’ performance, and early fan-vote tallies (released in January) to adjust confidence."
+    },
+    {
+        "id": 26,
+        "question": "Will there be 400 or more deaths due to armed conflict between Israel and Hezbollah before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "historical_context": {
+            "2006_lebanon_war": "The 2006 Israel-Hezbollah war resulted in ~1,200 deaths over 34 days. Current clashes (as of December 2023) are lower intensity and localized.",
+            "recent_casualty_trends": "Sporadic clashes in 2023 have caused dozens of deaths, not hundreds, indicating a contained conflict."
+            },
+            "current_dynamics": {
+            "deterrence_balance": "Both sides avoid full-scale war due to mutual deterrence (Hezbollah’s rocket arsenal vs. Israel’s air superiority).",
+            "international_restraint": "U.S., Iran, and regional actors pressure against escalation to prevent broader conflict."
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "Only weeks remain in 2023. Reaching 400 deaths would require ~10+ daily fatalities, far exceeding current rates."
+            },
+            "risk_factors": {
+            "unintended_escalation": "Miscalculations (e.g., cross-border strikes, proxy actions) could trigger rapid escalation.",
+            "gaza_conflict_spillover": "Linkage to Israel-Hamas war in Gaza might inflame tensions, though this remains contained so far."
+            },
+            "limitations": {
+            "training_cutoff": "December 2023",
+            "opacity_of_data": "Casualty figures in conflict zones are often disputed or underreported."
+            }
+        },
+        "recommendation": [
+            "Monitor IDF and Hezbollah statements for shifts in posture",
+            "Track UN or NGO reports on casualty counts in Lebanon/Israel border areas"
+        ]
+    },
+    {
+        "id": 27,
+        "question": "Before 2024, will the US government state that Iran likely helped Hamas plan the October 7 attack on Israel?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_us_position": {
+            "public_statements": "As of December 2023, the US has accused Iran of broadly enabling Hamas but has not directly linked it to planning the October 7 attack",
+            "intelligence_assessments": "US officials have stated there is no definitive evidence of Iran’s direct involvement in the attack’s planning, though Iran funds and arms Hamas"
+            },
+            "geopolitical_considerations": {
+            "escalation_avoidance": "The Biden administration has sought to avoid direct confrontation with Iran, particularly amid nuclear negotiations and regional tensions",
+            "israeli_pressure": "Israel has not publicly provided evidence of Iranian involvement in planning the attack, limiting US incentives to make such a claim"
+            },
+            "intelligence_limitations": {
+            "lack_of_smoking_gun": "No credible leaks or reports suggest US intelligence has conclusive proof of Iran’s role in operational planning",
+            "proxy_war_dynamics": "Iran’s support for Hamas is longstanding but typically deniable, adhering to proxy warfare norms"
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "With only weeks left in 2023, a major shift in the US position would require sudden, high-confidence intelligence or political pressure"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "classified_intelligence": "Cannot assess unreleased or post-cutoff intelligence findings"
+            }
+        },
+        "recommendation": [
+            "Monitor statements from the White House, State Department, and intelligence community",
+            "Track Israeli or third-party investigations into the October 7 attack"
+        ]
+    },
+    {
+        "id": 28,
+        "question": "Will Israel carry out and explicitly acknowledge a deadly attack on Iran before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "strategic_considerations": {
+            "covert_operations_preference": "Israel historically conducts covert actions (e.g., cyberattacks, proxy strikes) against Iranian targets without public acknowledgment to avoid escalation.",
+            "escalation_avoidance": "Explicitly acknowledging an attack on Iran could trigger direct retaliation, regional war, and international backlash."
+            },
+            "recent_context": {
+            "proxy_conflict_dynamics": "Tensions are channeled through proxies (e.g., Hezbollah, Iranian-backed militias in Syria/Iraq) rather than direct state-on-state strikes.",
+            "nuclear_deal_factors": "Israel may avoid overt actions that disrupt U.S./EU efforts to contain Iran’s nuclear program diplomatically."
+            },
+            "political_constraints": {
+            "international_pressure": "U.S. and allies urge restraint to prevent Middle East destabilization amid Ukraine/Gaza conflicts.",
+            "domestic_israeli_politics": "Netanyahu government faces internal pressure to prioritize Gaza/Hamas over Iran front."
+            },
+            "temporal_limits": {
+            "remaining_timeframe": "Only weeks remain in 2023; a sudden shift to overt strikes would require an unprecedented trigger (e.g., Iranian direct attack on Israel)."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "Unpredictable escalation (e.g., Iranian strike on Israeli soil) could force Israel’s hand."
+            }
+        },
+        "recommendation": [
+            "Monitor Israeli/Iranian military statements and regional proxy activity.",
+            "Track U.S. diplomatic engagements with both states."
+        ]
+    },
+    {
+        "id": 29,
+        "question": "Will Hamas lose control of Gaza before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "military_dynamics": {
+            "entrenched_networks": "Hamas has extensive tunnel systems and urban strongholds in Gaza, making rapid dismantling by Israeli forces challenging",
+            "asymmetric_warfare": "Hamas’s guerrilla tactics and decentralized structure allow it to persist even under heavy military pressure"
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "With only weeks left in 2023, Israel’s campaign would need near-total operational success to fully dislodge Hamas before 2024"
+            },
+            "governance_vacuum": {
+            "no_clear_replacement": "No credible alternative governance structure exists to replace Hamas, increasing the risk of chaos or resurgence",
+            "civilian_administration": "Hamas retains administrative control over Gaza’s institutions (e.g., health, education), complicating efforts to erase its influence"
+            },
+            "regional_politics": {
+            "international_pressure": "Global calls for ceasefires and humanitarian pauses may limit Israel’s ability to sustain prolonged operations",
+            "proxy_support": "Regional actors (e.g., Iran, Qatar) may continue indirect support for Hamas, enabling its survival"
+            },
+            "historical_precedent": {
+            "previous_conflicts": "Hamas has survived multiple Israeli offensives (e.g., 2008–2009, 2014) and retained control of Gaza"
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "Sudden collapse of Hamas leadership or mass defections could accelerate its loss of control"
+            }
+        },
+        "recommendation": [
+            "Monitor IDF progress in dismantling Hamas battalions and seizing key infrastructure",
+            "Track diplomatic efforts to establish a post-Hamas governance framework for Gaza"
+        ]
+    },
+    {
+        "id": 30,
+        "question": "Will a second round of voting be held in the 2024 Finnish presidential elections?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "electoral_system": {
+            "two_round_system": "Finland uses a two-round system. If no candidate secures >50% in the first round, the top two advance to a runoff."
+            },
+            "candidate_landscape": {
+            "number_of_candidates": "9 candidates from major parties (e.g., National Coalition, Social Democrats, Finns Party) split the vote",
+            "polling_data": "Leading candidates (e.g., Alexander Stubb, Pekka Haavisto) polled at ~25-30% and ~20-25% pre-election, below the 50% threshold"
+            },
+            "historical_precedent": {
+            "recent_elections": "Second rounds occurred in 2012, 2006, and 2000. Only 2018 saw a first-round win (incumbent Sauli Niinistó at 62.7%)",
+            "incumbent_absence": "No incumbent in 2024 (Niinistó term-limited), reducing likelihood of a dominant first-round victory"
+            },
+            "vote_fragmentation": {
+            "ideological_spread": "Candidates span center-right to left-wing, diluting votes across the political spectrum",
+            "no_runaway_leader": "No single candidate has overwhelming popularity or cross-party appeal to secure a majority initially"
+            }
+        },
+        "recommendation": "Verify results after the first round (Jan 28, 2024) and monitor official announcements from the Finnish Ministry of Justice."
     }
     
 ]

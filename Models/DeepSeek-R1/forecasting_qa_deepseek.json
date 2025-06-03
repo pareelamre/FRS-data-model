@@ -965,6 +965,719 @@
             }
         },
         "recommendation": "Verify results after the first round (Jan 28, 2024) and monitor official announcements from the Finnish Ministry of Justice."
+    },
+    {
+        "id": 31,
+        "question": "Will a US spot Ethereum ETF be approved in 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "regulatory_environment": {
+            "SEC_caution": "The SEC has historically been cautious about crypto ETFs, prioritizing investor protection and market stability. Spot ETFs face stricter scrutiny than futures-based products.",
+            "precedent": "No spot Bitcoin ETF was approved until January 2024, and Ethereum’s regulatory clarity (security vs. commodity) remains unresolved."
+            },
+            "application_status": {
+            "pending_reviews": "Multiple spot Ethereum ETF applications (e.g., BlackRock, Fidelity) were under SEC review in 2023, but none were approved by year-end.",
+            "delays_and_comment_periods": "The SEC repeatedly delayed decisions and sought public input, signaling unresolved concerns about market manipulation, custody, and liquidity."
+            },
+            "market_infrastructure": {
+            "custody_concerns": "SEC requires robust custody solutions for spot crypto ETFs, which were still under evaluation for Ethereum in 2023.",
+            "surveillance_agreements": "Lack of approved surveillance-sharing agreements (as seen in Bitcoin ETF delays) likely stalled Ethereum ETF approval."
+            },
+            "political_timing": {
+            "2024_election_cycle": "The SEC may have avoided controversial crypto decisions in late 2023 to minimize political backlash ahead of the 2024 U.S. elections."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "post_cutoff_developments": "Approvals in early 2024 (e.g., Bitcoin ETFs) suggest Ethereum ETFs may follow, but not within 2023."
+            }
+        },
+        "recommendation": "Track SEC filings and statements from issuers like BlackRock for updates on Ethereum ETF timelines."
+    },
+    {
+        "id": 32,
+        "question": "Will Yevgeny V. Prigozhin make a public appearance before 23 February 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.99
+        },
+        "rationale": {
+            "historical_context": {
+            "reported_death": "Yevgeny Prigozhin was confirmed by Russian authorities to have died in a plane crash on 23 August 2023. DNA testing verified his identity among the victims.",
+            "post_crash_evidence": "No credible evidence has emerged to suggest Prigozhin survived the crash, despite speculation in some fringe circles."
+            },
+            "political_context": {
+            "wagner_group_fate": "Following Prigozhin’s death, the Wagner Group was dissolved or absorbed into Russian state structures, eliminating his operational role.",
+            "kremlin_response": "The Kremlin has consistently affirmed his death, with no incentive to reverse this narrative."
+            },
+            "rationale_summary": "Given the confirmed circumstances of his death and the absence of credible counter-evidence, a public reappearance is impossible.",
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "conspiracy_theories": "Unsubstantiated claims of his survival exist but lack verifiable proof."
+            }
+        },
+        "recommendation": "Refer to official Russian investigations and reputable international news sources (e.g., BBC, Reuters) for verified updates."
+
+    },
+    {
+        "id": 33,
+        "question": "Will the Israeli High Court uphold the \"reasonableness\" law?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "legal_precedent": {
+            "judicial_activism": "The Israeli High Court has historically asserted its authority to invalidate laws that conflict with Basic Laws or democratic principles (e.g., 1997 residency rights case).",
+            "basic_laws": "Petitioners argue the law undermines the separation of powers and the Basic Law: Human Dignity and Liberty, which the court has previously cited to strike down legislation."
+            },
+            "political_context": {
+            "public_opposition": "The law is part of a contentious judicial overhaul that sparked mass protests, signaling public concern over erosion of checks and balances.",
+            "international_criticism": "Global allies (e.g., the U.S., EU) have raised concerns about democratic backsliding, potentially influencing the court's deliberations."
+            },
+            "judicial_philosophy": {
+            "court_composition": "The court’s current majority leans toward protecting judicial review as a cornerstone of Israeli democracy, despite political pressure.",
+            "separation_of_powers": "The law’s removal of \"reasonableness\" review risks concentrating unchecked power in the executive/legislative branches."
+            },
+            "uncertainty_factors": {
+            "political_pressure": "The Netanyahu government could challenge a ruling, escalating institutional conflict.",
+            "narrow_majority": "The court’s decision might hinge on a small margin, reflecting ideological splits among justices."
+            }
+        },
+        "recommendation": [
+            "Monitor the court’s published ruling and dissenting opinions for constitutional reasoning.",
+            "Track government reactions (e.g., threats to ignore the ruling, further legislative overhauls)."
+        ]
+    },
+    {
+        "id": 34,
+        "question": "Will Spain announce a snap general election before March 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "political_context": {
+            "recent_election": "Spain held a general election in July 2023. Pedro Sánchez (PSOE) secured a renewed mandate through a fragile coalition with regional parties (e.g., Junts, ERC).",
+            "coalition_stability": "Sánchez’s government has navigated early challenges (e.g., budget negotiations, amnesty law debates) without collapsing, reducing immediate pressure for an election."
+            },
+            "strategic_considerations": {
+            "opposition_weakness": "The conservative PP lacks sufficient allies to force a no-confidence vote. Leader Alberto Núñez Feijóo failed to form a government post-2023 election.",
+            "timing": "Snap elections are typically avoided unless coalition partners withdraw support. Current alliances show no signs of imminent breakdown."
+            },
+            "historical_precedent": {
+            "spanish_election_cycles": "Spain averages ~3.5 years between elections since 2015. A March 2024 snap election would be unusually soon after July 2023."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "coalition_risks": "Divisions over Catalan independence or budget disputes could destabilize Sánchez’s coalition, triggering an election."
+            }
+        },
+        "recommendation": [
+            "Monitor Catalan separatist parties’ support for Sánchez’s government.",
+            "Track parliamentary votes on contentious legislation (e.g., budgets, amnesty law)."
+        ]
+    },
+    {
+        "id": 35,
+        "question": "Will the 'Ending Agricultural Trade Suppression' Act pass in the US House of Representatives by January 3, 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "legislative_timeline": {
+            "congressional_calendar": "The 118th Congress adjourns on January 3, 2024. Passing a bill requires committee markup, floor scheduling, and voting—procedurally challenging in the final days of a session.",
+            "competing_priorities": "House focus is on must-pass legislation (e.g., government funding, NDAA), leaving limited time for niche agricultural bills."
+            },
+            "partisan_dynamics": {
+            "divided_government": "With a Republican-led House and Democratic-led Senate, bipartisan consensus is rare. Agricultural trade bills often face partisan splits over regulation and states' rights.",
+            "committee_progress": "No public record of the bill advancing through the House Agriculture Committee as of December 2023."
+            },
+            "historical_context": {
+            "similar_bills": "Previous agricultural trade bills (e.g., 2023 EATS Act) stalled due to lobbying (e.g., farm-state vs. environmental groups).",
+            "lame_duck_limitations": "Post-election sessions prioritize urgent matters; new bills rarely pass without pre-existing momentum."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "procedural_maneuvers": "Could be attached to a larger package, but unlikely given lack of prior movement."
+            }
+        },
+        "recommendation": [
+            "Track House Agriculture Committee updates and floor schedules via Congress.gov.",
+            "Monitor lobbying efforts from agricultural and environmental groups."
+        ]
+
+    },
+    {
+        "id": 36,
+        "question": "Will Elon Musk and Mark Zuckerberg engage in a cage fight at any point before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "context": {
+            "public_challenge": "The idea originated from a social media exchange in June 2023, where Musk and Zuckerberg jokingly agreed to a hypothetical fight, but no formal plans were ever announced.",
+            "subsequent_updates": "Both parties downplayed the seriousness of the challenge shortly afterward, with Musk citing scheduling conflicts and Zuckerberg moving on to other priorities."
+            },
+            "logistical_barriers": {
+            "legal_and_safety_concerns": "Organizing a sanctioned fight would require extensive legal agreements, safety protocols, and regulatory approvals, none of which were pursued.",
+            "scheduling_conflicts": "Both CEOs have demanding professional obligations (Tesla, SpaceX, Meta) and personal schedules, making coordination implausible."
+            },
+            "public_statements": {
+            "musk": "Musk stated in August 2023 that the fight was 'not happening' and called the idea 'absurd.'",
+            "zuckerberg": "Zuckerberg shifted focus to Meta’s projects and expressed no further interest in the stunt."
+            },
+            "lack_of_momentum": {
+            "no_venue_or_promotion": "No credible promoters, venues, or sponsors were linked to the event, confirming its status as a meme rather than a serious endeavor."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "publicity_stunts": "While unlikely, both figures are known for leveraging viral moments, but no evidence suggests revival of this idea."
+            }
+        },
+        "recommendation": "Follow official statements from Musk and Zuckerberg, though the event is virtually ruled out."
+    },
+    {
+        "id": 37,
+        "question": "Will OpenAI open-source GPT-3 before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "business_practices": {
+            "historical_precedent": "OpenAI has not open-sourced its flagship models (e.g., GPT-3, GPT-4), opting instead for controlled API access and commercial partnerships.",
+            "monetization_strategy": "OpenAI's revenue model relies on paid API access and enterprise solutions, which would be undermined by open-sourcing GPT-3."
+            },
+            "safety_and_control": {
+            "misuse_concerns": "Open-sourcing GPT-3 could enable malicious use (e.g., spam, disinformation), a risk OpenAI has historically cited to justify restricted access.",
+            "competitive_edge": "Keeping GPT-3 proprietary maintains OpenAI's technological advantage over competitors."
+            },
+            "technical_and_legal": {
+            "infrastructure_costs": "Open-sourcing requires ongoing maintenance and community support, which OpenAI may avoid to focus on newer models like GPT-4.",
+            "licensing_restrictions": "GPT-3's training data and architecture may include proprietary or licensed components that prevent open-sourcing."
+            },
+            "temporal_constraints": {
+            "2024_timeline": "With only weeks remaining in 2023 as of the training cutoff, there is insufficient time for OpenAI to pivot its strategy."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "policy_shifts": "Unlikely but possible changes in OpenAI's governance or external regulatory pressure could force open-sourcing."
+            }
+        },
+        "recommendation": "Track OpenAI’s official blog and developer communications for updates on model accessibility."
+    },
+    {
+        "id": 38,
+        "question": "Will OpenAI release a \"product\" after ChatGPT before 2024?",
+        "prediction": {
+            "answer": "Unlikely",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "product_release_patterns": {
+            "current_focus": "OpenAI has prioritized iterative updates to ChatGPT (e.g., GPT-4, plugins, enterprise features) over launching entirely new consumer-facing products.",
+            "timing_constraints": "With only weeks remaining in 2023, there is insufficient time to announce, develop, and launch a major new product."
+            },
+            "strategic_priorities": {
+            "enterprise_expansion": "OpenAI’s recent efforts (e.g., GPT-4 API access, ChatGPT Enterprise) focus on monetizing existing infrastructure rather than new standalone products.",
+            "safety_and_governance": "Regulatory scrutiny and internal safety reviews may slow the release of novel products."
+            },
+            "historical_precedent": {
+            "product_cycle": "OpenAI typically spaces major releases by 12–18 months (e.g., GPT-3 in 2020, ChatGPT in 2022). A 2023 product would break this cadence."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "stealth_developments": "OpenAI could surprise-launch a product, but no credible leaks or announcements suggest this."
+            }
+        },
+        "recommendation": "Monitor OpenAI’s official blog and developer conferences for unexpected announcements."
+    },
+    {
+        "id": 39,
+        "question": "Will OpenAI release a finetuning API for GPT-4 before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "product_strategy": {
+            "prioritization": "OpenAI’s post-ChatGPT focus has been on enterprise features (e.g., GPT-4 API access, ChatGPT Enterprise) and safety/alignment improvements, not expanding customization tools.",
+            "historical_pattern": "Finetuning APIs for prior models (e.g., GPT-3.5) were released months after the base model launch. GPT-4’s complexity suggests a longer development cycle."
+            },
+            "technical_hurdles": {
+            "scaling_challenges": "GPT-4’s size and resource demands make finetuning computationally expensive and risky for public API access without robust infrastructure.",
+            "safety_concerns": "Open-sourcing finetuning tools could increase misuse risks (e.g., biased/harmful outputs), which conflicts with OpenAI’s cautious deployment approach."
+            },
+            "timeline_constraints": {
+            "remaining_2023_window": "With only weeks left in 2023, OpenAI lacks time to announce, test, and deploy a stable finetuning API."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "stealth_launch": "A surprise release is possible but unlikely given the lack of developer previews or official hints."
+            }
+        },
+        "recommendation": "Track OpenAI’s developer blogs and API documentation updates for signals of finetuning capabilities."
+
+    },
+    {
+        "id": 40,
+        "question": "Will Ukraine regain control of the Zaporizhzhia Nuclear Power Plant before January 1, 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "military_context": {
+            "russian_entrenchment": "The plant has been under Russian control since March 2022, with fortified defenses. Ukraine’s counteroffensive (2023) made limited territorial gains in the region, and retaking the ZNPP would require a major breakthrough.",
+            "strategic_prioritization": "Ukraine’s military efforts are focused on other fronts (e.g., Donbas, Kherson), with limited resources allocated to directly challenging Russia’s hold on the ZNPP."
+            },
+            "geopolitical_factors": {
+            "nuclear_safety_concerns": "International pressure (IAEA, UN) to avoid combat near the plant reduces the likelihood of a direct Ukrainian assault, which could risk a nuclear disaster.",
+            "diplomatic_stalemate": "Negotiations to demilitarize the ZNPP have stalled, with no viable pathway for peaceful Ukrainian control before 2024."
+            },
+            "logistical_challenges": {
+            "resource_allocation": "Retaking the ZNPP would require diverting significant manpower and equipment from other critical fronts, which Ukraine is unlikely to prioritize given the risks.",
+            "russian_supply_lines": "Russia maintains logistical routes to the plant, complicating Ukrainian efforts to isolate and recapture it."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "sudden_military_shifts": "Unforeseen Russian withdrawal or Ukrainian tactical success could alter the calculus, but this is improbable given entrenched positions."
+            }
+        },
+        "recommendation": "Monitor updates from the IAEA and Ukrainian/Russian military reports for shifts in the ZNPP’s status."
+    },
+    {
+        "id": 41,
+        "question": "Will the US Housing Market crash in 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "economic_indicators": {
+            "interest_rates": "The Federal Reserve raised rates in 2023 to combat inflation, cooling demand but not collapsing prices. Mortgage rates peaked near 8% but stabilized.",
+            "inventory_levels": "Housing supply remained constrained (historically low inventory), preventing a price crash despite reduced buyer activity.",
+            "employment": "Strong labor market (sub-4% unemployment) supported mortgage repayment capacity, limiting foreclosures."
+            },
+            "market_fundamentals": {
+            "demand_supply_balance": "Persistent undersupply of homes (years of underbuilding) cushioned prices even as sales slowed.",
+            "equity_cushion": "Most homeowners have significant equity (avg. ~70% LTV), reducing forced selling risks."
+            },
+            "historical_context": {
+            "2008_comparison": "No subprime crisis or lax lending standards in 2023. Post-2008 regulations (e.g., stricter underwriting) reduced systemic risk."
+            },
+            "regional_variation": {
+            "local_corrections": "Some overvalued markets (e.g., Boise, Austin) saw price declines, but not indicative of a nationwide crash."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "Unmodeled risks (e.g., geopolitical shocks, unexpected recession) could alter dynamics post-cutoff."
+            }
+        },
+        "recommendation": [
+            "Track Case-Shiller Home Price Index and FHFA reports for price trends.",
+            "Monitor Fed policy shifts and unemployment data for economic health signals."
+        ]
+    },
+    {
+        "id": 42,
+        "question": "Will there be more than 10 ministerial resignations in Rishi Sunak\u2019s government before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_context": {
+            "resignation_trends": "UK governments rarely see double-digit ministerial resignations in a single year under stable leadership. Sunak’s predecessors (e.g., Boris Johnson) faced higher turnover due to scandals, but Sunak’s tenure has been comparatively stable.",
+            "current_count": "As of December 2023, Sunak’s government has seen ~5-7 resignations (e.g., Dominic Raab, Gavin Williamson, Nadhim Zahawi)."
+            },
+            "political_environment": {
+            "party_stability": "Sunak has worked to consolidate control over the Conservative Party, reducing internal rebellions compared to the Johnson/Truss eras.",
+            "election_preparation": "With a 2024 general election looming, ministers are incentivized to avoid destabilizing resignations."
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "Only weeks remain in 2023, making additional resignations unlikely to reach the 10+ threshold."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "black_swan_events": "A major scandal or policy crisis could trigger a wave of resignations, but this is improbable in the short term."
+            }
+        },
+        "recommendation": [
+            "Track UK parliamentary records and news reports for ministerial changes.",
+            "Monitor Conservative Party unity ahead of the 2024 election."
+        ]
+    },
+    {
+        "id": 43,
+        "question": "Will Israel still be rated \"Free\" in the Freedom in the World 2024 Report (covering the year 2023)?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.75
+        },
+        "rationale": {
+            "political_rights": {
+            "judicial_overhaul_impact": "While Israel’s 2023 judicial overhaul proposals sparked mass protests and concerns about democratic backsliding, the reforms were not fully implemented by year-end. Freedom House likely views this as a significant threat but may wait to see implementation before downgrading.",
+            "electoral_process": "Israel’s 2022 elections were deemed free and fair, and no major electoral issues occurred in 2023."
+            },
+            "civil_liberties": {
+            "protests_and_expression": "Mass anti-government protests demonstrated robust freedom of assembly and expression, though reports of police clashes and legislative efforts to restrict protests raised concerns.",
+            "media_freedom": "Israel retains a vibrant, critical press, but pressures on media (e.g., threats to public broadcasting) were noted."
+            },
+            "rule_of_law": {
+            "judicial_independence": "The attempted weakening of judicial review via legislative efforts posed risks, but court independence remained intact in 2023."
+            },
+            "minority_rights": {
+            "treatment_of_palestinians": "Systemic discrimination against Arab-Israeli citizens and policies in occupied territories continued to weigh on Israel’s score, though these are longstanding issues."
+            },
+            "historical_context": {
+            "previous_ratings": "Israel was rated 'Free' in 2023 (score: 76/100), with critiques focused on occupation and minority rights. The 2024 report may reflect incremental erosion but not a categorical shift."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "reporting_lag": "Freedom House’s assessment may not fully capture late-2023 developments, such as post-October 7th wartime measures."
+            }
+        },
+        "recommendation": [
+            "Review the Freedom in the World 2024 report for specific scoring changes.",
+            "Monitor post-2023 developments, including wartime civil liberties restrictions."
+        ]
+    },
+    {
+        "id": 44,
+        "question":"Will the WHO identify a new SARS-CoV-2 Variant of Concern before 2024?",
+         "prediction": {
+            "answer": "Possible, but unlikely",
+            "confidence": 0.6
+        },
+        "rationale": {
+            "current_trends": {
+            "variant_evolution": "SARS-CoV-2 continues to evolve, but recent variants (e.g., XBB sublineages) have shown incremental changes rather than significant antigenic shifts.",
+            "immunity_levels": "High global immunity from vaccines and prior infections reduces the competitive advantage of new variants, slowing their dominance."
+            },
+            "surveillance_systems": {
+            "genomic_monitoring": "Robust global surveillance systems are in place, but no highly divergent variant with concerning traits was widely reported as of December 2023."
+            },
+            "who_criteria": {
+            "voc_threshold": "The WHO designates VOCs only for variants with proven increased transmissibility, severity, or immune evasion. Recent variants (e.g., BA.2.86) remain under monitoring but lack sufficient evidence for VOC classification."
+            },
+            "temporal_constraints": {
+            "remaining_timeframe": "With only weeks left in 2023, the likelihood of a new VOC emerging and being confirmed before 2024 is reduced."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "unpredictable_mutations": "A sudden emergence of a highly mutated variant could prompt a rapid VOC designation, but this is improbable in the short term."
+            }
+        },
+        "recommendation": [
+            "Monitor WHO and public health agency reports for variant updates.",
+            "Track global genomic surveillance dashboards (e.g., GISAID, CoVariants)."
+        ]
+    },
+    {
+        "id": 45,
+        "question": "Will the total number of people staying in NYC homeless shelters exceed 100,000 for any day of 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_data": {
+            "pre-2023_trends": "In 2022, NYC’s nightly shelter population averaged ~70,000–80,000 individuals, with peaks below 90,000. The highest recorded daily count in NYC history (as of 2022) was ~63,000 in 2019.",
+            "capacity_constraints": "NYC’s shelter system has never approached 100,000 daily occupants due to physical and logistical limitations."
+            },
+            "2023_context": {
+            "economic_and_policy_factors": "While inflation, rising rents, and post-pandemic eviction protections expiring in 2023 increased housing instability, these factors did not trigger a sudden 25–40% surge in shelter demand.",
+            "city_response": "NYC expanded shelter capacity and programs (e.g., rental assistance, hotel conversions) to manage homelessness, preventing catastrophic overcrowding."
+            },
+            "data_verification": {
+            "reported_numbers": "Public reports from NYC’s Department of Homeless Services (DHS) and Coalition for the Homeless indicate 2023 shelter populations remained below 100,000, aligning with pre-existing trends."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "December 2023",
+            "reporting_lag": "Final 2023 data may not have been fully published, but no credible reports suggest such an unprecedented spike."
+            }
+        },
+        "recommendation": [
+            "Review official DHS reports and advocacy group publications (e.g., Coalition for the Homeless) for finalized 2023 data.",
+            "Monitor post-2023 trends in housing affordability and shelter utilization."
+        ]
+    },
+    {
+        "id": 46,
+        "question": "Will civil war break out in Israel before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_data": {
+            "pre-2023_stability": "Israel has faced internal divisions (e.g., secular-religious tensions, Arab-Jewish relations) but has avoided civil war through democratic institutions, coalition governance, and shared external security threats.",
+            "conflict_management": "Historical crises (e.g., political assassinations, mass protests) have been resolved via elections, judicial processes, or negotiated agreements."
+            },
+            "2023_context": {
+            "domestic_tensions": "Significant polarization over judicial reforms in 2023 sparked mass protests and political brinkmanship, but no widespread armed mobilization.",
+            "geopolitical_factors": "External threats (e.g., Hamas, Hezbollah, Iran) and Israel’s security-focused culture often unify disparate groups against common enemies."
+            },
+            "data_verification": {
+            "expert_analyses": "Think tanks (e.g., International Crisis Group) and regional analysts emphasize risks of instability but deem civil war unlikely due to institutional resilience and lack of armed factions seeking regime overthrow.",
+            "government_actions": "Efforts to de-escalate judicial reform disputes and maintain coalition governance suggest a preference for political solutions."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "trigger_events": "Unforeseen escalations (e.g., unilateral government overreach, extremist violence) could destabilize institutions, though not necessarily lead to civil war."
+            }
+        },
+        "recommendation": [
+            "Monitor Israeli government actions on judicial reforms, coalition stability, and security responses to regional threats.",
+            "Consult updates from conflict-resolution organizations (e.g., Crisis Group) and Israeli civil society groups tracking polarization."
+        ]
+    },
+    {
+        "id": 47,
+        "question": "Will at least one mink farm worker die from any strain of bird flu in 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "historical_context": {
+            "mink_farm_outbreaks": "In 2022–2023, H5N1 outbreaks occurred on mink farms (e.g., Spain), leading to mass culling. While zoonotic transmission to workers was a concern, no confirmed human fatalities were reported from these incidents.",
+            "human_cases": "Globally, H5N1 human infections are rare and typically non-fatal with proper treatment. Most cases involve direct contact with infected birds, not minks."
+            },
+            "2023_data": {
+            "reported_incidents": "No documented human deaths linked to mink farm bird flu outbreaks were reported in 2023 by major health organizations (WHO, CDC) as of October 2023.",
+            "surveillance_limitations": "Underreporting in regions with lax monitoring could obscure cases, but no credible evidence suggests fatal worker infections occurred."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "post_cutoff_events": "Late 2023 data (Nov–Dec) is unavailable. However, high-profile fatalities would likely have been reported by global health agencies by now."
+            }
+        },
+        "recommendation": [
+            "Review WHO and CDC updates on H5N1 zoonotic transmission in 2023.",
+            "Cross-reference regional health reports from countries with mink farming industries (e.g., Denmark, Spain, China)."
+        ]
+    },
+    {
+        "id": 48,
+        "question": "Will there be at least 10,000 confirmed deaths due to H5N1 before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_data": {
+            "cumulative_cases": "Since its emergence in 1997, H5N1 has caused ~870 confirmed human cases and ~450 deaths globally (WHO data as of October 2023).",
+            "fatality_rate": "While H5N1 has a high case fatality rate (~53%), human-to-human transmission remains extremely rare, limiting large-scale outbreaks."
+            },
+            "2023_context": {
+            "outbreak_reports": "No significant surge in H5N1 human cases was reported in 2023. Most infections remained sporadic and linked to poultry exposure.",
+            "surveillance_systems": "Global health networks (e.g., WHO, CDC) actively monitor outbreaks, making undetected mass fatalities unlikely."
+            },
+            "biological_factors": {
+            "transmission_limits": "H5N1 is poorly adapted to human transmission, requiring direct animal contact. No sustained human-to-human spread has been documented."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "mutation_risk": "A genetic shift enabling efficient human transmission could theoretically cause rapid spread, but no such mutation was observed pre-cutoff."
+            }
+        },
+        "recommendation": [
+            "Verify post-October 2023 WHO reports for late-2023 H5N1 case updates.",
+            "Monitor research on viral mutations (e.g., via GISAID or WHO FluNet) for changes in transmissibility."
+        ]
+    },
+    {
+        "id": 49,
+        "question": "Will Ukraine be confirmed to have used chemical weapons against Russian forces by January 1, 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_data": {
+            "no_confirmed_use": "As of October 2023, there are no verified reports by international bodies (e.g., OPCW, UN) confirming Ukraine's use of chemical weapons. Both sides have accused each other, but claims lack independent corroboration.",
+            "ukraine_compliance": "Ukraine is a signatory to the Chemical Weapons Convention (CWC) and has consistently denied possessing or using such weapons."
+            },
+            "2023_context": {
+            "warfare_allegations": "Russian claims of Ukrainian chemical weapons use in 2022–2023 were widely dismissed as disinformation by Western governments and watchdog groups.",
+            "investigation_limitations": "OPCW investigations require time and access to conflict zones, which are often impeded by active hostilities and political barriers."
+            },
+            "geopolitical_factors": {
+            "propaganda_dynamics": "Allegations of chemical weapons use are frequently weaponized in information warfare, complicating verification.",
+            "international_response": "Confirmed use would trigger severe diplomatic and military consequences for Ukraine, including potential loss of Western support."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "escalation_risks": "A sudden, verified incident could alter the assessment, but no credible evidence suggests Ukraine has crossed this threshold."
+            }
+        },
+        "recommendation": [
+            "Monitor OPCW and UN reports for updates on chemical weapons investigations in Ukraine.",
+            "Cross-reference claims with independent conflict monitors (e.g., Bellingcat, Conflict Armament Research)."
+        ]
+    },
+    {
+        "id": 50,
+        "question": "Will there be any reported human-to-human transmission of H5N1 before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_context": {
+            "transmission_patterns": "H5N1 primarily spreads from birds to humans. Sustained human-to-human transmission has never been confirmed, though rare, limited household/cluster cases (e.g., Thailand 2004, Indonesia 2006) were suspected but not conclusively proven.",
+            "case_fatality_rate": "High mortality (~53% in confirmed cases), but low transmissibility between humans limits outbreak potential."
+            },
+            "2023_data": {
+            "who_reports": "As of October 2023, the WHO reported no confirmed human-to-human H5N1 transmission. All cases in 2023 were linked to poultry exposure.",
+            "genomic_surveillance": "No mutations enabling efficient human-to-human spread were detected in sequenced H5N1 strains up to October 2023."
+            },
+            "biological_factors": {
+            "viral_adaptation": "H5N1 remains poorly adapted to human respiratory cells, requiring prolonged direct contact for potential transmission.",
+            "avian_host_preference": "The virus’s hemagglutinin protein binds preferentially to avian cell receptors, limiting human infectivity."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "mutation_risk": "A sudden genetic shift (e.g., reassortment with seasonal flu) could enable transmission, but no evidence of this exists pre-cutoff.",
+            "underreporting": "Isolated cases in regions with weak health systems might go undetected, but sustained transmission would likely trigger global alerts."
+            }
+        },
+        "recommendation": [
+            "Monitor WHO and CDC updates for late-2023 H5N1 case reports.",
+            "Track GISAID or other genomic databases for emerging mutations in H5N1 strains."
+        ]
+    },
+    {
+        "id": 51,
+        "question": "Will Kevin McCarthy visit Taiwan in 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "historical_context": {
+            "precedent": "In August 2022, then-House Speaker Nancy Pelosi visited Taiwan, prompting military and economic retaliation from China. Subsequent high-level U.S. visits (e.g., delegations in 2023) were lower-profile to avoid escalation.",
+            "china_taiwan_tensions": "China strongly opposes official foreign engagement with Taiwan, which it views as a breakaway province."
+            },
+            "2023_context": {
+            "mccarthy_statements": "McCarthy publicly expressed interest in visiting Taiwan in early 2023 but later deferred plans amid U.S.-China diplomatic efforts to stabilize relations.",
+            "biden_administration_stance": "The Biden administration discouraged high-profile congressional visits to Taiwan in 2023 to avoid provoking China during sensitive negotiations."
+            },
+            "geopolitical_factors": {
+            "u.s.-china_diplomacy": "In late 2023, both nations sought to ease tensions (e.g., APEC summit meetings), making a provocative visit less likely.",
+            "security_risks": "A McCarthy visit would risk Chinese military drills near Taiwan, economic sanctions, and further deterioration of bilateral ties."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "last-minute_developments": "While unlikely, unannounced travel could occur post-cutoff, but logistical and political barriers would complicate such a move."
+            }
+        },
+        "recommendation": [
+            "Verify post-October 2023 U.S. congressional travel disclosures and Taiwanese government announcements.",
+            "Monitor U.S.-China diplomatic channels for reactions to congressional Taiwan engagements."
+        ]
+    },
+    {
+        "id": 52,
+        "question": "Will F-22 or F-35 fighter jets be pledged to Ukraine by January 1, 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_data": {
+            "current_military_aid": "As of October 2023, Western military aid to Ukraine has focused on Soviet-era jets (e.g., MiG-29s), artillery, air defense systems, and tanks. The U.S. approved F-16 training for Ukrainian pilots but has not pledged F-16s, let alone advanced 5th-gen fighters like F-22/F-35.",
+            "f-22_export_ban": "The F-22 Raptor is prohibited for export under U.S. law (Obey Amendment, 1998). No exceptions have been made, even for close allies.",
+            "f-35_geopolitical_restrictions": "F-35s are only exported to trusted NATO allies and partners (e.g., Israel, Japan). Transferring them to a non-allied conflict zone risks technology leakage to Russia."
+            },
+            "2023_context": {
+            "ukraine_requests": "Ukraine has publicly sought F-16s but not F-22/F-35s, acknowledging the impracticality of acquiring 5th-gen jets mid-war.",
+            "u.s._policy": "The Biden administration has avoided escalatory measures like providing long-range missiles or advanced jets directly to Ukraine, prioritizing deconfliction with Russia."
+            },
+            "logistical_factors": {
+            "training_infrastructure": "F-35s require years of training and specialized maintenance infrastructure, which Ukraine lacks. Even F-16 transitions are projected to take 6–12 months.",
+            "production_bottlenecks": "Global F-35 production is backlogged, with existing orders from partner nations delaying availability for new recipients."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "policy_shift_risk": "A sudden U.S./allied decision to escalate aid could theoretically override current constraints, but no such signals exist as of the cutoff date."
+            }
+        },
+        "recommendation": [
+            "Monitor U.S. Congress debates and Pentagon announcements for changes to arms export policies.",
+            "Track Ukrainian pilot training progress on Western jets (e.g., F-16s) as a proxy for long-term capability shifts."
+        ]
+    },
+    {
+        "id": 53,
+        "question": "Will there no longer be any authorized COVID therapeutic in the U.S. in 2023?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_data": {
+            "current_authorizations": "As of October 2023, multiple COVID-19 therapeutics remain FDA-authorized, including Paxlovid (nirmatrelvir/ritonavir), remdesivir (Veklury), and Lagevrio (molnupiravir).",
+            "regulatory_history": "The FDA periodically revises authorizations based on efficacy against circulating variants (e.g., monoclonal antibodies like bebtelovimab lost authorization in 2023), but antivirals remain widely available."
+            },
+            "2023_context": {
+            "public_health_need": "COVID-19 remains a public health concern, necessitating continued access to treatments for high-risk populations.",
+            "no_wholesale_revocation": "No announcements or evidence suggest the FDA plans to revoke all therapeutic authorizations by year-end 2023."
+            },
+            "regulatory_factors": {
+            "eua_framework": "Emergency Use Authorizations (EUAs) for COVID-19 therapeutics are withdrawn only if alternatives exist or efficacy is disproven, which has not occurred across all drug classes.",
+            "ongoing_reviews": "The FDA continues to monitor therapeutic performance, but no systemic deauthorization is underway."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "post_cutoff_actions": "Late 2023 regulatory changes could theoretically occur, but abrupt revocation of all therapeutics without replacement is highly improbable."
+            }
+        },
+        "recommendation": [
+            "Review FDA updates on COVID-19 therapeutic authorizations (e.g., PAXLOVID, VEKLURY).",
+            "Monitor CDC guidance for treatment recommendations in high-risk groups."
+        ]
+    },
+    {
+        "id": 54,
+        "question": "Will the President of Zimbabwe at the end of 2023 represent the ZANU-PF party?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_context": {
+            "zanu-pf_dominance": "ZANU-PF has governed Zimbabwe since independence in 1980, maintaining power through elections and political control.",
+            "emmerson_mnangagwa": "Incumbent President Emmerson Mnangagwa (ZANU-PF) has held office since 2017, succeeding Robert Mugabe."
+            },
+            "2023_context": {
+            "august_2023_elections": "ZANU-PF claimed victory in the August 2023 general elections, though opposition and observers alleged irregularities.",
+            "post-election_stability": "Despite disputes, Mnangagwa and ZANU-PF retained control of government institutions, ensuring continuity."
+            },
+            "political_factors": {
+            "opposition_weakness": "The opposition CCC (Citizens Coalition for Change) faced internal divisions and legal challenges, limiting its ability to challenge ZANU-PF's dominance.",
+            "institutional_control": "ZANU-PF maintains strong influence over electoral processes, security forces, and the judiciary, reducing risks of leadership changes."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "post-election_unrest": "Post-election protests or internal ZANU-PF disputes could theoretically destabilize leadership, but no credible threats emerged by the cutoff date."
+            }
+        },
+        "recommendation": [
+            "Review post-October 2023 reports from Zimbabwean electoral commissions and international observers.",
+            "Monitor ZANU-PF party dynamics and opposition activities for shifts in political stability."
+        ]
+    },
+    {
+        "id": 55,
+        "question": "Will there be a US government shutdown before January 1, 2024?"
     }
     
 ]

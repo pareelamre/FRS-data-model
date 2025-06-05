@@ -1677,7 +1677,183 @@
     },
     {
         "id": 55,
-        "question": "Will there be a US government shutdown before January 1, 2024?"
+        "question": "Will there be a US government shutdown before January 1, 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.65
+        },
+        "rationale": {
+            "historical_context": {
+            "recent_near_shutdown": "A 45-day continuing resolution (CR) passed on September 30, 2023, averted an October shutdown but set a new deadline of November 17, 2023.",
+            "partisan_brinkmanship": "Government shutdowns often result from disputes over spending priorities or policy riders, as seen in 2013 (ACA defunding) and 2018–2019 (border wall funding)."
+            },
+            "2023_context": {
+            "house_republican_divisions": "Speaker Mike Johnson faces pressure from hardline GOP factions demanding spending cuts and policy concessions (e.g., border security, Ukraine aid), complicating bipartisan negotiations.",
+            "senate_democratic_resistance": "The Democratic-controlled Senate and White House oppose steep cuts, creating a high risk of stalemate if no compromise is reached by November 17."
+            },
+            "key_factors": {
+            "cr_extension_likelihood": "Congress may pass another short-term CR to delay a shutdown, but hardliners in the House GOP reject temporary fixes, increasing the risk of a lapse.",
+            "election_year_pressure": "Lawmakers may seek to avoid a pre-2024 election shutdown, but brinkmanship over contentious issues (e.g., Ukraine aid) could trigger a brief closure."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "volatile_negotiations": "Post-cutoff developments (e.g., bipartisan breakthroughs or escalations) could alter outcomes, but polarization suggests a shutdown remains plausible."
+            }
+        },
+        "recommendation": [
+            "Track House and Senate negotiations on appropriations bills or CR extensions ahead of November 17.",
+            "Monitor statements from congressional leadership and the White House for signs of compromise or deadlock."
+        ]
+    },
+    {
+        "id": 56,
+        "question": "Will Kevin McCarthy be Speaker of the House on January 1, 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_data": {
+            "mccarthy_ouster": "Kevin McCarthy was removed as Speaker of the House on October 3, 2023, following a motion to vacate led by hardline Republicans. He is the first Speaker in U.S. history to be ousted via this mechanism.",
+            "post-ouster_elections": "After weeks of deadlock, Rep. Mike Johnson (R-LA) was elected Speaker on October 25, 2023, consolidating GOP support."
+            },
+            "2023_context": {
+            "political_dynamics": "McCarthy's removal reflected deep divisions within the House GOP. His concessions to far-right members during his January 2023 election (e.g., allowing a single member to trigger a motion to vacate) ultimately led to his downfall.",
+            "no_path_to_restoration": "McCarthy declined to run for Speaker again after his ouster, and the House moved forward under new leadership to address legislative priorities (e.g., government funding, Ukraine aid)."
+            },
+            "key_factors": {
+            "party_unity_efforts": "Post-McCarthy, Republicans prioritized rallying behind Johnson to avoid further chaos and project stability ahead of the 2024 elections.",
+            "mccarthy's_legacy": "McCarthy retained no formal leadership role post-ouster and signaled no intention to reclaim the Speakership in 2023."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "unforeseen_events": "Theoretical scenarios (e.g., Johnson’s resignation, GOP revolt) could create a leadership vacuum, but McCarthy’s return remained implausible given his prior removal and lack of support."
+            }
+        },
+        "recommendation": [
+            "Review House voting records and GOP caucus statements post-October 2023 to confirm leadership continuity.",
+            "Analyze post-ouster political dynamics within the House GOP to assess long-term implications for McCarthy’s influence."
+        ]
+    },
+    {
+        "id": 57,
+        "question": "Will the US FDA authorize a new vaccine targeting COVID-19 in 2023?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.9
+        },
+        "rationale": {
+            "historical_context": {
+            "existing_authorizations": "The FDA has authorized updated COVID-19 vaccines annually to address emerging variants (e.g., 2022-2023 bivalent boosters targeting Omicron subvariants).",
+            "regulatory_process": "The FDA maintains an expedited review process for COVID-19 vaccines under Emergency Use Authorization (EUA) or full approval pathways."
+            },
+            "2023_context": {
+            "variant-specific_updates": "In September 2023, the FDA authorized updated mRNA vaccines (Pfizer/BioNTech, Moderna) targeting the XBB.1.5 Omicron subvariant.",
+            "novavax_authorization": "The FDA also authorized an updated Novavax protein-based COVID-19 vaccine in October 2023."
+            },
+            "key_factors": {
+            "public_health_need": "Ongoing COVID-19 circulation and variant evolution necessitate updated vaccines to maintain immunity.",
+            "manufacturer_submissions": "Vaccine developers submitted data to the FDA in 2023 for variant-specific formulations."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "post_cutoff_actions": "No additional vaccines were authorized in October–December 2023 per pre-cutoff data, but minor updates (e.g., new formulations) could occur."
+            }
+        },
+        "recommendation": [
+            "Verify FDA announcements from Q4 2023 for late-year authorizations.",
+            "Review CDC guidance on 2023-2024 COVID-19 vaccine recommendations."
+        ]
+    },
+    {
+        "id": 58,
+        "question": "Will the United States default on its sovereign debt before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_context": {
+            "debt_ceiling_precedent": "The U.S. has never defaulted on its sovereign debt. Congress has historically raised or suspended the debt ceiling to avoid default, even during partisan standoffs (e.g., 2011, 2013).",
+            "2023_debt_ceiling_deal": "In June 2023, Congress passed the Fiscal Responsibility Act, suspending the debt ceiling until January 1, 2025, eliminating default risk until after 2024."
+            },
+            "2023_context": {
+            "treasury_measures": "The U.S. Treasury retains tools like \"extraordinary measures\" to manage cash flow if needed, but the 2025 suspension negates immediate deadlines.",
+            "global_financial_stakes": "A U.S. default would destabilize global markets, incentivizing bipartisan cooperation to prevent it."
+            },
+            "key_factors": {
+            "political_incentives": "Both parties recognize the catastrophic economic consequences of default, driving last-minute compromises despite ideological divisions.",
+            "debt_ceiling_suspension": "The 2023 agreement removes the debt ceiling as a risk factor until 2025, ensuring liquidity through 2024."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "unforeseen_crises": "While theoretically possible, no plausible scenario (e.g., government shutdowns, political dysfunction) would likely override the 2023 debt ceiling suspension."
+            }
+        },
+        "recommendation": [
+            "Monitor U.S. Treasury announcements and congressional budget negotiations for post-2025 debt ceiling risks.",
+            "Track global bond market reactions to U.S. fiscal policy developments."
+        ]
+    },
+    {
+        "id": 59,
+        "question": "Will a member of the United States Congress introduce legislation limiting the use of LLMs before January 1, 2024?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_context": {
+            "ai_regulation_momentum": "Congress has increasingly focused on AI regulation in 2023, with bipartisan proposals addressing AI ethics, transparency, and risks (e.g., the **AI Accountability Act**, **Algorithmic Accountability Act**).",
+            "llm-specific_concerns": "Lawmakers have raised concerns about LLM-related risks, such as misinformation, bias, and labor impacts, in hearings and public statements."
+            },
+            "2023_context": {
+            "proposed_bills": "Multiple bills targeting AI systems (e.g., requiring transparency, banning discriminatory algorithms) were introduced in 2023, though none explicitly named LLMs. However, broader AI bills could implicitly limit LLM use cases.",
+            "political_urgency": "High-profile LLM advancements (e.g., ChatGPT, GPT-4) and public debate over AI safety have pressured Congress to act, increasing the likelihood of targeted legislation."
+            },
+            "key_factors": {
+            "narrow_scope_likelihood": "Legislation may focus on specific LLM applications (e.g., election interference, deepfakes) rather than blanket bans, aligning with existing regulatory efforts in tech.",
+            "bipartisan_support": "AI regulation has bipartisan traction, with lawmakers like Sen. Schumer (D) and Rep. Obernolte (R) advocating for guardrails."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "legislative_pace": "Congressional gridlock over budget/foreign aid could delay AI bills, but symbolic proposals are still likely to emerge before 2024."
+            }
+        },
+        "recommendation": [
+            "Track proposed bills on Congress.gov using keywords like 'AI,' 'algorithmic systems,' or 'generative AI.'",
+            "Monitor statements from the Senate AI Insight Forums or House Subcommittees on Tech for legislative signals."
+        ]
+    },
+    {
+        "id": 60,
+        "question": "In 2023 will the UK hold a general election?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_context": {
+            "fixed-term_parliament_act": "Under the Dissolution and Calling of Parliament Act 2022, the Prime Minister retains authority to call elections, but the next general election is not legally required until January 2025.",
+            "2019_election": "The last UK general election was held in December 2019. The next election is expected in 2024/2025, unless called earlier."
+            },
+            "2023_context": {
+            "political_stability": "Despite internal Conservative Party challenges, PM Rishi Sunak’s government focused on economic recovery and policy continuity, avoiding early electoral risks.",
+            "public_opinion_polls": "Conservatives trailed Labour significantly in 2023 polls, disincentivizing an early election call."
+            },
+            "key_factors": {
+            "no_early_election_signals": "Sunak consistently ruled out a 2023 election, emphasizing governance priorities over electoral politics.",
+            "legislative_calendar": "No parliamentary motions or dissolution requests were tabled in 2023 to trigger an election."
+            },
+            "uncertainty_factors": {
+            "training_cutoff": "October 2023",
+            "constitutional_crisis": "A theoretical no-confidence vote or government collapse could force an election, but no such scenario materialized."
+            }
+        },
+        "recommendation": [
+            "Review UK parliamentary records for dissolution requests or motions of no confidence in 2023.",
+            "Monitor statements from 10 Downing Street and party leaders for election timing signals."
+        ]
     }
     
 ]

@@ -2110,5 +2110,44 @@
             "Assess the influence of fundraising numbers and grassroots support on each candidate's viability."
         ],
         "ground_truth": "no"
+    },
+    {
+        "id": 68,
+        "question": "In 2023 will there be more than 25 million confirmed COVID cases in China?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "historical_context": {
+            "previous_outbreaks": "China experienced a significant surge in COVID-19 cases following the relaxation of its zero-COVID policy in late 2022.",
+            "case_reporting": "Official case numbers were initially underreported due to reduced testing and changes in reporting protocols."
+            },
+            "2023_context": {
+            "ongoing_transmission": "Despite decreased testing, anecdotal evidence and indirect indicators (e.g., hospitalizations, pharmacy sales) suggested sustained transmission in 2023.",
+            "vaccination_efforts": "China's vaccination campaign continued, but the effectiveness of existing vaccines against emerging variants was a concern."
+            },
+            "key_factors": {
+            "population_size": "China's large population (~1.4 billion) meant that even a relatively low infection rate could result in a high absolute number of cases.",
+            "variant_prevalence": "The spread of more transmissible variants, such as XBB, could drive up case numbers in 2023.",
+            "winter_season": "The winter season potentially increased transmission due to factors like indoor gatherings and respiratory virus seasonality."
+            },
+            "uncertainty_factors": {
+            "policy_changes": "Shifts in China's COVID-19 policies, such as reinstating restrictions or altering testing strategies, could influence case detection and reporting.",
+            "new_variants": "The emergence of new variants could affect transmission rates and vaccine effectiveness, impacting case numbers."
+            }
+        },
+        "recommendation": [
+            "Monitor China's National Bureau of Statistics and health authority reports for updates on COVID-19 cases and related indicators.",
+            "Track international health organization assessments (e.g., WHO) for insights into China's COVID-19 situation.",
+            "Analyze trends in related metrics (e.g., hospitalizations, deaths, absenteeism) to infer the trajectory of the outbreak."
+        ]
+    },
+    {
+        "id": 69,
+        "question": "On January 1, 2024, will the Kerch Bridge be destroyed, such that no vehicle can pass over it?",
+        "ground_truth": "no"
+
     }
 ]

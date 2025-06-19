@@ -2025,5 +2025,71 @@
             "Evaluate the strategic decisions made by the DeSantis campaign, such as resource allocation and messaging, to determine their potential effectiveness in challenging Trump's lead."
         ],
         "ground_truth": "no"
+    },
+    {
+        "id": 68,
+        "question": "In 2023 will there be more than 25 million confirmed COVID cases in China?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "historical_context": {
+            "zero_covid_policy": "China's abrupt relaxation of its zero-COVID policy in December 2022 led to a massive wave of infections, with estimates suggesting hundreds of millions of cases.",
+            "infection_wave": "The wave, driven by the Omicron variant and subsequent sub-variants, was expected to continue into 2023, given the large susceptible population."
+            },
+            "2023_context": {
+            "reporting_changes": "Although China stopped reporting daily COVID cases in January 2023, other indicators such as hospitalizations, deaths, and anecdotal evidence suggested ongoing transmission.",
+            "vaccination_status": "While vaccination coverage was high, the effectiveness of Chinese vaccines against newer variants was a concern, potentially leading to more breakthrough infections."
+            },
+            "key_factors": {
+            "infection_rates": "Independent estimates and modeling suggested that China could experience tens or even hundreds of millions of infections in 2023, far exceeding the 25 million threshold.",
+            "testing_capacity": "Despite reduced testing, the sheer scale of the outbreak meant that many cases would still be detected and reported, contributing to the total count.",
+            "seasonal_variation": "The potential for seasonal variation in COVID-19 transmission, with possible increases in cases during the winter months, could further drive up case numbers."
+            },
+            "uncertainty_factors": {
+            "variant_emergence": "The emergence of new, more transmissible variants could accelerate case growth, while less infectious variants might slow it down.",
+            "public_health_response": "Changes in China's public health policies, such as reinstating restrictions or improving vaccination strategies, could impact the trajectory of the outbreak."
+            }
+        },
+        "recommendation": [
+            "Monitor international reports and academic studies for estimates of COVID-19 prevalence in China.",
+            "Track changes in China's public health policies and their potential impact on case reporting and transmission.",
+            "Analyze global COVID-19 trends to anticipate the potential for new variants or shifts in transmission patterns."
+        ]
+    },
+    {
+        "id": 69,
+        "question": "On January 1, 2024, will the Kerch Bridge be destroyed, such that no vehicle can pass over it?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "historical_context": {
+            "previous_damage": "The Kerch Bridge suffered significant damage in an October 2022 attack, but was subsequently repaired by Russian forces.",
+            "strategic_importance": "The bridge remains a crucial transportation link between Russia and Crimea, making it a high-priority target for Ukrainian forces."
+            },
+            "2023_context": {
+            "military_situation": "The conflict in Ukraine continues, with both sides engaging in ongoing military operations, but the bridge's destruction is not a guaranteed outcome.",
+            "infrastructure_resilience": "The Kerch Bridge has demonstrated resilience in the face of previous attacks, and Russian forces have taken steps to enhance its defenses."
+            },
+            "key_factors": {
+            "Russian_defenses": "Russia has deployed advanced air defense systems and implemented other security measures to protect the bridge from future attacks.",
+            "Ukrainian_capabilities": "While Ukraine has demonstrated the ability to strike the bridge, its capabilities to completely destroy the bridge are uncertain.",
+            "geopolitical_consequences": "The destruction of the Kerch Bridge would have significant geopolitical implications, potentially leading to further escalation of the conflict."
+            },
+            "uncertainty_factors": {
+            "escalation_risks": "The conflict in Ukraine remains dynamic, and the risk of escalation or unexpected events that could impact the bridge's status is ever-present.",
+            "technological_advances": "Advances in military technology or tactics could potentially alter the balance of power and impact the bridge's vulnerability to attack."
+            }
+        },
+        "recommendation": [
+            "Continuously monitor the military situation in Ukraine and the status of the Kerch Bridge through reputable sources.",
+            "Assess the geopolitical implications of the bridge's destruction and the potential consequences for the conflict in Ukraine.",
+            "Evaluate the resilience of the bridge's infrastructure and the effectiveness of Russian defenses in protecting it from future attacks."
+        ]
     }
 ]

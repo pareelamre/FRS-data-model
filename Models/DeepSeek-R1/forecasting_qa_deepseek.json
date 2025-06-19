@@ -2135,5 +2135,71 @@
             "Assess DeSantis’ ad spending and ground operations in early states for signs of momentum."
         ],
         "ground_truth": "no"
+    },
+    {
+        "id": 68,
+        "question": "In 2023 will there be more than 25 million confirmed COVID cases in China?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "historical_context": {
+            "zero_covid_policy": "China maintained strict lockdowns and mass testing until late 2022, suppressing reported case numbers.",
+            "post_zero_covid_surge": "After abruptly ending restrictions in December 2022, independent estimates suggested tens of millions of infections, though official data reported only ~130,000 confirmed cases in early 2023."
+            },
+            "2023_context": {
+            "reporting_transparency": "China halted daily COVID reporting in January 2023, making official data unreliable. Subsequent waves (e.g., XBB variant) were not systematically tracked.",
+            "immunity_status": "By 2023, hybrid immunity (from prior infections and vaccinations) likely reduced severe cases, but asymptomatic/mild infections went largely untested and unreported."
+            },
+            "key_factors": {
+            "definition_issues": "The question hinges on 'confirmed' cases. China’s criteria for confirming cases (e.g., PCR testing) became inconsistent post-zero-COVID.",
+            "political_incentives": "Authorities prioritized economic recovery over COVID transparency, discouraging testing and case reporting.",
+            "underreporting_scale": "Independent models (e.g., Airfinity) estimated 1–2 million weekly infections in mid-2023, but these would not be reflected in official counts."
+            },
+            "uncertainty_factors": {
+            "variant_emergence": "A new, highly transmissible variant could theoretically trigger testing resumption, but this was unlikely in 2023.",
+            "data_leaks": "Regional outbreaks or leaked hospital data might suggest higher numbers, but these would not meet the 'confirmed' threshold."
+            }
+        },
+        "recommendation": [
+            "Cross-reference indirect indicators (e.g., fever clinic traffic, cremation rates, pharmaceutical sales) to estimate true infection rates.",
+            "Monitor WHO reports or leaked provincial health data for discrepancies with national figures.",
+            "Analyze China’s public health policy shifts for changes in testing/reporting protocols."
+        ]
+    },
+    {
+        "id": 69,
+        "question": "On January 1, 2024, will the Kerch Bridge be destroyed, such that no vehicle can pass over it?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.70
+        },
+        "rationale": {
+            "historical_context": {
+            "previous_attacks": "The Kerch Bridge was partially damaged in an October 2022 attack attributed to Ukrainian forces, but Russia repaired it swiftly.",
+            "strategic_significance": "The bridge is a critical supply route for Russian forces in occupied Crimea and a symbol of Russian control, making it a high-value target."
+            },
+            "2023_context": {
+            "military_dynamics": "Ukraine demonstrated capability to strike Russian infrastructure (e.g., via drones, missiles), but Russia reinforced defenses around the bridge.",
+            "geopolitical_risks": "Destroying the bridge could provoke severe Russian retaliation, potentially escalating the conflict beyond Ukraine's current objectives."
+            },
+            "key_factors": {
+            "defensive_measures": "Russia deployed advanced air defense systems (e.g., S-400) and naval patrols to protect the bridge, complicating large-scale attacks.",
+            "repair_capacity": "Russia has proven adept at rapid repairs to maintain the bridge's functionality, even after significant damage.",
+            "logistical_workarounds": "Alternative supply routes (e.g., land corridors via occupied southern Ukraine) reduced reliance on the bridge, diminishing its destruction as a priority."
+            },
+            "uncertainty_factors": {
+            "technological_advances": "Ukraine's acquisition of longer-range Western weapons (e.g., ATACMS, Storm Shadow) could improve strike capabilities.",
+            "tactical_escalation": "A shift in Ukrainian strategy to prioritize symbolic targets might increase attempts to disable the bridge."
+            }
+        },
+        "recommendation": [
+            "Monitor Ukrainian military statements for explicit targeting of the Kerch Bridge as a strategic objective.",
+            "Track satellite imagery or open-source intelligence (OSINT) for signs of damage or repair activity on the bridge.",
+            "Assess Russia's logistical adaptations (e.g., increased use of ferries, rail) to gauge the bridge's operational criticality."
+        ]
     }
 ]

@@ -2,53 +2,54 @@
     {
         "id": 1,
         "question": "Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.8
         },
         "rationale": {
             "historical_data": {
-            "typical_bloom_window": "Late March to early April",
-            "avg_bloom_date": "March 28-31"
+                "typical_bloom_window": "Late March to early April",
+                "avg_bloom_date": "March 28-31"
             },
             "weather_influence": {
-            "warmth_acceleration": "Warmer Feb-Mar 2024 could advance bloom",
-            "cold_delay": "Cooling could postpone bloom"
+                "warmth_acceleration": "Warmer Feb-Mar 2024 could advance bloom",
+                "cold_delay": "Cooling could postpone bloom"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "no_real_time_weather": "2024 weather data not available"
+                "training_cutoff": "December 2023",
+                "no_real_time_weather": "2024 weather data not available"
             }
         },
         "forecasting_notes": [
             "Check JMC updates in March 2024 for precise timing",
             "Bloom timing varies ±1 week based on temperature"
         ]
-
     },
     {
         "id": 2,
         "question": "Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, shareholder meeting?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.6
         },
         "rationale": {
             "proxy_contest_context": {
-            "activist_investor": "Nelson Peltz's Trian Partners pushing for board seats",
-            "disney_response": "Board opposed nominations, citing strategic progress"
+                "activist_investor": "Nelson Peltz's Trian Partners pushing for board seats",
+                "disney_response": "Board opposed nominations, citing strategic progress"
             },
             "historical_precedent": {
-            "success_rate_of_activists": "Activist investors win board seats ~40% of the time in proxy contests",
-            "disney_specific": "Disney has historically resisted activist pressure but may face increased scrutiny amid streaming challenges"
+                "success_rate_of_activists": "Activist investors win board seats ~40% of the time in proxy contests",
+                "disney_specific": "Disney has historically resisted activist pressure but may face increased scrutiny amid streaming challenges"
             },
             "influential_factors": {
-            "institutional_investor_votes": "Large shareholders like Vanguard, BlackRock may sway the outcome",
-            "governance_consultants": "ISS, Glass Lewis recommendations will impact voting decisions"
+                "institutional_investor_votes": "Large shareholders like Vanguard, BlackRock may sway the outcome",
+                "governance_consultants": "ISS, Glass Lewis recommendations will impact voting decisions"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "real_time_market_dynamics": "Cannot predict 2024 market conditions or last-minute negotiations"
+                "training_cutoff": "December 2023",
+                "real_time_market_dynamics": "Cannot predict 2024 market conditions or last-minute negotiations"
             }
         },
         "recommendation": "Track SEC filings, investor communications, and proxy advisory firm updates for evolving insights"
@@ -56,30 +57,31 @@
     {
         "id": 3,
         "question": "Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 2024?",
-         "prediction": {
+        "ground_truth": "yes",
+        "prediction": {
             "answer": "Likely",
             "confidence": 0.6
         },
         "rationale": {
             "historical_precedent": {
-            "recurring_incidents": "Multiple confrontations in 2023; similar events occurred in 2016, 2019, and 2020",
-            "disputed_areas": "Second Thomas Shoal, Ayungin Reef, and other South China Sea locations"
+                "recurring_incidents": "Multiple confrontations in 2023; similar events occurred in 2016, 2019, and 2020",
+                "disputed_areas": "Second Thomas Shoal, Ayungin Reef, and other South China Sea locations"
             },
             "geopolitical_tensions": {
-            "china_philippines_relations": "Tensions over territorial claims, maritime rights, and resource exploitation",
-            "external_influence": "U.S. involvement through alliances and FONOPs; ASEAN diplomatic efforts"
+                "china_philippines_relations": "Tensions over territorial claims, maritime rights, and resource exploitation",
+                "external_influence": "U.S. involvement through alliances and FONOPs; ASEAN diplomatic efforts"
             },
             "operational_factors": {
-            "military_posturing": "China's coast guard and maritime militia maintain a strong presence",
-            "philippine_resupply_missions": "Regular rotations to BRP Sierra Madre and other outposts"
+                "military_posturing": "China's coast guard and maritime militia maintain a strong presence",
+                "philippine_resupply_missions": "Regular rotations to BRP Sierra Madre and other outposts"
             },
             "near_term_risks": {
-            "upcoming_resupply_missions": "Planned Philippine rotations could trigger confrontations",
-            "weather_conditions": "Monsoon season (May-Oct) may escalate tensions, but April is still a risk period"
+                "upcoming_resupply_missions": "Planned Philippine rotations could trigger confrontations",
+                "weather_conditions": "Monsoon season (May-Oct) may escalate tensions, but April is still a risk period"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "real_time_intelligence": "Cannot account for classified info or very recent developments"
+                "training_cutoff": "December 2023",
+                "real_time_intelligence": "Cannot account for classified info or very recent developments"
             }
         },
         "recommendation": "Track updates from Philippine Coast Guard, China’s Ministry of National Defense, and geopolitical analysts"
@@ -87,58 +89,59 @@
     {
         "id": 4,
         "question": "Will Oppenheimer win the most Oscar awards?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.9
         },
         "rationale": {
             "critical_acclaim": {
-            "universal_praise": "Oppenheimer received widespread critical acclaim for direction, acting, and technical achievements",
-            "awards_sweep": "Won major awards like Golden Globes, BAFTAs, and Critics' Choice Awards"
+                "universal_praise": "Oppenheimer received widespread critical acclaim for direction, acting, and technical achievements",
+                "awards_sweep": "Won major awards like Golden Globes, BAFTAs, and Critics' Choice Awards"
             },
             "nomination_strategy": {
-            "broad_category_coverage": "Nominated in 13 categories, maximizing potential wins",
-            "key_category_presence": "Present in major categories like Best Picture, Best Director, and Best Actor"
+                "broad_category_coverage": "Nominated in 13 categories, maximizing potential wins",
+                "key_category_presence": "Present in major categories like Best Picture, Best Director, and Best Actor"
             },
             "competitor_analysis": {
-            "primary_competitors": "Killers of the Flower Moon and Poor Things had strong nominations but limited wins",
-            "category_overlap": "Oppenheimer's nominations had less overlap with other frontrunners"
+                "primary_competitors": "Killers of the Flower Moon and Poor Things had strong nominations but limited wins",
+                "category_overlap": "Oppenheimer's nominations had less overlap with other frontrunners"
             },
             "historical_precedent": {
-            "biographical_dramas": "Films like Schindler's List and The King's Speech often perform well at the Oscars",
-            "nolan_factor": "Christopher Nolan's long-overdue recognition as a director"
+                "biographical_dramas": "Films like Schindler's List and The King's Speech often perform well at the Oscars",
+                "nolan_factor": "Christopher Nolan's long-overdue recognition as a director"
             },
             "training_cutoff": {
-            "limitations": "December 2023 cutoff means no post-2023 data",
-            "context": "Prediction based on pre-Oscar analysis and historical trends"
+                "limitations": "December 2023 cutoff means no post-2023 data",
+                "context": "Prediction based on pre-Oscar analysis and historical trends"
             }
         },
         "recommendation": "Verify results with official Academy Awards sources for confirmation"
-        
     },
     {
         "id": 5,
         "question": "Will Sir Lindsay Hoyle remain Speaker of the House of Commons until March 1, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.85
         },
         "rationale": {
             "historical_context": {
-            "speaker_tenure": "Speakers typically serve until the end of a Parliament or a general election; Hoyle elected in 2019",
-            "precedents": "Recent Speakers (e.g., John Bercow, Betty Boothroyd) served full terms unless stepping down voluntarily"
+                "speaker_tenure": "Speakers typically serve until the end of a Parliament or a general election; Hoyle elected in 2019",
+                "precedents": "Recent Speakers (e.g., John Bercow, Betty Boothroyd) served full terms unless stepping down voluntarily"
             },
             "political_factors": {
-            "cross_party_support": "Hoyle enjoys broad cross-party respect, reducing likelihood of early removal",
-            "no_major_controversies": "No significant scandals or criticisms impacting his position as of December 2023"
+                "cross_party_support": "Hoyle enjoys broad cross-party respect, reducing likelihood of early removal",
+                "no_major_controversies": "No significant scandals or criticisms impacting his position as of December 2023"
             },
             "procedural_aspects": {
-            "removal_process": "Difficult to remove; requires a Commons majority vote, which is rare",
-            "parliamentary_calendar": "Next general election expected in 2024, but timing uncertain"
+                "removal_process": "Difficult to remove; requires a Commons majority vote, which is rare",
+                "parliamentary_calendar": "Next general election expected in 2024, but timing uncertain"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "real_time_updates": "Cannot account for post-cutoff events (e.g., sudden health issues, political crises)"
+                "training_cutoff": "December 2023",
+                "real_time_updates": "Cannot account for post-cutoff events (e.g., sudden health issues, political crises)"
             }
         },
         "risks": [
@@ -151,30 +154,31 @@
     {
         "id": 6,
         "question": "Will President Biden issue an executive order on immigration before the State of the Union on March 7, 2024?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.6
         },
         "rationale": {
             "political_context": {
-            "election_year_pressures": "Immigration is a key issue in the 2024 elections; executive actions may be used to signal policy priorities",
-            "congressional_stalemate": "Legislative gridlock on immigration reform increases likelihood of executive actions"
+                "election_year_pressures": "Immigration is a key issue in the 2024 elections; executive actions may be used to signal policy priorities",
+                "congressional_stalemate": "Legislative gridlock on immigration reform increases likelihood of executive actions"
             },
             "executive_action_history": {
-            "biden_immigration_orders": "President Biden has issued several executive orders on immigration, including actions on asylum and border processing",
-            "precedent_for_further_actions": "Previous orders demonstrate the administration's willingness to use executive authority on immigration"
+                "biden_immigration_orders": "President Biden has issued several executive orders on immigration, including actions on asylum and border processing",
+                "precedent_for_further_actions": "Previous orders demonstrate the administration's willingness to use executive authority on immigration"
             },
             "policy_areas": {
-            "border_security": "Potential executive orders could focus on border management, asylum procedures, or refugee admissions",
-            "immigration_reform": "Actions may also address issues like DACA, work permits, or family reunification"
+                "border_security": "Potential executive orders could focus on border management, asylum procedures, or refugee admissions",
+                "immigration_reform": "Actions may also address issues like DACA, work permits, or family reunification"
             },
             "uncertainty_factors": {
-            "legal_challenges": "Executive orders on immigration are susceptible to legal challenges and court injunctions",
-            "political_pushback": "Executive actions may face criticism from Congress, advocacy groups, or certain voter groups"
+                "legal_challenges": "Executive orders on immigration are susceptible to legal challenges and court injunctions",
+                "political_pushback": "Executive actions may face criticism from Congress, advocacy groups, or certain voter groups"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "real_time_events": "Cannot account for post-2023 developments or sudden changes in policy priorities"
+                "training_cutoff": "December 2023",
+                "real_time_events": "Cannot account for post-2023 developments or sudden changes in policy priorities"
             }
         },
         "recommendation": "Monitor White House announcements, official statements, and news reports for updates on immigration policy actions"
@@ -182,34 +186,35 @@
     {
         "id": 7,
         "question": "Will Nvidia be in the top four companies by market capitalization on March 29, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.7
         },
         "rationale": {
             "nvidia_growth": {
-            "market_cap_increase": "Nvidia's market capitalization has consistently grown due to strong demand for its AI and gaming products",
-            "ai_driven_revenue": "Nvidia's AI-focused revenue streams have shown significant growth, driving up its market value"
+                "market_cap_increase": "Nvidia's market capitalization has consistently grown due to strong demand for its AI and gaming products",
+                "ai_driven_revenue": "Nvidia's AI-focused revenue streams have shown significant growth, driving up its market value"
             },
             "competitive_positioning": {
-            "market_leadership": "Nvidia maintains a strong position in the tech industry, particularly in the fields of AI, gaming, and data centers",
-            "innovation_pipeline": "Continuous innovation and investment in new technologies, such as GPU advancements, support its competitive edge"
+                "market_leadership": "Nvidia maintains a strong position in the tech industry, particularly in the fields of AI, gaming, and data centers",
+                "innovation_pipeline": "Continuous innovation and investment in new technologies, such as GPU advancements, support its competitive edge"
             },
             "market_trends": {
-            "tech_sector_performance": "The technology sector, particularly companies involved in AI and cloud computing, has seen substantial growth and investment",
-            "macroeconomic_conditions": "Despite potential economic uncertainties, the tech sector's resilience and growth prospects remain relatively strong"
+                "tech_sector_performance": "The technology sector, particularly companies involved in AI and cloud computing, has seen substantial growth and investment",
+                "macroeconomic_conditions": "Despite potential economic uncertainties, the tech sector's resilience and growth prospects remain relatively strong"
             },
             "top_four_market_cap_companies": {
-            "current_ranking": "As of December 2023, the top four companies by market capitalization are Apple, Microsoft, Saudi Aramco, and Alphabet",
-            "nvidia_position": "Nvidia's market capitalization has been steadily increasing, positioning it for potential entry into the top four"
+                "current_ranking": "As of December 2023, the top four companies by market capitalization are Apple, Microsoft, Saudi Aramco, and Alphabet",
+                "nvidia_position": "Nvidia's market capitalization has been steadily increasing, positioning it for potential entry into the top four"
             },
             "uncertainty_factors": {
-            "market_volatility": "Stock market fluctuations and unexpected events can impact Nvidia's market capitalization",
-            "regulatory_environment": "Changes in regulatory policies or antitrust actions could affect Nvidia's business and market value"
+                "market_volatility": "Stock market fluctuations and unexpected events can impact Nvidia's market capitalization",
+                "regulatory_environment": "Changes in regulatory policies or antitrust actions could affect Nvidia's business and market value"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or announcements occurring after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or announcements occurring after the training cutoff date"
             }
         },
         "recommendation": "Monitor Nvidia's financial reports, industry trends, and market analysis for updates on its market capitalization and competitive positioning"
@@ -217,89 +222,90 @@
     {
         "id": 8,
         "question": "Will India enact a law expanding the Minimum Support Price for crops before April 1, 2024?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "No",
             "confidence": 0.8
         },
         "rationale": {
             "political_context": {
-            "election_year": "India's general elections are scheduled for 2024, making it unlikely for the government to take decisive action on contentious issues like MSP expansion",
-            "government_priority": "The government may prioritize other issues, such as economic growth and job creation, over MSP expansion"
+                "election_year": "India's general elections are scheduled for 2024, making it unlikely for the government to take decisive action on contentious issues like MSP expansion",
+                "government_priority": "The government may prioritize other issues, such as economic growth and job creation, over MSP expansion"
             },
             "policy_considerations": {
-            "fiscal_impact": "Expanding MSP could have significant fiscal implications for the government, including increased subsidy burden and potential market distortions",
-            "implementation_challenges": "Implementing MSP expansion could be complex, requiring significant changes to existing agricultural policies and procurement systems"
+                "fiscal_impact": "Expanding MSP could have significant fiscal implications for the government, including increased subsidy burden and potential market distortions",
+                "implementation_challenges": "Implementing MSP expansion could be complex, requiring significant changes to existing agricultural policies and procurement systems"
             },
             "legislative_status": {
-            "committee_review": "As of December 2023, there is no concrete proposal for MSP expansion, and the legislative process is unlikely to be completed before April 1, 2024",
-            "parliamentary_agenda": "The parliamentary agenda for 2024 may not prioritize MSP expansion, given other pressing issues"
+                "committee_review": "As of December 2023, there is no concrete proposal for MSP expansion, and the legislative process is unlikely to be completed before April 1, 2024",
+                "parliamentary_agenda": "The parliamentary agenda for 2024 may not prioritize MSP expansion, given other pressing issues"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "Unforeseen events, such as natural disasters or global economic shocks, could impact the government's priorities and decision-making"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "Unforeseen events, such as natural disasters or global economic shocks, could impact the government's priorities and decision-making"
             }
         },
         "recommendation": "Monitor government announcements, legislative developments, and expert analysis for updates on MSP expansion"
-
     },
     {
         "id": 9,
         "question": "Will Israel expand its ground invasion to the city of Rafah on or before the first day of Ramadan (before March 12, 2024)?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Possible",
             "confidence": 0.6
         },
         "rationale": {
             "military_objectives": {
-            "hamas_stronghold": "Rafah is considered a Hamas stronghold, and Israel may seek to expand operations to eliminate militant infrastructure",
-            "border_security": "Controlling Rafah is crucial for Israel's goal of securing its border with Gaza"
+                "hamas_stronghold": "Rafah is considered a Hamas stronghold, and Israel may seek to expand operations to eliminate militant infrastructure",
+                "border_security": "Controlling Rafah is crucial for Israel's goal of securing its border with Gaza"
             },
             "international_pressure": {
-            "global_scrutiny": "The international community, including the US and EU, has expressed concerns about civilian casualties and potential escalation",
-            "egyptian_influence": "Egypt's role as a mediator and its border with Gaza could influence Israel's decision-making"
+                "global_scrutiny": "The international community, including the US and EU, has expressed concerns about civilian casualties and potential escalation",
+                "egyptian_influence": "Egypt's role as a mediator and its border with Gaza could influence Israel's decision-making"
             },
             "humanitarian_concerns": {
-            "civilian_casualties": "A ground invasion of Rafah risks significant civilian casualties and humanitarian crises",
-            "aid_delivery": "The city is a critical entry point for humanitarian aid into Gaza"
+                "civilian_casualties": "A ground invasion of Rafah risks significant civilian casualties and humanitarian crises",
+                "aid_delivery": "The city is a critical entry point for humanitarian aid into Gaza"
             },
             "ramadan_factor": {
-            "religious_sensitivity": "Escalation during Ramadan could increase tensions across the region and impact diplomatic efforts"
+                "religious_sensitivity": "Escalation during Ramadan could increase tensions across the region and impact diplomatic efforts"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "real_time_events": "Cannot account for post-2023 developments or sudden changes in the conflict dynamics"
+                "training_cutoff": "December 2023",
+                "real_time_events": "Cannot account for post-2023 developments or sudden changes in the conflict dynamics"
             }
         },
         "recommendation": "Monitor official statements from Israel, Hamas, and international organizations for updates on the situation in Rafah"
-
     },
     {
         "id": 10,
         "question": "Before April 1 2024, will the Supreme Court agree to hear an appeal from Donald Trump on the question of presidential immunity?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.85
         },
         "rationale": {
             "legal_context": {
-            "constitutional_significance": "The issue of presidential immunity raises fundamental questions about executive power and accountability, likely compelling SCOTUS review",
-            "trump_legal_battles": "Multiple ongoing cases involving Trump’s immunity claims make SCOTUS intervention probable"
+                "constitutional_significance": "The issue of presidential immunity raises fundamental questions about executive power and accountability, likely compelling SCOTUS review",
+                "trump_legal_battles": "Multiple ongoing cases involving Trump’s immunity claims make SCOTUS intervention probable"
             },
             "procedural_timeline": {
-            "petition_for_cert": "Trump’s immunity appeal petition likely filed by December 2023; SCOTUS cert decisions often take 2-4 months",
-            "expedited_review": "High-profile and politically charged cases can receive expedited review"
+                "petition_for_cert": "Trump’s immunity appeal petition likely filed by December 2023; SCOTUS cert decisions often take 2-4 months",
+                "expedited_review": "High-profile and politically charged cases can receive expedited review"
             },
             "court_composition": {
-            "conservative_majority": "The 6-3 conservative majority could favor hearing the case to affirm presidential powers",
-            "precedent_setting": "A ruling would set a crucial precedent for future presidents"
+                "conservative_majority": "The 6-3 conservative majority could favor hearing the case to affirm presidential powers",
+                "precedent_setting": "A ruling would set a crucial precedent for future presidents"
             },
             "political_implications": {
-            "election_year_impact": "A SCOTUS decision could significantly affect Trump’s 2024 candidacy and federal trial timelines",
-            "public_interest": "The case has immense public and media scrutiny, influencing SCOTUS’s decision to grant cert"
+                "election_year_impact": "A SCOTUS decision could significantly affect Trump’s 2024 candidacy and federal trial timelines",
+                "public_interest": "The case has immense public and media scrutiny, influencing SCOTUS’s decision to grant cert"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "real_time_developments": "Post-2023 events (e.g., new filings, court orders) could alter SCOTUS’s decision"
+                "training_cutoff": "December 2023",
+                "real_time_developments": "Post-2023 events (e.g., new filings, court orders) could alter SCOTUS’s decision"
             }
         },
         "recommendation": [
@@ -310,30 +316,31 @@
     {
         "id": 11,
         "question": "Will the submarine cables running through the Red Sea be damaged by a hostile actor before the 15th of March?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Unlikely",
             "confidence": 0.35
         },
         "rationale": {
             "geopolitical_context": {
-            "regional_tensions": "The Red Sea region has seen increased tensions, but deliberate cable sabotage remains rare",
-            "naval_patrols": "U.S., EU, and regional navies actively monitor shipping lanes, deterring attacks"
+                "regional_tensions": "The Red Sea region has seen increased tensions, but deliberate cable sabotage remains rare",
+                "naval_patrols": "U.S., EU, and regional navies actively monitor shipping lanes, deterring attacks"
             },
             "technical_resilience": {
-            "cable_design": "Submarine cables are buried deep and have multiple protective layers",
-            "repair_capabilities": "Industry has efficient repair systems in place"
+                "cable_design": "Submarine cables are buried deep and have multiple protective layers",
+                "repair_capabilities": "Industry has efficient repair systems in place"
             },
             "historical_precedent": {
-            "past_incidents": "Cable damage is more often caused by natural disasters or accidental damage than hostile acts",
-            "successful_repair": "Quick restoration of affected cables minimizes impact"
+                "past_incidents": "Cable damage is more often caused by natural disasters or accidental damage than hostile acts",
+                "successful_repair": "Quick restoration of affected cables minimizes impact"
             },
             "deterrents": {
-            "international_backlash": "Damage would provoke severe diplomatic and economic repercussions",
-            "economic_costs": "Cable outages disrupt $10B+ daily transactions; hostile actors unlikely to risk that"
+                "international_backlash": "Damage would provoke severe diplomatic and economic repercussions",
+                "economic_costs": "Cable outages disrupt $10B+ daily transactions; hostile actors unlikely to risk that"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "real_time_intel": "Cannot account for covert threats or sudden escalations"
+                "training_cutoff": "December 2023",
+                "real_time_intel": "Cannot account for covert threats or sudden escalations"
             }
         },
         "recommendation": [
@@ -344,30 +351,31 @@
     {
         "id": 12,
         "question": "Will the National Assembly of Hungary approve Sweden's NATO accession before March 1, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.9
         },
         "rationale": {
             "political_context": {
-            "fidesz_majority": "Hungary's ruling Fidesz party holds a significant majority in the National Assembly, enabling swift approval if desired",
-            "orbán_trump_relations": "PM Orbán's alignment with Trump and potential leverage from U.S. relations"
+                "fidesz_majority": "Hungary's ruling Fidesz party holds a significant majority in the National Assembly, enabling swift approval if desired",
+                "orbán_trump_relations": "PM Orbán's alignment with Trump and potential leverage from U.S. relations"
             },
             "international_pressure": {
-            "nato_unity": "Hungary is the last holdout; NATO allies urge swift ratification for bloc unity",
-            "eu_stance": "EU leaders also pushing for approval amid broader geopolitical tensions"
+                "nato_unity": "Hungary is the last holdout; NATO allies urge swift ratification for bloc unity",
+                "eu_stance": "EU leaders also pushing for approval amid broader geopolitical tensions"
             },
             "procedural_factors": {
-            "parliamentary_calendar": "Hungary’s National Assembly meets regularly; approval could occur quickly if prioritized",
-            "ratification_precedent": "Hungary has ratified other NATO accessions relatively swiftly in the past"
+                "parliamentary_calendar": "Hungary’s National Assembly meets regularly; approval could occur quickly if prioritized",
+                "ratification_precedent": "Hungary has ratified other NATO accessions relatively swiftly in the past"
             },
             "recent_developments": {
-            "turkey_ratification": "Turkey ratified Sweden’s bid in January 2024, removing a key obstacle",
-            "diplomatic_efforts": "Recent diplomatic engagements between Hungary and Sweden aimed at resolving concerns"
+                "turkey_ratification": "Turkey ratified Sweden’s bid in January 2024, removing a key obstacle",
+                "diplomatic_efforts": "Recent diplomatic engagements between Hungary and Sweden aimed at resolving concerns"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_delays": "Last-minute political maneuvering or unforeseen events could cause delays"
+                "training_cutoff": "December 2023",
+                "unforeseen_delays": "Last-minute political maneuvering or unforeseen events could cause delays"
             }
         },
         "recommendation": [
@@ -376,33 +384,33 @@
         ]
     },
     {
-        
         "id": 13,
         "question": "Will a new or extended state of emergency be declared in Ecuador before April 1, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.7
         },
         "rationale": {
             "security_context": {
-            "crime_rates": "Ecuador has seen rising crime rates, including gang-related violence and kidnappings",
-            "prison_riots": "Prison riots and attacks on infrastructure have further strained security"
+                "crime_rates": "Ecuador has seen rising crime rates, including gang-related violence and kidnappings",
+                "prison_riots": "Prison riots and attacks on infrastructure have further strained security"
             },
             "government_measures": {
-            "previous_declarations": "States of emergency have been declared in Ecuador in response to security crises (e.g., COVID-19, protests)",
-            "military_deployment": "The military has been deployed to support police operations in affected areas"
+                "previous_declarations": "States of emergency have been declared in Ecuador in response to security crises (e.g., COVID-19, protests)",
+                "military_deployment": "The military has been deployed to support police operations in affected areas"
             },
             "political_pressure": {
-            "public_concern": "High public concern over crime and safety may pressure the government to declare emergency measures",
-            "election_year": "As an election year approaches, political responses to security issues may intensify"
+                "public_concern": "High public concern over crime and safety may pressure the government to declare emergency measures",
+                "election_year": "As an election year approaches, political responses to security issues may intensify"
             },
             "external_influences": {
-            "regional_security": "Ecuador’s security challenges are influenced by regional dynamics (e.g., Venezuela, Colombia)",
-            "international_cooperation": "The U.S. and other countries may provide support or influence Ecuador’s security policies"
+                "regional_security": "Ecuador’s security challenges are influenced by regional dynamics (e.g., Venezuela, Colombia)",
+                "international_cooperation": "The U.S. and other countries may provide support or influence Ecuador’s security policies"
             },
             "limitations": {
-            "training_cutoff": "December 2023",
-            "real_time_events": "Cannot account for post-2023 events or sudden escalations"
+                "training_cutoff": "December 2023",
+                "real_time_events": "Cannot account for post-2023 events or sudden escalations"
             }
         },
         "recommendation": [
@@ -413,30 +421,31 @@
     {
         "id": 14,
         "question": "Will Donald Trump win the most delegates in the 2024 New Hampshire primary?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.85
         },
         "rationale": {
             "polling_data": {
-            "trump_lead": "Donald Trump leads in New Hampshire primary polls, with a significant margin over his closest competitors",
-            "opponent_weakness": "Nikki Haley and Ron DeSantis trail Trump, with limited support among New Hampshire Republicans"
+                "trump_lead": "Donald Trump leads in New Hampshire primary polls, with a significant margin over his closest competitors",
+                "opponent_weakness": "Nikki Haley and Ron DeSantis trail Trump, with limited support among New Hampshire Republicans"
             },
             "primary_dynamics": {
-            "early_voting": "New Hampshire's early primary date gives voters a chance to influence the nomination process",
-            "delegate_allocation": "The state's proportional delegate allocation system could still favor Trump given his polling lead"
+                "early_voting": "New Hampshire's early primary date gives voters a chance to influence the nomination process",
+                "delegate_allocation": "The state's proportional delegate allocation system could still favor Trump given his polling lead"
             },
             "campaign_strategy": {
-            "trump_ground_game": "Trump's campaign has a strong ground game and voter mobilization effort in New Hampshire",
-            "opponent_challenges": "Haley and DeSantis face challenges in uniting anti-Trump voters and gaining traction among GOP voters"
+                "trump_ground_game": "Trump's campaign has a strong ground game and voter mobilization effort in New Hampshire",
+                "opponent_challenges": "Haley and DeSantis face challenges in uniting anti-Trump voters and gaining traction among GOP voters"
             },
             "historical_context": {
-            "2016_primary": "Trump won the 2016 New Hampshire primary with a significant margin, demonstrating his strength in the state",
-            "national_trends": "National polling trends suggest Trump remains the frontrunner for the GOP nomination"
+                "2016_primary": "Trump won the 2016 New Hampshire primary with a significant margin, demonstrating his strength in the state",
+                "national_trends": "National polling trends suggest Trump remains the frontrunner for the GOP nomination"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
         "recommendation": "Monitor New Hampshire primary polls, campaign events, and voter sentiment to gauge Trump's chances of winning the most delegates"
@@ -444,37 +453,38 @@
     {
         "id": 15,
         "question": "Will a team that has never won the Super Bowl win in 2024?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Possible",
             "confidence": 0.55
         },
         "rationale": {
             "historical_context": {
-            "super_bowl_winners": "Of 58 Super Bowls, only 6 teams have won it for the first time (e.g., Buccaneers in 2002, Saints in 2009)",
-            "recent_trends": "Recent winners include established powers like Chiefs (2020), 49ers (2020 NFC), and Ravens (2013)"
+                "super_bowl_winners": "Of 58 Super Bowls, only 6 teams have won it for the first time (e.g., Buccaneers in 2002, Saints in 2009)",
+                "recent_trends": "Recent winners include established powers like Chiefs (2020), 49ers (2020 NFC), and Ravens (2013)"
             },
             "contending_teams": {
-            "never_won": [
-                "Detroit Lions (strong 2023 season)",
-                "Houston Texans (promising young roster)",
-                "Cleveland Browns (talented squad, playoff contender)",
-                "Buffalo Bills (consistent playoff presence, but 0 SB wins)"
-            ]
+                "never_won": [
+                    "Detroit Lions (strong 2023 season)",
+                    "Houston Texans (promising young roster)",
+                    "Cleveland Browns (talented squad, playoff contender)",
+                    "Buffalo Bills (consistent playoff presence, but 0 SB wins)"
+                ]
             },
             "key_factors": {
-            "roster_strength": "Teams with elite QBs, balanced rosters, and strong coaching have higher chances",
-            "playoff_variance": "NFL playoffs are inherently unpredictable; upsets are common"
+                "roster_strength": "Teams with elite QBs, balanced rosters, and strong coaching have higher chances",
+                "playoff_variance": "NFL playoffs are inherently unpredictable; upsets are common"
             },
             "competition": {
-            "established_powers": [
-                "Kansas City Chiefs (back-to-back SBs)",
-                "San Francisco 49ers (2023 NFC Champions)",
-                "Baltimore Ravens (MVP Lamar Jackson)"
-            ]
+                "established_powers": [
+                    "Kansas City Chiefs (back-to-back SBs)",
+                    "San Francisco 49ers (2023 NFC Champions)",
+                    "Baltimore Ravens (MVP Lamar Jackson)"
+                ]
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for injuries, trades, or playoff surprises"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for injuries, trades, or playoff surprises"
             }
         },
         "recommendation": [
@@ -485,34 +495,35 @@
     {
         "id": 16,
         "question": "Will the \"Dune: Part Two\" domestic opening box office be greater than that of \"Dune (2021)\"?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.8
         },
         "rationale": {
             "sequel_momentum": {
-            "established_fanbase": "Dune (2021) built a dedicated fanbase eager for the sequel",
-            "cliffhanger_ending": "The first film’s ending left audiences wanting more"
+                "established_fanbase": "Dune (2021) built a dedicated fanbase eager for the sequel",
+                "cliffhanger_ending": "The first film’s ending left audiences wanting more"
             },
             "marketing_strategy": {
-            "trailers_and_promotion": "Multiple trailers and promotional materials have generated buzz",
-            "social_media_presence": "Strong online engagement from fans and influencers"
+                "trailers_and_promotion": "Multiple trailers and promotional materials have generated buzz",
+                "social_media_presence": "Strong online engagement from fans and influencers"
             },
             "box_office_trends": {
-            "sequel_performance": "Many sequels outperform originals (e.g., The Dark Knight, Top Gun: Maverick)",
-            "genre_popularity": "Sci-fi remains a popular genre with broad appeal"
+                "sequel_performance": "Many sequels outperform originals (e.g., The Dark Knight, Top Gun: Maverick)",
+                "genre_popularity": "Sci-fi remains a popular genre with broad appeal"
             },
             "release_strategy": {
-            "exclusive_theatrical_release": "Avoids day-and-date streaming, encouraging theater visits",
-            "wide_release": "Opening in 3,000+ theaters maximizes potential"
+                "exclusive_theatrical_release": "Avoids day-and-date streaming, encouraging theater visits",
+                "wide_release": "Opening in 3,000+ theaters maximizes potential"
             },
             "competition_analysis": {
-            "limited_direct_competition": "Few major releases scheduled for March 2024",
-            "cohort_effects": "Part of a strong slate of films following Academy Awards season"
+                "limited_direct_competition": "Few major releases scheduled for March 2024",
+                "cohort_effects": "Part of a strong slate of films following Academy Awards season"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "audience_sentiment": "Cannot assess post-release audience reactions or critical reviews"
+                "training_cutoff": "December 2023",
+                "audience_sentiment": "Cannot assess post-release audience reactions or critical reviews"
             }
         },
         "recommendation": [
@@ -523,30 +534,31 @@
     {
         "id": 17,
         "question": "Will the UK Conservative and Unionist Party retain their parliamentary seat in the 2024 Kingswood by-election ?",
+        "ground_truth": "no",
         "prediction": {
             "answer": "Unlikely",
             "confidence": 0.7
         },
         "rationale": {
             "national_polls": {
-            "conservative_deficit": "Labour leads Conservatives by ~20 points nationally as of December 2023",
-            "recent_by_elections": "Conservatives lost several by-elections in 2023, indicating vulnerability"
+                "conservative_deficit": "Labour leads Conservatives by ~20 points nationally as of December 2023",
+                "recent_by_elections": "Conservatives lost several by-elections in 2023, indicating vulnerability"
             },
             "local_factors": {
-            "kingswood_history": "The seat has historically flipped between Labour and Conservatives; competitive",
-            "local_issues": "Economic concerns, NHS dissatisfaction may sway voters"
+                "kingswood_history": "The seat has historically flipped between Labour and Conservatives; competitive",
+                "local_issues": "Economic concerns, NHS dissatisfaction may sway voters"
             },
             "opposition_unification": {
-            "labour_momentum": "Labour likely to consolidate anti-Conservative votes",
-            "tactical_voting": "Anti-Conservative voters may back Labour to win"
+                "labour_momentum": "Labour likely to consolidate anti-Conservative votes",
+                "tactical_voting": "Anti-Conservative voters may back Labour to win"
             },
             "candidate_quality": {
-            "conservative_candidate": "Quality of Conservative candidate post-nomination",
-            "labour_candidate": "Labour candidate’s popularity and profile"
+                "conservative_candidate": "Quality of Conservative candidate post-nomination",
+                "labour_candidate": "Labour candidate’s popularity and profile"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for new developments or scandals"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for new developments or scandals"
             }
         },
         "recommendation": [
@@ -557,28 +569,29 @@
     {
         "id": 18,
         "question": "Will at least two of the three listed moon landing missions successfully land on the moon before March 1, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Yes",
             "confidence": 0.85
         },
         "rationale": {
             "mission_details": {
-            "japan_slim": "JAXA's SLIM mission successfully landed on January 19, 2024",
-            "us_intuitive_machines_im1": "Intuitive Machines' IM-1 mission successfully landed on February 22, 2024",
-            "us_astrobotic_peregrine": "Astrobotic's Peregrine Mission One faced propulsion issues and did not land"
+                "japan_slim": "JAXA's SLIM mission successfully landed on January 19, 2024",
+                "us_intuitive_machines_im1": "Intuitive Machines' IM-1 mission successfully landed on February 22, 2024",
+                "us_astrobotic_peregrine": "Astrobotic's Peregrine Mission One faced propulsion issues and did not land"
             },
             "success_factors": {
-            "technological_advances": "Significant advancements in lunar landing technology, including precision landing and autonomous systems",
-            "mission_planning": "Careful mission planning, including thorough risk assessments and contingency planning",
-            "international_cooperation": "Collaboration between space agencies and private companies, facilitating knowledge sharing and resource allocation"
+                "technological_advances": "Significant advancements in lunar landing technology, including precision landing and autonomous systems",
+                "mission_planning": "Careful mission planning, including thorough risk assessments and contingency planning",
+                "international_cooperation": "Collaboration between space agencies and private companies, facilitating knowledge sharing and resource allocation"
             },
             "challenges": {
-            "technical_risks": "Lunar landing missions are inherently complex and prone to technical issues, such as propulsion system failures or communication disruptions",
-            "schedule_delays": "Mission schedules may be affected by unforeseen delays or setbacks, potentially impacting the success of the missions"
+                "technical_risks": "Lunar landing missions are inherently complex and prone to technical issues, such as propulsion system failures or communication disruptions",
+                "schedule_delays": "Mission schedules may be affected by unforeseen delays or setbacks, potentially impacting the success of the missions"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
         "recommendation": "Verify with official mission updates from JAXA, Intuitive Machines, and NASA for granular details."
@@ -586,34 +599,35 @@
     {
         "id": 19,
         "question": "Will there be a frontier Chinese AI model before 2027?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.85
         },
         "rationale": {
             "china_ai_goals": {
-            "ambitious_targets": "China aims to become a global AI leader by 2030, with significant investments in research, talent, and infrastructure",
-            "intermediate_milestones": "Achieve breakthroughs in core AI technologies (e.g., natural language processing, computer vision) by 2025"
+                "ambitious_targets": "China aims to become a global AI leader by 2030, with significant investments in research, talent, and infrastructure",
+                "intermediate_milestones": "Achieve breakthroughs in core AI technologies (e.g., natural language processing, computer vision) by 2025"
             },
             "existing_progress": {
-            "baidu_ernie": "Baidu’s ERNIE models have shown competitive performance in NLP tasks",
-            "alibaba_tongyi": "Alibaba’s Tongyi models have demonstrated capabilities in multimodal understanding and generation"
+                "baidu_ernie": "Baidu’s ERNIE models have shown competitive performance in NLP tasks",
+                "alibaba_tongyi": "Alibaba’s Tongyi models have demonstrated capabilities in multimodal understanding and generation"
             },
             "government_investments": {
-            "funding_allocation": "Significant government funding for AI research and development, including subsidies for startups and research grants",
-            "infrastructure_development": "Investment in high-performance computing infrastructure to support large-scale AI model training"
+                "funding_allocation": "Significant government funding for AI research and development, including subsidies for startups and research grants",
+                "infrastructure_development": "Investment in high-performance computing infrastructure to support large-scale AI model training"
             },
             "talent_pool": {
-            "growing_talent_base": "China has a large and growing pool of AI researchers and engineers, with many returning from overseas",
-            "education_and_training": "Emphasis on AI education and training programs in universities and research institutions"
+                "growing_talent_base": "China has a large and growing pool of AI researchers and engineers, with many returning from overseas",
+                "education_and_training": "Emphasis on AI education and training programs in universities and research institutions"
             },
             "global_collaboration": {
-            "international_partnerships": "Collaborations with global tech companies and research institutions to advance AI research and development",
-            "knowledge_sharing": "Participation in international AI conferences and open-source projects to facilitate knowledge sharing and collaboration"
+                "international_partnerships": "Collaborations with global tech companies and research institutions to advance AI research and development",
+                "knowledge_sharing": "Participation in international AI conferences and open-source projects to facilitate knowledge sharing and collaboration"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for unforeseen events or developments that may impact AI progress"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for unforeseen events or developments that may impact AI progress"
             }
         },
         "recommendation": "Monitor China’s AI research and development progress, government investments, and global collaborations to assess the likelihood of a frontier Chinese AI model emerging before 2027"
@@ -621,32 +635,33 @@
     {
         "id": 20,
         "question": "Will the International Court of Justice order provisional measures against Israel before March 1, 2024?",
+        "ground_truth": "yes",
         "prediction": {
             "answer": "Likely",
             "confidence": 0.75
         },
         "rationale": {
             "legal_framework": {
-            "genocide_convention": "The ICJ has jurisdiction under the Genocide Convention, which Israel has ratified",
-            "provisional_measures": "The court can order provisional measures to prevent irreparable harm"
+                "genocide_convention": "The ICJ has jurisdiction under the Genocide Convention, which Israel has ratified",
+                "provisional_measures": "The court can order provisional measures to prevent irreparable harm"
             },
             "case_background": {
-            "south_africa_v_israel": "South Africa filed a case against Israel at the ICJ in December 2023, accusing Israel of violating the Genocide Convention",
-            "public_hearings": "Public hearings were held on January 11-12, 2024"
+                "south_africa_v_israel": "South Africa filed a case against Israel at the ICJ in December 2023, accusing Israel of violating the Genocide Convention",
+                "public_hearings": "Public hearings were held on January 11-12, 2024"
             },
             "precedent": {
-            "icj_provisional_measures": "The ICJ has ordered provisional measures in similar cases, such as Bosnia and Herzegovina v. Serbia (2007)"
+                "icj_provisional_measures": "The ICJ has ordered provisional measures in similar cases, such as Bosnia and Herzegovina v. Serbia (2007)"
             },
             "political_context": {
-            "international_pressure": "The international community is closely watching the situation, with many countries calling for a ceasefire"
+                "international_pressure": "The international community is closely watching the situation, with many countries calling for a ceasefire"
             },
             "timeline": {
-            "hearing_dates": "Public hearings were held on January 11-12, 2024",
-            "decision_expected": "The ICJ typically issues decisions on provisional measures quickly, often within days or weeks of hearings"
+                "hearing_dates": "Public hearings were held on January 11-12, 2024",
+                "decision_expected": "The ICJ typically issues decisions on provisional measures quickly, often within days or weeks of hearings"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
         "recommendation": "Monitor ICJ announcements and updates on the case, as well as international reactions and diplomatic efforts"
@@ -660,30 +675,31 @@
         },
         "rationale": {
             "election_rules": {
-            "direct_election": "The president is elected directly by popular vote",
-            "absolute_majority_required": "A candidate must receive more than 50% of the national vote to win outright"
+                "direct_election": "The president is elected directly by popular vote",
+                "absolute_majority_required": "A candidate must receive more than 50% of the national vote to win outright"
             },
             "candidate_popularity": {
-            "prabowo_subianto": "Prabowo Subianto has been leading in recent polls with significant support from various voter groups",
-            "ganjar_pranowo": "Ganjar Pranowo and Anies Baswedan trail behind, making a runoff plausible but not certain"
+                "prabowo_subianto": "Prabowo Subianto has been leading in recent polls with significant support from various voter groups",
+                "ganjar_pranowo": "Ganjar Pranowo and Anies Baswedan trail behind, making a runoff plausible but not certain"
             },
             "historical_context": {
-            "2019_election": "Jokowi won the 2019 election outright with 55.5% of the vote",
-            "2014_runoff": "The 2014 election required a runoff between Jokowi and Prabowo"
+                "2019_election": "Jokowi won the 2019 election outright with 55.5% of the vote",
+                "2014_runoff": "The 2014 election required a runoff between Jokowi and Prabowo"
             },
             "coalition_support": {
-            "prabowo_coalition": "Strong coalition backing Prabowo could consolidate votes",
-            "opposition_fragmentation": "Fragmented opposition votes may prevent a decisive first-round win"
+                "prabowo_coalition": "Strong coalition backing Prabowo could consolidate votes",
+                "opposition_fragmentation": "Fragmented opposition votes may prevent a decisive first-round win"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "voter_turnout": "High voter turnout or last-minute shifts could alter outcomes"
+                "training_cutoff": "December 2023",
+                "voter_turnout": "High voter turnout or last-minute shifts could alter outcomes"
             }
         },
         "recommendation": [
             "Monitor final polls and voter sentiment",
             "Track campaign events and coalition dynamics"
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 22,
@@ -694,23 +710,24 @@
         },
         "rationale": {
             "turkey_approval": {
-            "veto_lifted": "Turkey lifted its veto on Sweden's NATO membership in July 2023",
-            "security_concerns": "Sweden has addressed Turkey's security concerns, paving the way for membership"
+                "veto_lifted": "Turkey lifted its veto on Sweden's NATO membership in July 2023",
+                "security_concerns": "Sweden has addressed Turkey's security concerns, paving the way for membership"
             },
             "hungary_ratification": {
-            "delayed_ratification": "Hungary has delayed ratification, but it is expected to approve Sweden's membership in early 2024",
-            "political_pressure": "There is significant political pressure on Hungary to ratify Sweden's membership"
+                "delayed_ratification": "Hungary has delayed ratification, but it is expected to approve Sweden's membership in early 2024",
+                "political_pressure": "There is significant political pressure on Hungary to ratify Sweden's membership"
             },
             "nato_enlargement": {
-            "expansion_policy": "NATO has an open-door policy, and Sweden's membership is seen as a key step in the alliance's expansion",
-            "regional_stability": "Sweden's membership is expected to enhance regional stability and security"
+                "expansion_policy": "NATO has an open-door policy, and Sweden's membership is seen as a key step in the alliance's expansion",
+                "regional_stability": "Sweden's membership is expected to enhance regional stability and security"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
-        "recommendation": "Monitor NATO announcements and updates on the ratification process to confirm Sweden's membership"
+        "recommendation": "Monitor NATO announcements and updates on the ratification process to confirm Sweden's membership",
+        "ground_truth": "yes"
     },
     {
         "id": 23,
@@ -721,27 +738,28 @@
         },
         "rationale": {
             "current_variant_landscape": {
-            "omicron_dominance": "Omicron variants continue to dominate global COVID-19 cases, with subvariants like XBB and BQ.1",
-            "moderate_transmissibility": "Recent variants show increased transmissibility but not significantly higher than previous ones"
+                "omicron_dominance": "Omicron variants continue to dominate global COVID-19 cases, with subvariants like XBB and BQ.1",
+                "moderate_transmissibility": "Recent variants show increased transmissibility but not significantly higher than previous ones"
             },
             "surveillance_and_monitoring": {
-            "genomic_surveillance": "Enhanced genomic surveillance systems are in place to detect emerging variants",
-            "who_cdc_collaboration": "Global collaboration ensures rapid sharing of data on new variants"
+                "genomic_surveillance": "Enhanced genomic surveillance systems are in place to detect emerging variants",
+                "who_cdc_collaboration": "Global collaboration ensures rapid sharing of data on new variants"
             },
             "vaccine_and_treatment_efficacy": {
-            "vaccine_effectiveness": "Current vaccines remain effective against severe disease and death from existing variants",
-            "treatment_options": "Effective treatments like monoclonal antibodies and antivirals are available"
+                "vaccine_effectiveness": "Current vaccines remain effective against severe disease and death from existing variants",
+                "treatment_options": "Effective treatments like monoclonal antibodies and antivirals are available"
             },
             "population_immunity": {
-            "vaccine_uptake": "Significant vaccine uptake and booster doses have contributed to population immunity",
-            "natural_infection_immunity": "Many individuals have developed immunity through natural infection"
+                "vaccine_uptake": "Significant vaccine uptake and booster doses have contributed to population immunity",
+                "natural_infection_immunity": "Many individuals have developed immunity through natural infection"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "emergence_of_novel_variant": "Unexpected emergence of a highly divergent variant with concerning characteristics"
+                "training_cutoff": "December 2023",
+                "emergence_of_novel_variant": "Unexpected emergence of a highly divergent variant with concerning characteristics"
             }
         },
-        "recommendation": "Monitor CDC and WHO updates on variant classification and vaccine effectiveness"
+        "recommendation": "Monitor CDC and WHO updates on variant classification and vaccine effectiveness",
+        "ground_truth": "no"
     },
     {
         "id": 24,
@@ -752,23 +770,24 @@
         },
         "rationale": {
             "constitutional_term_limits": {
-            "two_term_limit": "Senegal's constitution limits a president to two terms, and Macky Sall has already served two terms",
-            "term_limit_debate": "Although there was debate about whether Sall could run for a third term due to a 2016 constitutional amendment, he has publicly stated he will not seek re-election"
+                "two_term_limit": "Senegal's constitution limits a president to two terms, and Macky Sall has already served two terms",
+                "term_limit_debate": "Although there was debate about whether Sall could run for a third term due to a 2016 constitutional amendment, he has publicly stated he will not seek re-election"
             },
             "political_commitments": {
-            "public_statement": "Macky Sall has publicly committed to stepping down at the end of his term and not seeking re-election",
-            "opposition_pressure": "The opposition has been vocal about respecting term limits and ensuring a peaceful transfer of power"
+                "public_statement": "Macky Sall has publicly committed to stepping down at the end of his term and not seeking re-election",
+                "opposition_pressure": "The opposition has been vocal about respecting term limits and ensuring a peaceful transfer of power"
             },
             "election_schedule": {
-            "presidential_election": "The presidential election is scheduled for February 2024, and Sall has confirmed he will not be a candidate",
-            "transition_process": "The transition process is expected to be peaceful, with Sall handing over power to the newly elected president"
+                "presidential_election": "The presidential election is scheduled for February 2024, and Sall has confirmed he will not be a candidate",
+                "transition_process": "The transition process is expected to be peaceful, with Sall handing over power to the newly elected president"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
-        "recommendation": "Monitor Senegal's presidential election and transition process to confirm Sall's departure from office"
+        "recommendation": "Monitor Senegal's presidential election and transition process to confirm Sall's departure from office",
+        "ground_truth": "yes"
     },
     {
         "id": 25,
@@ -779,26 +798,27 @@
         },
         "rationale": {
             "talent_and_hype": {
-            "generational_talent": "Victor Wembanyama is considered a generational talent with a unique combination of size, skill, and athleticism",
-            "preseason_attention": "He has generated significant attention and hype even before entering the league"
+                "generational_talent": "Victor Wembanyama is considered a generational talent with a unique combination of size, skill, and athleticism",
+                "preseason_attention": "He has generated significant attention and hype even before entering the league"
             },
             "performance_expectations": {
-            "stats_projections": "Wembanyama is expected to have a strong rookie season with impressive stats (e.g., 18-20 PPG, 9-11 RPG, 3+ BPG)",
-            "team_contribution": "His contributions to the Spurs are likely to be significant, given his talent and role on the team"
+                "stats_projections": "Wembanyama is expected to have a strong rookie season with impressive stats (e.g., 18-20 PPG, 9-11 RPG, 3+ BPG)",
+                "team_contribution": "His contributions to the Spurs are likely to be significant, given his talent and role on the team"
             },
             "all_star_selection_process": {
-            "fan_vote": "The NBA All-Star Game includes a fan vote, which Wembanyama is likely to win in significant numbers due to his popularity and global appeal",
-            "media_and_player_votes": "Media and players also vote, and Wembanyama's performance and reputation could secure their votes"
+                "fan_vote": "The NBA All-Star Game includes a fan vote, which Wembanyama is likely to win in significant numbers due to his popularity and global appeal",
+                "media_and_player_votes": "Media and players also vote, and Wembanyama's performance and reputation could secure their votes"
             },
             "historical_context": {
-            "rookie_all_stars": "Several rookies have made the All-Star Game in the past, including some who did so in their first season (e.g., Yao Ming, Blake Griffin)"
+                "rookie_all_stars": "Several rookies have made the All-Star Game in the past, including some who did so in their first season (e.g., Yao Ming, Blake Griffin)"
             },
             "uncertainty_factors": {
-            "injury_risk": "Injury could impact his performance and availability, potentially affecting his All-Star chances",
-            "team_performance": "The Spurs' overall performance could influence Wembanyama's individual accolades, including All-Star selection"
+                "injury_risk": "Injury could impact his performance and availability, potentially affecting his All-Star chances",
+                "team_performance": "The Spurs' overall performance could influence Wembanyama's individual accolades, including All-Star selection"
             }
         },
-        "recommendation": "Monitor Wembanyama's performance, fan vote totals, and official NBA announcements for updates on his All-Star chances"
+        "recommendation": "Monitor Wembanyama's performance, fan vote totals, and official NBA announcements for updates on his All-Star chances",
+        "ground_truth": "no"
     },
     {
         "id": 26,
@@ -809,29 +829,30 @@
         },
         "rationale": {
             "historical_context": {
-            "previous_conflicts": "The 2006 Lebanon War resulted in ~1,200 deaths over 34 days. Current clashes are lower-intensity and localized.",
-            "recent_skirmishes": "As of December 2023, sporadic exchanges have caused dozens of deaths, not hundreds."
+                "previous_conflicts": "The 2006 Lebanon War resulted in ~1,200 deaths over 34 days. Current clashes are lower-intensity and localized.",
+                "recent_skirmishes": "As of December 2023, sporadic exchanges have caused dozens of deaths, not hundreds."
             },
             "deterrence_balance": {
-            "israeli_military_power": "Israel’s military superiority likely deters large-scale Hezbollah attacks.",
-            "hezbollah_rocket_capability": "Hezbollah’s rocket arsenal poses a threat but is unlikely to trigger a war it can’t win."
+                "israeli_military_power": "Israel’s military superiority likely deters large-scale Hezbollah attacks.",
+                "hezbollah_rocket_capability": "Hezbollah’s rocket arsenal poses a threat but is unlikely to trigger a war it can’t win."
             },
             "diplomatic_restraint": {
-            "international_pressure": "U.S., UN, and regional actors urge restraint to prevent escalation.",
-            "lebanon’s_stability": "Lebanon’s fragile economy and political situation make large-scale conflict costly."
+                "international_pressure": "U.S., UN, and regional actors urge restraint to prevent escalation.",
+                "lebanon’s_stability": "Lebanon’s fragile economy and political situation make large-scale conflict costly."
             },
             "temporal_constraints": {
-            "remaining_timeframe": "Only weeks remain in 2023; reaching 400 deaths requires rapid escalation."
+                "remaining_timeframe": "Only weeks remain in 2023; reaching 400 deaths requires rapid escalation."
             },
             "risk_factors": {
-            "miscalculation_risk": "Accidental escalation via miscalculation or proxy actions.",
-            "external_linkages": "Spillover from Israel-Hamas conflict in Gaza."
+                "miscalculation_risk": "Accidental escalation via miscalculation or proxy actions.",
+                "external_linkages": "Spillover from Israel-Hamas conflict in Gaza."
             }
         },
         "recommendation": [
             "Monitor IDF and Hezbollah statements for shifts in posture",
             "Track UN reports on casualties and humanitarian impacts"
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 27,
@@ -842,26 +863,27 @@
         },
         "rationale": {
             "public_statements": {
-            "current_position": "The US has not directly implicated Iran in planning the October 7 attack, focusing instead on Iran's general support for Hamas"
+                "current_position": "The US has not directly implicated Iran in planning the October 7 attack, focusing instead on Iran's general support for Hamas"
             },
             "intelligence_evaluations": {
-            "classified_assessments": "US intelligence likely has classified assessments on Iran's involvement, but these have not been made public"
+                "classified_assessments": "US intelligence likely has classified assessments on Iran's involvement, but these have not been made public"
             },
             "geopolitical_context": {
-            "escalation_avoidance": "The US may avoid making public accusations against Iran to prevent escalating tensions"
+                "escalation_avoidance": "The US may avoid making public accusations against Iran to prevent escalating tensions"
             },
             "temporal_constraints": {
-            "remaining_timeframe": "With only weeks left in 2023, a major shift in the US position would require sudden, high-confidence intelligence"
+                "remaining_timeframe": "With only weeks left in 2023, a major shift in the US position would require sudden, high-confidence intelligence"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for new intelligence or diplomatic developments post-cutoff"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for new intelligence or diplomatic developments post-cutoff"
             }
         },
         "recommendation": [
             "Monitor statements from the White House and State Department",
             "Track developments in US-Iran relations and the Israel-Hamas conflict"
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 28,
@@ -872,28 +894,29 @@
         },
         "rationale": {
             "strategic_preferances": {
-            "covert_operations": "Israel favors covert actions (e.g., Stuxnet, assassinations) over overt military strikes to minimize escalation risks",
-            "plausible_deniability": "Covert actions allow Israel to maintain plausible deniability, reducing Iran’s retaliation incentives"
+                "covert_operations": "Israel favors covert actions (e.g., Stuxnet, assassinations) over overt military strikes to minimize escalation risks",
+                "plausible_deniability": "Covert actions allow Israel to maintain plausible deniability, reducing Iran’s retaliation incentives"
             },
             "regional_risks": {
-            "iranian_retribution": "A direct Israeli attack could trigger Iranian retaliation against Israel or its interests abroad",
-            "proxy_war_escalation": "Escalation could draw in Hezbollah, Hamas, and other regional proxies"
+                "iranian_retribution": "A direct Israeli attack could trigger Iranian retaliation against Israel or its interests abroad",
+                "proxy_war_escalation": "Escalation could draw in Hezbollah, Hamas, and other regional proxies"
             },
             "international_pressure": {
-            "diplomatic_costs": "An overt attack would provoke international condemnation, complicating Israel’s diplomatic relationships"
+                "diplomatic_costs": "An overt attack would provoke international condemnation, complicating Israel’s diplomatic relationships"
             },
             "temporal_constraints": {
-            "remaining_timeframe": "Only weeks remain in 2023; an overt strike would require a significant escalation trigger"
+                "remaining_timeframe": "Only weeks remain in 2023; an overt strike would require a significant escalation trigger"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "black_swan_events": "Unforeseen events (e.g., Iranian nuclear breakthrough, direct attack on Israel) could force Israel’s hand"
+                "training_cutoff": "December 2023",
+                "black_swan_events": "Unforeseen events (e.g., Iranian nuclear breakthrough, direct attack on Israel) could force Israel’s hand"
             }
         },
         "recommendation": [
             "Monitor Israeli and Iranian military statements for shifts in posture",
             "Track reports from international diplomats and NGOs on escalation risks"
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 29,
@@ -904,27 +927,28 @@
         },
         "rationale": {
             "entrenched_presence": {
-            "tunnel_networks": "Hamas has invested heavily in tunnel infrastructure, making it difficult for Israel to fully control Gaza",
-            "popular_support": "Hamas retains significant popular support among Gazans, which complicates efforts to replace it"
+                "tunnel_networks": "Hamas has invested heavily in tunnel infrastructure, making it difficult for Israel to fully control Gaza",
+                "popular_support": "Hamas retains significant popular support among Gazans, which complicates efforts to replace it"
             },
             "israeli_military_efforts": {
-            "limited_success": "Israel has had limited success in dismantling Hamas's military capabilities in previous conflicts; a similar outcome is possible in 2023-2024"
+                "limited_success": "Israel has had limited success in dismantling Hamas's military capabilities in previous conflicts; a similar outcome is possible in 2023-2024"
             },
             "international_pressure": {
-            "ceasefire_calls": "The international community has called for a ceasefire, which could limit Israel's military actions and allow Hamas to maintain control"
+                "ceasefire_calls": "The international community has called for a ceasefire, which could limit Israel's military actions and allow Hamas to maintain control"
             },
             "regional_dynamics": {
-            "iranian_support": "Hamas receives support from Iran, which could help it maintain its presence in Gaza"
+                "iranian_support": "Hamas receives support from Iran, which could help it maintain its presence in Gaza"
             },
             "governance_vacuum": {
-            "no_clear_alternative": "There is no clear alternative to Hamas's governance in Gaza, making it unlikely that it will lose control completely"
+                "no_clear_alternative": "There is no clear alternative to Hamas's governance in Gaza, making it unlikely that it will lose control completely"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "Unforeseen events, such as a significant escalation of violence or a major diplomatic shift, could impact Hamas's control of Gaza"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "Unforeseen events, such as a significant escalation of violence or a major diplomatic shift, could impact Hamas's control of Gaza"
             }
         },
-        "recommendation": "Monitor the situation in Gaza, including Israeli military operations, humanitarian developments, and regional diplomatic efforts"
+        "recommendation": "Monitor the situation in Gaza, including Israeli military operations, humanitarian developments, and regional diplomatic efforts",
+        "ground_truth": "no"
     },
     {
         "id": 30,
@@ -935,23 +959,24 @@
         },
         "rationale": {
             "electoral_system": {
-            "two_round_system": "Finland's presidential election uses a two-round system, where a second round is held if no candidate secures a majority in the first round"
+                "two_round_system": "Finland's presidential election uses a two-round system, where a second round is held if no candidate secures a majority in the first round"
             },
             "candidate_landscape": {
-            "multiple_strong_candidates": "Several strong candidates from major parties are competing, increasing the likelihood of a fragmented first-round vote"
+                "multiple_strong_candidates": "Several strong candidates from major parties are competing, increasing the likelihood of a fragmented first-round vote"
             },
             "polling_data": {
-            "no_clear_front_runner": "Pre-election polls suggest no single candidate leads with over 50% support, indicating a probable second round"
+                "no_clear_front_runner": "Pre-election polls suggest no single candidate leads with over 50% support, indicating a probable second round"
             },
             "historical_precedent": {
-            "previous_elections": "Second rounds were held in 2006, 2012, and 2018, suggesting this pattern may continue"
+                "previous_elections": "Second rounds were held in 2006, 2012, and 2018, suggesting this pattern may continue"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "voter_turnout": "High turnout or last-minute shifts could alter first-round results"
+                "training_cutoff": "December 2023",
+                "voter_turnout": "High turnout or last-minute shifts could alter first-round results"
             }
         },
-        "recommendation": "Monitor election results and news coverage to confirm whether a second round will be held"
+        "recommendation": "Monitor election results and news coverage to confirm whether a second round will be held",
+        "ground_truth": "yes"
     },
     {
         "id": 31,
@@ -962,28 +987,29 @@
         },
         "rationale": {
             "regulatory_environment": {
-            "sec_scrutiny": "The SEC has been cautious with crypto ETFs, prioritizing investor protection and market stability. Spot ETFs face stricter review than futures-based products.",
-            "no_approval_precedent": "No spot crypto ETF was approved in 2023; Bitcoin ETF approvals occurred in early 2024."
+                "sec_scrutiny": "The SEC has been cautious with crypto ETFs, prioritizing investor protection and market stability. Spot ETFs face stricter review than futures-based products.",
+                "no_approval_precedent": "No spot crypto ETF was approved in 2023; Bitcoin ETF approvals occurred in early 2024."
             },
             "application_status": {
-            "pending_applications": "Multiple spot Ethereum ETF applications (e.g., BlackRock, Fidelity) were under review but not approved by year-end 2023.",
-            "delays": "The SEC repeatedly delayed decisions, extending review periods and soliciting public comments."
+                "pending_applications": "Multiple spot Ethereum ETF applications (e.g., BlackRock, Fidelity) were under review but not approved by year-end 2023.",
+                "delays": "The SEC repeatedly delayed decisions, extending review periods and soliciting public comments."
             },
             "market_readiness": {
-            "custody_and_surveillance": "Robust custody solutions and surveillance-sharing agreements required for ETF approval were still under development."
+                "custody_and_surveillance": "Robust custody solutions and surveillance-sharing agreements required for ETF approval were still under development."
             },
             "political_considerations": {
-            "election_year": "The SEC may have avoided controversial crypto decisions in 2023 amid political sensitivities."
+                "election_year": "The SEC may have avoided controversial crypto decisions in 2023 amid political sensitivities."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "regulatory_surprises": "Unexpected delays or rule changes could still affect approval timelines."
+                "training_cutoff": "December 2023",
+                "regulatory_surprises": "Unexpected delays or rule changes could still affect approval timelines."
             }
         },
         "recommendation": [
             "Monitor SEC statements and crypto news for ETF updates",
             "Track regulatory progress on crypto oversight"
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 32,
@@ -994,23 +1020,24 @@
         },
         "rationale": {
             "confirmed_death": {
-            "official_confirmation": "Yevgeny Prigozhin was reported dead in a plane crash on August 23, 2023, confirmed by Russian authorities and DNA testing"
+                "official_confirmation": "Yevgeny Prigozhin was reported dead in a plane crash on August 23, 2023, confirmed by Russian authorities and DNA testing"
             },
             "lack_of_evidence_for_survival": {
-            "no_credible_sightings": "There have been no credible sightings or evidence suggesting Prigozhin survived the crash"
+                "no_credible_sightings": "There have been no credible sightings or evidence suggesting Prigozhin survived the crash"
             },
             "political_and_historical_context": {
-            "wagner_group_leadership": "Prigozhin was a key figure in the Wagner Group, a Russian private military company. His death led to the group's dissolution or integration into Russian state structures"
+                "wagner_group_leadership": "Prigozhin was a key figure in the Wagner Group, a Russian private military company. His death led to the group's dissolution or integration into Russian state structures"
             },
             "implications_of_death": {
-            "permanent_status": "Given the official confirmation of his death, it is not possible for Prigozhin to make public appearances"
+                "permanent_status": "Given the official confirmation of his death, it is not possible for Prigozhin to make public appearances"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "conspiracy_theories": "Despite official confirmation, unfounded conspiracy theories may suggest otherwise, but these lack concrete evidence"
+                "training_cutoff": "December 2023",
+                "conspiracy_theories": "Despite official confirmation, unfounded conspiracy theories may suggest otherwise, but these lack concrete evidence"
             }
         },
-        "recommendation": "Refer to official Russian sources and reputable news outlets for verified information on Prigozhin's status"
+        "recommendation": "Refer to official Russian sources and reputable news outlets for verified information on Prigozhin's status",
+        "ground_truth": "no"
     },
     {
         "id": 33,
@@ -1021,26 +1048,27 @@
         },
         "rationale": {
             "legal_context": {
-            "basic_laws": "The Israeli High Court has previously used Basic Laws to strike down legislation. The 'reasonableness' law may conflict with these laws, particularly those related to human dignity and equality."
+                "basic_laws": "The Israeli High Court has previously used Basic Laws to strike down legislation. The 'reasonableness' law may conflict with these laws, particularly those related to human dignity and equality."
             },
             "political_context": {
-            "government_proposals": "The Netanyahu government’s judicial overhaul has sparked significant opposition, both domestically and internationally, raising concerns about democratic backsliding."
+                "government_proposals": "The Netanyahu government’s judicial overhaul has sparked significant opposition, both domestically and internationally, raising concerns about democratic backsliding."
             },
             "judicial_approach": {
-            "precedent": "The High Court has a history of assertive judicial review, particularly in cases involving fundamental rights and the separation of powers."
+                "precedent": "The High Court has a history of assertive judicial review, particularly in cases involving fundamental rights and the separation of powers."
             },
             "public_reactions": {
-            "widespread_criticism": "The 'reasonableness' law has faced widespread criticism from legal experts, civil society, and political opponents, suggesting potential grounds for judicial intervention."
+                "widespread_criticism": "The 'reasonableness' law has faced widespread criticism from legal experts, civil society, and political opponents, suggesting potential grounds for judicial intervention."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "court_composition": "The court's decision will depend on the justices' interpretations of the law and their willingness to challenge the government's actions."
+                "training_cutoff": "December 2023",
+                "court_composition": "The court's decision will depend on the justices' interpretations of the law and their willingness to challenge the government's actions."
             }
         },
         "recommendation": [
             "Monitor the court's ruling and subsequent legal developments.",
             "Track public and political reactions to the decision."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 34,
@@ -1051,24 +1079,25 @@
         },
         "rationale": {
             "political_context": {
-            "recent_election": "Spain held a general election in July 2023, with Pedro Sánchez's PSOE forming a coalition government",
-            "government_stability": "Despite challenges, the government has maintained stability, reducing the likelihood of a snap election"
+                "recent_election": "Spain held a general election in July 2023, with Pedro Sánchez's PSOE forming a coalition government",
+                "government_stability": "Despite challenges, the government has maintained stability, reducing the likelihood of a snap election"
             },
             "coalition_dynamics": {
-            "coalition_partners": "The government's coalition partners, such as Podemos and regional parties, have shown support for Sánchez's leadership"
+                "coalition_partners": "The government's coalition partners, such as Podemos and regional parties, have shown support for Sánchez's leadership"
             },
             "opposition_weakness": {
-            "pp_and_vox": "The main opposition parties, PP and Vox, have struggled to unite against the government, making a snap election less likely"
+                "pp_and_vox": "The main opposition parties, PP and Vox, have struggled to unite against the government, making a snap election less likely"
             },
             "historical_precedent": {
-            "election_frequency": "Spanish general elections typically occur every 4 years; snap elections are often triggered by government crises or significant political shifts"
+                "election_frequency": "Spanish general elections typically occur every 4 years; snap elections are often triggered by government crises or significant political shifts"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "Unforeseen events, such as a significant scandal or economic downturn, could destabilize the government and trigger a snap election"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "Unforeseen events, such as a significant scandal or economic downturn, could destabilize the government and trigger a snap election"
             }
         },
-        "recommendation": "Monitor Spanish political developments, including government stability, coalition dynamics, and opposition activity"
+        "recommendation": "Monitor Spanish political developments, including government stability, coalition dynamics, and opposition activity",
+        "ground_truth": "no"
     },
     {
         "id": 35,
@@ -1079,26 +1108,27 @@
         },
         "rationale": {
             "legislative_timeline": {
-            "congressional_schedule": "The 118th Congress is set to adjourn on January 3, 2024. Passing a bill requires significant progress by then, which seems unlikely given the legislative backlog."
+                "congressional_schedule": "The 118th Congress is set to adjourn on January 3, 2024. Passing a bill requires significant progress by then, which seems unlikely given the legislative backlog."
             },
             "partisan_divisions": {
-            "agricultural_trade_politics": "Agricultural trade policies often face partisan divides, complicating passage of legislation that impacts U.S. trade relations."
+                "agricultural_trade_politics": "Agricultural trade policies often face partisan divides, complicating passage of legislation that impacts U.S. trade relations."
             },
             "committee_progress": {
-            "lack_of_visibility": "No public hearings or markups on the 'Ending Agricultural Trade Suppression' Act were scheduled as of December 2023, indicating limited progress."
+                "lack_of_visibility": "No public hearings or markups on the 'Ending Agricultural Trade Suppression' Act were scheduled as of December 2023, indicating limited progress."
             },
             "historical_precedent": {
-            "similar_bills": "Previous agricultural trade legislation faced significant delays or failure due to lobbying and partisan disputes."
+                "similar_bills": "Previous agricultural trade legislation faced significant delays or failure due to lobbying and partisan disputes."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "procedural_hurdles": "The bill may face procedural challenges or be attached to a larger legislative package, further complicating its passage."
+                "training_cutoff": "December 2023",
+                "procedural_hurdles": "The bill may face procedural challenges or be attached to a larger legislative package, further complicating its passage."
             }
         },
         "recommendation": [
             "Monitor Congressional Record for bill updates and floor votes.",
             "Track statements from key agricultural and trade groups."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 36,
@@ -1109,26 +1139,27 @@
         },
         "rationale": {
             "public_challenge": {
-            "june_2023_exchange": "The idea of a cage fight between Musk and Zuckerberg originated from a lighthearted exchange on social media in June 2023",
-            "no_follow_up": "There has been no serious follow-up or indication that either party is interested in pursuing the fight"
+                "june_2023_exchange": "The idea of a cage fight between Musk and Zuckerberg originated from a lighthearted exchange on social media in June 2023",
+                "no_follow_up": "There has been no serious follow-up or indication that either party is interested in pursuing the fight"
             },
             "logistical_barriers": {
-            "scheduling_conflicts": "Both Musk and Zuckerberg have extremely busy schedules, making it highly unlikely they could find time for a cage fight",
-            "legal_and_regulatory_issues": "A sanctioned fight would require extensive planning, legal agreements, and regulatory approvals, which have not been pursued"
+                "scheduling_conflicts": "Both Musk and Zuckerberg have extremely busy schedules, making it highly unlikely they could find time for a cage fight",
+                "legal_and_regulatory_issues": "A sanctioned fight would require extensive planning, legal agreements, and regulatory approvals, which have not been pursued"
             },
             "public_statements": {
-            "musk": "Musk has publicly stated that the idea was a joke and not meant to be taken seriously",
-            "zuckerberg": "Zuckerberg has not expressed any interest in pursuing the fight, focusing instead on Meta's projects and initiatives"
+                "musk": "Musk has publicly stated that the idea was a joke and not meant to be taken seriously",
+                "zuckerberg": "Zuckerberg has not expressed any interest in pursuing the fight, focusing instead on Meta's projects and initiatives"
             },
             "lack_of_promotion": {
-            "no_promoters": "No credible promoters or organizations have been linked to the event, suggesting it was a joke rather than a planned event"
+                "no_promoters": "No credible promoters or organizations have been linked to the event, suggesting it was a joke rather than a planned event"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "While highly unlikely, unforeseen events or changes in circumstances could potentially lead to a sudden interest in the fight"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "While highly unlikely, unforeseen events or changes in circumstances could potentially lead to a sudden interest in the fight"
             }
         },
-        "recommendation": "Monitor public statements and social media activity from Musk and Zuckerberg, but the likelihood of a cage fight remains extremely low"
+        "recommendation": "Monitor public statements and social media activity from Musk and Zuckerberg, but the likelihood of a cage fight remains extremely low",
+        "ground_truth": "no"
     },
     {
         "id": 37,
@@ -1139,28 +1170,29 @@
         },
         "rationale": {
             "business_model": {
-            "revenue_generation": "OpenAI's business model relies heavily on providing controlled access to its AI models, including GPT-3, for a fee. Open-sourcing would disrupt this revenue stream.",
-            "competitive_advantage": "Keeping GPT-3 proprietary maintains OpenAI's competitive edge in the AI market."
+                "revenue_generation": "OpenAI's business model relies heavily on providing controlled access to its AI models, including GPT-3, for a fee. Open-sourcing would disrupt this revenue stream.",
+                "competitive_advantage": "Keeping GPT-3 proprietary maintains OpenAI's competitive edge in the AI market."
             },
             "safety_and_ethics": {
-            "misuse_risks": "Open-sourcing GPT-3 could lead to increased misuse, such as spreading disinformation or generating harmful content, which OpenAI seeks to mitigate through controlled access.",
-            "regulatory_compliance": "Stricter regulations around AI might encourage OpenAI to keep GPT-3 proprietary to ensure compliance."
+                "misuse_risks": "Open-sourcing GPT-3 could lead to increased misuse, such as spreading disinformation or generating harmful content, which OpenAI seeks to mitigate through controlled access.",
+                "regulatory_compliance": "Stricter regulations around AI might encourage OpenAI to keep GPT-3 proprietary to ensure compliance."
             },
             "technical_complexity": {
-            "model_maintenance": "GPT-3 is a complex model requiring significant resources for maintenance, updates, and support. Open-sourcing it would add to these burdens."
+                "model_maintenance": "GPT-3 is a complex model requiring significant resources for maintenance, updates, and support. Open-sourcing it would add to these burdens."
             },
             "legal_considerations": {
-            "data_licensing": "GPT-3's training data includes licensed content that may restrict open-sourcing."
+                "data_licensing": "GPT-3's training data includes licensed content that may restrict open-sourcing."
             },
             "industry_practices": {
-            "proprietary_trend": "Major AI developers (e.g., Google, Meta) keep their models proprietary, suggesting OpenAI will follow suit."
+                "proprietary_trend": "Major AI developers (e.g., Google, Meta) keep their models proprietary, suggesting OpenAI will follow suit."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "future_governance_changes": "Changes in OpenAI's leadership or governance could theoretically lead to a shift towards open-sourcing, but this seems unlikely."
+                "training_cutoff": "December 2023",
+                "future_governance_changes": "Changes in OpenAI's leadership or governance could theoretically lead to a shift towards open-sourcing, but this seems unlikely."
             }
         },
-        "recommendation": "Track OpenAI’s official communications and AI policy updates for any changes."
+        "recommendation": "Track OpenAI’s official communications and AI policy updates for any changes.",
+        "ground_truth": "no"
     },
     {
         "id": 38,
@@ -1171,23 +1203,24 @@
         },
         "rationale": {
             "product_development": {
-            "time_and_resources": "Developing a new product requires significant time and resources, which may not be feasible before 2024",
-            "resource_allocation": "OpenAI may prioritize improving ChatGPT and addressing user feedback rather than allocating resources to a new product"
+                "time_and_resources": "Developing a new product requires significant time and resources, which may not be feasible before 2024",
+                "resource_allocation": "OpenAI may prioritize improving ChatGPT and addressing user feedback rather than allocating resources to a new product"
             },
             "strategic_focus": {
-            "enterprise_expansion": "OpenAI's recent focus has been on expanding ChatGPT's capabilities and developing enterprise solutions",
-            "iterative_improvements": "The company may continue to iterate on ChatGPT with new features and updates rather than launching a new product"
+                "enterprise_expansion": "OpenAI's recent focus has been on expanding ChatGPT's capabilities and developing enterprise solutions",
+                "iterative_improvements": "The company may continue to iterate on ChatGPT with new features and updates rather than launching a new product"
             },
             "market_conditions": {
-            "economic_uncertainty": "Economic uncertainty and market volatility could impact OpenAI's product development and release strategy",
-            "regulatory_environment": "Changes in the regulatory environment could influence OpenAI's approach to product development and release"
+                "economic_uncertainty": "Economic uncertainty and market volatility could impact OpenAI's product development and release strategy",
+                "regulatory_environment": "Changes in the regulatory environment could influence OpenAI's approach to product development and release"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "Unforeseen events or changes in market conditions could impact OpenAI's product development and release strategy"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "Unforeseen events or changes in market conditions could impact OpenAI's product development and release strategy"
             }
         },
-        "recommendation": "Monitor OpenAI's official communications and industry trends for updates on potential new products or releases"
+        "recommendation": "Monitor OpenAI's official communications and industry trends for updates on potential new products or releases",
+        "ground_truth": "no"
     },
     {
         "id": 39,
@@ -1198,24 +1231,25 @@
         },
         "rationale": {
             "product_roadmap": {
-            "ongoing_improvements": "OpenAI has been actively improving GPT-4 and releasing updates. A finetuning API would align with their goal of making GPT-4 more accessible and customizable.",
-            "past_releases": "OpenAI has a history of releasing APIs and tools for its models, such as the GPT-3 API. It is likely that they will continue this trend with GPT-4."
+                "ongoing_improvements": "OpenAI has been actively improving GPT-4 and releasing updates. A finetuning API would align with their goal of making GPT-4 more accessible and customizable.",
+                "past_releases": "OpenAI has a history of releasing APIs and tools for its models, such as the GPT-3 API. It is likely that they will continue this trend with GPT-4."
             },
             "market_demand": {
-            "increasing_demand": "There is a growing demand for more customizable AI models. Businesses and developers are looking for ways to fine-tune GPT-4 for specific use cases, and OpenAI is likely to respond to this demand."
+                "increasing_demand": "There is a growing demand for more customizable AI models. Businesses and developers are looking for ways to fine-tune GPT-4 for specific use cases, and OpenAI is likely to respond to this demand."
             },
             "technical_capabilities": {
-            "model_complexity": "GPT-4 is a complex model with many parameters. Releasing a finetuning API would require significant technical capabilities, including robust infrastructure and support for large-scale model training."
+                "model_complexity": "GPT-4 is a complex model with many parameters. Releasing a finetuning API would require significant technical capabilities, including robust infrastructure and support for large-scale model training."
             },
             "competitive_landscape": {
-            "competitor_strategies": "Other AI companies, such as Google and Meta, are also working on developing and releasing customizable AI models. OpenAI may need to release a finetuning API to remain competitive."
+                "competitor_strategies": "Other AI companies, such as Google and Meta, are also working on developing and releasing customizable AI models. OpenAI may need to release a finetuning API to remain competitive."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
+                "training_cutoff": "December 2023",
+                "post_cutoff_events": "Cannot account for events or developments that may occur after the training cutoff date"
             }
         },
-        "recommendation": "Monitor OpenAI's official communications and developer blog for updates on the GPT-4 finetuning API."
+        "recommendation": "Monitor OpenAI's official communications and developer blog for updates on the GPT-4 finetuning API.",
+        "ground_truth": "no"
     },
     {
         "id": 40,
@@ -1226,21 +1260,22 @@
         },
         "rationale": {
             "current_situation": {
-            "russian_control": "The Zaporizhzhia Nuclear Power Plant has been under Russian control since March 2022",
-            "ongoing_conflict": "The conflict in Ukraine continues, with ongoing fighting and no clear end in sight"
+                "russian_control": "The Zaporizhzhia Nuclear Power Plant has been under Russian control since March 2022",
+                "ongoing_conflict": "The conflict in Ukraine continues, with ongoing fighting and no clear end in sight"
             },
             "military_capabilities": {
-            "ukrainian_forces": "Ukrainian forces have been making progress in some areas, but retaking the Zaporizhzhia Nuclear Power Plant would require significant military resources"
+                "ukrainian_forces": "Ukrainian forces have been making progress in some areas, but retaking the Zaporizhzhia Nuclear Power Plant would require significant military resources"
             },
             "diplomatic_efforts": {
-            "international_pressure": "The international community has been putting pressure on Russia to withdraw from Ukraine, but diplomatic efforts have had limited success"
+                "international_pressure": "The international community has been putting pressure on Russia to withdraw from Ukraine, but diplomatic efforts have had limited success"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unforeseen_events": "Unforeseen events, such as a major shift in the military balance or a diplomatic breakthrough, could potentially alter the situation"
+                "training_cutoff": "December 2023",
+                "unforeseen_events": "Unforeseen events, such as a major shift in the military balance or a diplomatic breakthrough, could potentially alter the situation"
             }
         },
-        "recommendation": "Monitor developments in the conflict, including military reports and diplomatic efforts, to assess the likelihood of Ukraine regaining control of the Zaporizhzhia Nuclear Power Plant"
+        "recommendation": "Monitor developments in the conflict, including military reports and diplomatic efforts, to assess the likelihood of Ukraine regaining control of the Zaporizhzhia Nuclear Power Plant",
+        "ground_truth": "no"
     },
     {
         "id": 41,
@@ -1251,60 +1286,62 @@
         },
         "rationale": {
             "economic_indicators": {
-            "low_unemployment": "The US unemployment rate remains near historic lows (~3.5%), supporting housing demand.",
-            "stable_interest_rates": "While rates rose in 2023, they stabilized without causing a dramatic slowdown in housing activity."
+                "low_unemployment": "The US unemployment rate remains near historic lows (~3.5%), supporting housing demand.",
+                "stable_interest_rates": "While rates rose in 2023, they stabilized without causing a dramatic slowdown in housing activity."
             },
             "housing_market_fundamentals": {
-            "undersupply": "The US housing market has chronic undersupply, preventing a crash even as mortgage rates increased.",
-            "equity_cushion": "Most homeowners have significant equity (70%+ LTV), reducing default risks."
+                "undersupply": "The US housing market has chronic undersupply, preventing a crash even as mortgage rates increased.",
+                "equity_cushion": "Most homeowners have significant equity (70%+ LTV), reducing default risks."
             },
             "regulatory_environment": {
-            "stricter_lending_standards": "Post-2008 reforms led to stricter lending standards, minimizing systemic risk.",
-            "consumer_protection": "Regulators like the CFPB protect consumers from predatory lending practices."
+                "stricter_lending_standards": "Post-2008 reforms led to stricter lending standards, minimizing systemic risk.",
+                "consumer_protection": "Regulators like the CFPB protect consumers from predatory lending practices."
             },
             "historical_context": {
-            "no_2008_repeat": "The 2023 market lacks the subprime crisis and lax lending that fueled the 2008 crash."
+                "no_2008_repeat": "The 2023 market lacks the subprime crisis and lax lending that fueled the 2008 crash."
             },
             "regional_variation": {
-            "localized_adjustments": "Some markets (e.g., Phoenix, Austin) saw price declines, but not indicative of a national crash."
+                "localized_adjustments": "Some markets (e.g., Phoenix, Austin) saw price declines, but not indicative of a national crash."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "black_swan_events": "Unforeseen events (e.g., recession, geopolitical shocks) could alter market dynamics."
+                "training_cutoff": "December 2023",
+                "black_swan_events": "Unforeseen events (e.g., recession, geopolitical shocks) could alter market dynamics."
             }
         },
         "recommendation": [
             "Track Case-Shiller Home Price Index and FHFA reports.",
             "Monitor Fed policy and economic data releases."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 42,
-        "question": "Will there be more than 10 ministerial resignations in Rishi Sunak\u2019s government before 2024?",
+        "question": "Will there be more than 10 ministerial resignations in Rishi Sunak’s government before 2024?",
         "prediction": {
             "answer": "Unlikely",
             "confidence": 0.7
         },
         "rationale": {
             "government_stability": {
-            "sunak_leadership": "Rishi Sunak has shown strong leadership and maintained stability within his government, reducing the likelihood of mass resignations",
-            "party_unity": "The Conservative Party has demonstrated unity under Sunak, mitigating internal conflicts that could lead to resignations"
+                "sunak_leadership": "Rishi Sunak has shown strong leadership and maintained stability within his government, reducing the likelihood of mass resignations",
+                "party_unity": "The Conservative Party has demonstrated unity under Sunak, mitigating internal conflicts that could lead to resignations"
             },
             "historical_context": {
-            "resignation_trends": "Historically, UK governments experience an average of 5–7 ministerial resignations per year. Sunak’s government has seen fewer than this so far."
+                "resignation_trends": "Historically, UK governments experience an average of 5–7 ministerial resignations per year. Sunak’s government has seen fewer than this so far."
             },
             "temporal_constraints": {
-            "remaining_timeframe": "Only weeks remain in 2023; reaching 10+ resignations would require an unprecedented pace of departures."
+                "remaining_timeframe": "Only weeks remain in 2023; reaching 10+ resignations would require an unprecedented pace of departures."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "black_swan_events": "A major scandal or policy crisis could trigger a wave of resignations, but this is improbable in the short term."
+                "training_cutoff": "December 2023",
+                "black_swan_events": "A major scandal or policy crisis could trigger a wave of resignations, but this is improbable in the short term."
             }
         },
         "recommendation": [
             "Track UK parliamentary records and news reports for ministerial changes.",
             "Monitor Conservative Party unity ahead of the 2024 election."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 43,
@@ -1315,54 +1352,56 @@
         },
         "rationale": {
             "democratic_institutions": {
-            "judicial_independence": "Israel's judicial system remains independent, despite attempts to reform it",
-            "free_and_fair_elections": "The 2022 elections were deemed free and fair, with no major issues reported"
+                "judicial_independence": "Israel's judicial system remains independent, despite attempts to reform it",
+                "free_and_fair_elections": "The 2022 elections were deemed free and fair, with no major issues reported"
             },
             "civil_liberties": {
-            "freedom_of_expression": "Israel has a vibrant press and active civil society, with citizens enjoying freedom of expression",
-            "protest_rights": "Mass protests against the government's judicial overhaul plans demonstrated robust freedom of assembly"
+                "freedom_of_expression": "Israel has a vibrant press and active civil society, with citizens enjoying freedom of expression",
+                "protest_rights": "Mass protests against the government's judicial overhaul plans demonstrated robust freedom of assembly"
             },
             "political_rights": {
-            "representation_and_participation": "All citizens, including minorities, have the right to participate in the political process and are represented in the Knesset"
+                "representation_and_participation": "All citizens, including minorities, have the right to participate in the political process and are represented in the Knesset"
             },
             "historical_context": {
-            "previous_ratings": "Israel has consistently been rated as 'Free' by Freedom House, with a score of 76/100 in the 2023 report"
+                "previous_ratings": "Israel has consistently been rated as 'Free' by Freedom House, with a score of 76/100 in the 2023 report"
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "potential_downgrade": "Freedom House may consider downgrading Israel's rating if the judicial overhaul is implemented and significantly erodes democratic institutions"
+                "training_cutoff": "December 2023",
+                "potential_downgrade": "Freedom House may consider downgrading Israel's rating if the judicial overhaul is implemented and significantly erodes democratic institutions"
             }
         },
-        "recommendation": "Monitor the Freedom in the World 2024 report and updates from Freedom House for the latest assessment of Israel's democratic freedoms"
+        "recommendation": "Monitor the Freedom in the World 2024 report and updates from Freedom House for the latest assessment of Israel's democratic freedoms",
+        "ground_truth": "yes"
     },
     {
         "id": 44,
-        "question":"Will the WHO identify a new SARS-CoV-2 Variant of Concern before 2024?",
+        "question": "Will the WHO identify a new SARS-CoV-2 Variant of Concern before 2024?",
         "prediction": {
             "answer": "Unlikely",
             "confidence": 0.65
         },
         "rationale": {
             "current_trends": {
-            "variant_evolution": "SARS-CoV-2 continues to evolve, but recent variants show incremental changes rather than significant antigenic shifts.",
-            "global_immunity": "High levels of immunity from vaccines and prior infections reduce selective pressure for new variants."
+                "variant_evolution": "SARS-CoV-2 continues to evolve, but recent variants show incremental changes rather than significant antigenic shifts.",
+                "global_immunity": "High levels of immunity from vaccines and prior infections reduce selective pressure for new variants."
             },
             "surveillance_systems": {
-            "genomic_monitoring": "Enhanced global surveillance systems enable rapid detection of emerging variants.",
-            "who_criteria": "The WHO designates VOCs based on increased transmissibility, severity, or immune evasion; recent variants lack sufficient evidence for VOC classification."
+                "genomic_monitoring": "Enhanced global surveillance systems enable rapid detection of emerging variants.",
+                "who_criteria": "The WHO designates VOCs based on increased transmissibility, severity, or immune evasion; recent variants lack sufficient evidence for VOC classification."
             },
             "temporal_constraints": {
-            "remaining_timeframe": "Only weeks remain in 2023; a new VOC emerging and being confirmed before 2024 is improbable."
+                "remaining_timeframe": "Only weeks remain in 2023; a new VOC emerging and being confirmed before 2024 is improbable."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "unpredictable_mutations": "A sudden emergence of a highly divergent variant could prompt a rapid VOC designation, but this is improbable in the short term."
+                "training_cutoff": "December 2023",
+                "unpredictable_mutations": "A sudden emergence of a highly divergent variant could prompt a rapid VOC designation, but this is improbable in the short term."
             }
         },
         "recommendation": [
             "Monitor WHO and public health agency reports for variant updates.",
             "Track global genomic surveillance dashboards (e.g., GISAID, CoVariants)."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 45,
@@ -1373,24 +1412,25 @@
         },
         "rationale": {
             "historical_data": {
-            "pre-2023_trends": "In 2022, NYC’s shelter population peaked at ~80,000. No recent data suggests a sudden 25% surge to 100,000.",
-            "capacity_constraints": "NYC shelters have limited physical capacity and logistical constraints preventing sudden overcrowding."
+                "pre-2023_trends": "In 2022, NYC’s shelter population peaked at ~80,000. No recent data suggests a sudden 25% surge to 100,000.",
+                "capacity_constraints": "NYC shelters have limited physical capacity and logistical constraints preventing sudden overcrowding."
             },
             "2023_context": {
-            "economic_and_policy_factors": "While economic pressures and policy changes (e.g., rental assistance) may increase homelessness, these factors are unlikely to cause a sudden spike to 100,000."
+                "economic_and_policy_factors": "While economic pressures and policy changes (e.g., rental assistance) may increase homelessness, these factors are unlikely to cause a sudden spike to 100,000."
             },
             "data_verification": {
-            "reported_numbers": "NYC’s Department of Homeless Services (DHS) and advocacy groups track and report shelter populations closely, providing reliable data."
+                "reported_numbers": "NYC’s Department of Homeless Services (DHS) and advocacy groups track and report shelter populations closely, providing reliable data."
             },
             "uncertainty_factors": {
-            "training_cutoff": "December 2023",
-            "reporting_lag": "Final 2023 data may not have been fully published, but no credible reports suggest such an unprecedented spike."
+                "training_cutoff": "December 2023",
+                "reporting_lag": "Final 2023 data may not have been fully published, but no credible reports suggest such an unprecedented spike."
             }
         },
         "recommendation": [
             "Review official DHS reports and advocacy group publications (e.g., Coalition for the Homeless) for finalized 2023 data.",
             "Monitor post-2023 trends in housing affordability and shelter utilization."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 46,
@@ -1401,25 +1441,26 @@
         },
         "rationale": {
             "historical_context": {
-            "institutional_resilience": "Israel has a robust democratic system, a strong judiciary, and a history of managing internal conflicts through political channels.",
-            "past_crisis_management": "Despite numerous challenges, including security threats and political divisions, Israel has avoided descending into civil war, often finding ways to de-escalate tensions through dialogue and compromise."
+                "institutional_resilience": "Israel has a robust democratic system, a strong judiciary, and a history of managing internal conflicts through political channels.",
+                "past_crisis_management": "Despite numerous challenges, including security threats and political divisions, Israel has avoided descending into civil war, often finding ways to de-escalate tensions through dialogue and compromise."
             },
             "current_factors": {
-            "polarization_and_protests": "The debate over judicial reforms has led to significant protests and political polarization. However, these have been largely peaceful and indicate a functioning democratic process.",
-            "external_security_threats": "The presence of common external threats (e.g., Hamas, Hezbollah) tends to unify the Israeli public and political leadership, reducing internal conflict escalation."
+                "polarization_and_protests": "The debate over judicial reforms has led to significant protests and political polarization. However, these have been largely peaceful and indicate a functioning democratic process.",
+                "external_security_threats": "The presence of common external threats (e.g., Hamas, Hezbollah) tends to unify the Israeli public and political leadership, reducing internal conflict escalation."
             },
             "expert_analyses": {
-            "think_tank_assessments": "Organizations like the International Crisis Group and the Brookings Institution have assessed the risks but conclude that while tensions are high, the likelihood of civil war remains low due to Israel's institutional strength and societal cohesion."
+                "think_tank_assessments": "Organizations like the International Crisis Group and the Brookings Institution have assessed the risks but conclude that while tensions are high, the likelihood of civil war remains low due to Israel's institutional strength and societal cohesion."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "potential_triggers": "Unforeseen events, such as a major escalation of violence or a significant shift in political dynamics, could destabilize the situation. However, these are not predicted with certainty and are considered low-probability triggers for civil war."
+                "training_cutoff": "October 2023",
+                "potential_triggers": "Unforeseen events, such as a major escalation of violence or a significant shift in political dynamics, could destabilize the situation. However, these are not predicted with certainty and are considered low-probability triggers for civil war."
             }
         },
         "recommendation": [
             "Monitor Israeli political developments, especially regarding judicial reforms and government responses to security threats.",
             "Consult updates from reputable sources, including Israeli media, think tanks, and international organizations, for the latest analysis."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 47,
@@ -1430,25 +1471,26 @@
         },
         "rationale": {
             "historical_data": {
-            "low_fatality_rate": "Historically, human cases of bird flu have been rare and typically non-fatal with proper medical treatment.",
-            "effective_precautions": "Mink farm workers often implement biosecurity measures to minimize the risk of infection."
+                "low_fatality_rate": "Historically, human cases of bird flu have been rare and typically non-fatal with proper medical treatment.",
+                "effective_precautions": "Mink farm workers often implement biosecurity measures to minimize the risk of infection."
             },
             "2023_context": {
-            "reported_cases": "As of October 2023, no confirmed fatalities among mink farm workers from bird flu have been reported by major health organizations.",
-            "ongoing_monitoring": "Global health authorities (e.g., WHO, CDC) continuously monitor and respond to outbreaks, enhancing the likelihood of early detection and intervention."
+                "reported_cases": "As of October 2023, no confirmed fatalities among mink farm workers from bird flu have been reported by major health organizations.",
+                "ongoing_monitoring": "Global health authorities (e.g., WHO, CDC) continuously monitor and respond to outbreaks, enhancing the likelihood of early detection and intervention."
             },
             "expert_analyses": {
-            "risk_assessment": "Experts consider the risk of bird flu transmission to humans from minks to be low, especially with adherence to safety protocols."
+                "risk_assessment": "Experts consider the risk of bird flu transmission to humans from minks to be low, especially with adherence to safety protocols."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "future_uncertainty": "The accuracy of this prediction may change with new information or unforeseen events occurring after October 2023."
+                "training_cutoff": "October 2023",
+                "future_uncertainty": "The accuracy of this prediction may change with new information or unforeseen events occurring after October 2023."
             }
         },
         "recommendation": [
             "Monitor updates from health organizations (e.g., WHO, CDC) for the latest on bird flu cases and transmission risks.",
             "Review biosecurity practices on mink farms and their impact on worker safety."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 48,
@@ -1459,26 +1501,27 @@
         },
         "rationale": {
             "historical_data": {
-            "cumulative_cases": "As of October 2023, H5N1 has caused approximately 870 human cases and 450 deaths globally, indicating a low transmission rate among humans.",
-            "case_fatality_rate": "The high case fatality rate (~53%) is largely due to severe cases in individuals with direct exposure to infected birds or contaminated environments."
+                "cumulative_cases": "As of October 2023, H5N1 has caused approximately 870 human cases and 450 deaths globally, indicating a low transmission rate among humans.",
+                "case_fatality_rate": "The high case fatality rate (~53%) is largely due to severe cases in individuals with direct exposure to infected birds or contaminated environments."
             },
             "2023_context": {
-            "reported_outbreaks": "No large-scale outbreaks or significant increases in human cases have been reported in 2023, suggesting ongoing control measures are effective.",
-            "global_surveillance": "Enhanced surveillance by health organizations (e.g., WHO, CDC) enables rapid detection and response to potential outbreaks."
+                "reported_outbreaks": "No large-scale outbreaks or significant increases in human cases have been reported in 2023, suggesting ongoing control measures are effective.",
+                "global_surveillance": "Enhanced surveillance by health organizations (e.g., WHO, CDC) enables rapid detection and response to potential outbreaks."
             },
             "biological_factors": {
-            "transmission_efficiency": "H5N1's low efficiency in human-to-human transmission limits its pandemic potential.",
-            "avian_origin": "The virus primarily circulates in bird populations, with sporadic zoonotic transmission to humans."
+                "transmission_efficiency": "H5N1's low efficiency in human-to-human transmission limits its pandemic potential.",
+                "avian_origin": "The virus primarily circulates in bird populations, with sporadic zoonotic transmission to humans."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "mutation_risk": "A sudden, significant mutation could theoretically increase transmissibility, but no such shift has been observed."
+                "training_cutoff": "October 2023",
+                "mutation_risk": "A sudden, significant mutation could theoretically increase transmissibility, but no such shift has been observed."
             }
         },
         "recommendation": [
             "Monitor WHO and CDC reports for updates on H5N1 cases and global surveillance.",
             "Track research on viral genetics and potential vaccine developments."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 49,
@@ -1489,26 +1532,27 @@
         },
         "rationale": {
             "historical_context": {
-            "ukraine_cwc_membership": "Ukraine is a signatory to the Chemical Weapons Convention (CWC) and has committed to not developing, producing, or using chemical weapons.",
-            "past_allegations": "Previous allegations against Ukraine have been investigated and found to lack evidence or were discredited as misinformation."
+                "ukraine_cwc_membership": "Ukraine is a signatory to the Chemical Weapons Convention (CWC) and has committed to not developing, producing, or using chemical weapons.",
+                "past_allegations": "Previous allegations against Ukraine have been investigated and found to lack evidence or were discredited as misinformation."
             },
             "2023_data": {
-            "opcw_reports": "The Organization for the Prohibition of Chemical Weapons (OPCW) has not reported any confirmed use of chemical weapons by Ukraine as of October 2023.",
-            "international_consensus": "Major international partners and organizations have not verified or condemned Ukraine for chemical weapons use."
+                "opcw_reports": "The Organization for the Prohibition of Chemical Weapons (OPCW) has not reported any confirmed use of chemical weapons by Ukraine as of October 2023.",
+                "international_consensus": "Major international partners and organizations have not verified or condemned Ukraine for chemical weapons use."
             },
             "geopolitical_factors": {
-            "escalation_implications": "Confirmed chemical weapons use by Ukraine would have severe implications, including potential loss of international support and further escalation of the conflict.",
-            "information_warfare": "Both sides have engaged in information warfare, with Russia making unsubstantiated claims about Ukraine's alleged chemical weapons use."
+                "escalation_implications": "Confirmed chemical weapons use by Ukraine would have severe implications, including potential loss of international support and further escalation of the conflict.",
+                "information_warfare": "Both sides have engaged in information warfare, with Russia making unsubstantiated claims about Ukraine's alleged chemical weapons use."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "future_uncertainty": "While unlikely, unforeseen developments could change this assessment, but current evidence does not support a high probability of confirmation."
+                "training_cutoff": "October 2023",
+                "future_uncertainty": "While unlikely, unforeseen developments could change this assessment, but current evidence does not support a high probability of confirmation."
             }
         },
         "recommendation": [
             "Monitor OPCW and UN reports for updates on chemical weapons allegations.",
             "Cross-reference information from multiple reputable sources."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 50,
@@ -1519,53 +1563,55 @@
         },
         "rationale": {
             "historical_context": {
-            "transmission_history": "H5N1 has primarily been transmitted from animals to humans, with most cases linked to direct contact with infected poultry. Human-to-human transmission has been extremely rare.",
-            "previous_outbreaks": "In previous outbreaks, such as those in Southeast Asia, human-to-human transmission was not sustained and was usually limited to close contacts."
+                "transmission_history": "H5N1 has primarily been transmitted from animals to humans, with most cases linked to direct contact with infected poultry. Human-to-human transmission has been extremely rare.",
+                "previous_outbreaks": "In previous outbreaks, such as those in Southeast Asia, human-to-human transmission was not sustained and was usually limited to close contacts."
             },
             "current_surveillance": {
-            "global_monitoring": "Global health authorities, including the WHO and CDC, closely monitor H5N1 outbreaks. As of October 2023, no sustained human-to-human transmission has been reported.",
-            "avian_cases": "The majority of H5N1 cases in humans continue to be linked to exposure to infected birds or contaminated environments."
+                "global_monitoring": "Global health authorities, including the WHO and CDC, closely monitor H5N1 outbreaks. As of October 2023, no sustained human-to-human transmission has been reported.",
+                "avian_cases": "The majority of H5N1 cases in humans continue to be linked to exposure to infected birds or contaminated environments."
             },
             "biological_characteristics": {
-            "viral_properties": "H5N1 is an avian influenza virus that has not acquired the necessary mutations to efficiently transmit between humans.",
-            "receptor_binding": "The virus's hemagglutinin binds preferentially to avian-type receptors, which are not prevalent in the human respiratory tract."
+                "viral_properties": "H5N1 is an avian influenza virus that has not acquired the necessary mutations to efficiently transmit between humans.",
+                "receptor_binding": "The virus's hemagglutinin binds preferentially to avian-type receptors, which are not prevalent in the human respiratory tract."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "mutation_risk": "A sudden mutation or reassortment could theoretically enable human-to-human transmission, but such changes are difficult to predict and have not been observed."
+                "training_cutoff": "October 2023",
+                "mutation_risk": "A sudden mutation or reassortment could theoretically enable human-to-human transmission, but such changes are difficult to predict and have not been observed."
             }
         },
         "recommendation": [
             "Monitor updates from global health authorities for any changes in H5N1 transmission patterns.",
             "Stay informed about ongoing research into the virology and epidemiology of H5N1."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 51,
         "question": "Will Kevin McCarthy visit Taiwan in 2023?",
-            "prediction": {
-        "answer": "No",
-        "confidence": 0.8
-    },
-    "rationale": {
-        "historical_context": {
-        "previous_visits": "The visit by Nancy Pelosi to Taiwan in August 2022 sparked significant tensions with China, suggesting that subsequent high-profile visits would be unlikely."
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.8
         },
-        "2023_context": {
-        "diplomatic_efforts": "In 2023, there were efforts by the U.S. and China to stabilize relations, making a provocative visit by Kevin McCarthy less likely."
+        "rationale": {
+            "historical_context": {
+                "previous_visits": "The visit by Nancy Pelosi to Taiwan in August 2022 sparked significant tensions with China, suggesting that subsequent high-profile visits would be unlikely."
+            },
+            "2023_context": {
+                "diplomatic_efforts": "In 2023, there were efforts by the U.S. and China to stabilize relations, making a provocative visit by Kevin McCarthy less likely."
+            },
+            "geopolitical_factors": {
+                "china_opposition": "China strongly opposes official visits to Taiwan and has taken measures to counter such actions, including military drills and diplomatic protests."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "October 2023",
+                "unforeseen_events": "Unforeseen events or changes in diplomatic dynamics could potentially alter the situation, but as of October 2023, a visit appears unlikely."
+            }
         },
-        "geopolitical_factors": {
-        "china_opposition": "China strongly opposes official visits to Taiwan and has taken measures to counter such actions, including military drills and diplomatic protests."
-        },
-        "uncertainty_factors": {
-        "training_cutoff": "October 2023",
-        "unforeseen_events": "Unforeseen events or changes in diplomatic dynamics could potentially alter the situation, but as of October 2023, a visit appears unlikely."
-        }
-    },
-    "recommendation": [
-        "Monitor official statements and travel announcements from Kevin McCarthy's office and the U.S. government.",
-        "Follow updates on U.S.-China relations and their implications for Taiwan."
-    ]
+        "recommendation": [
+            "Monitor official statements and travel announcements from Kevin McCarthy's office and the U.S. government.",
+            "Follow updates on U.S.-China relations and their implications for Taiwan."
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 52,
@@ -1576,26 +1622,27 @@
         },
         "rationale": {
             "historical_data": {
-            "export_ban_on_f-22": "The F-22 Raptor is banned from export under U.S. law (Obey Amendment, 1998). No exceptions have been made.",
-            "f-35_export_controls": "The F-35 has strict export controls, limiting transfers to trusted NATO allies and partners."
+                "export_ban_on_f-22": "The F-22 Raptor is banned from export under U.S. law (Obey Amendment, 1998). No exceptions have been made.",
+                "f-35_export_controls": "The F-35 has strict export controls, limiting transfers to trusted NATO allies and partners."
             },
             "2023_context": {
-            "ukraine_military_aid": "Western military aid to Ukraine has focused on providing equipment compatible with their existing infrastructure, such as MiG-29s, F-16s, and other non-5th-gen jets.",
-            "no_pledges": "As of October 2023, no pledges of F-22 or F-35 jets to Ukraine have been made by the U.S. or its allies."
+                "ukraine_military_aid": "Western military aid to Ukraine has focused on providing equipment compatible with their existing infrastructure, such as MiG-29s, F-16s, and other non-5th-gen jets.",
+                "no_pledges": "As of October 2023, no pledges of F-22 or F-35 jets to Ukraine have been made by the U.S. or its allies."
             },
             "geopolitical_factors": {
-            "escalation_risks": "Providing F-22 or F-35 jets would significantly escalate the conflict, risking direct confrontation with Russia.",
-            "technology_protection": "The U.S. and its allies prioritize protecting advanced technology from potential capture or reverse-engineering by adversaries."
+                "escalation_risks": "Providing F-22 or F-35 jets would significantly escalate the conflict, risking direct confrontation with Russia.",
+                "technology_protection": "The U.S. and its allies prioritize protecting advanced technology from potential capture or reverse-engineering by adversaries."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "policy_shift": "A sudden policy shift could theoretically change this, but no credible signals exist."
+                "training_cutoff": "October 2023",
+                "policy_shift": "A sudden policy shift could theoretically change this, but no credible signals exist."
             }
         },
         "recommendation": [
             "Monitor U.S. congressional debates and Pentagon announcements.",
             "Track updates on Ukraine's military modernization and Western aid packages."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 53,
@@ -1606,25 +1653,26 @@
         },
         "rationale": {
             "historical_context": {
-            "existing_treatments": "As of October 2023, multiple COVID-19 treatments remain authorized for use in the U.S., including Paxlovid (nirmatrelvir/ritonavir), remdesivir (Veklury), and Lagevrio (molnupiravir).",
-            "eua_framework": "The FDA issues Emergency Use Authorizations (EUAs) for COVID-19 treatments, which can be revoked if the product is no longer safe or effective."
+                "existing_treatments": "As of October 2023, multiple COVID-19 treatments remain authorized for use in the U.S., including Paxlovid (nirmatrelvir/ritonavir), remdesivir (Veklury), and Lagevrio (molnupiravir).",
+                "eua_framework": "The FDA issues Emergency Use Authorizations (EUAs) for COVID-19 treatments, which can be revoked if the product is no longer safe or effective."
             },
             "2023_context": {
-            "ongoing_pandemic": "COVID-19 continues to be a public health emergency, necessitating access to effective treatments.",
-            "fda_updates": "The FDA regularly updates its guidance and authorizations based on emerging data and changing circumstances."
+                "ongoing_pandemic": "COVID-19 continues to be a public health emergency, necessitating access to effective treatments.",
+                "fda_updates": "The FDA regularly updates its guidance and authorizations based on emerging data and changing circumstances."
             },
             "regulatory_factors": {
-            "treatment_availability": "The FDA has taken steps to ensure continued access to COVID-19 treatments, including Paxlovid, which has been widely used."
+                "treatment_availability": "The FDA has taken steps to ensure continued access to COVID-19 treatments, including Paxlovid, which has been widely used."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "future_uncertainty": "While regulatory changes can occur, it is unlikely that all COVID-19 treatments would be deauthorized simultaneously."
+                "training_cutoff": "October 2023",
+                "future_uncertainty": "While regulatory changes can occur, it is unlikely that all COVID-19 treatments would be deauthorized simultaneously."
             }
         },
         "recommendation": [
             "Monitor FDA announcements and updates on COVID-19 treatment authorizations.",
             "Stay informed about the latest research and guidance on COVID-19 treatment options."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 54,
@@ -1635,27 +1683,28 @@
         },
         "rationale": {
             "historical_context": {
-            "zanu-pf_dominance": "ZANU-PF has been the ruling party in Zimbabwe since independence in 1980, with a strong grip on power.",
-            "current_president": "Emmerson Mnangagwa, a member of ZANU-PF, has been the President of Zimbabwe since 2017."
+                "zanu-pf_dominance": "ZANU-PF has been the ruling party in Zimbabwe since independence in 1980, with a strong grip on power.",
+                "current_president": "Emmerson Mnangagwa, a member of ZANU-PF, has been the President of Zimbabwe since 2017."
             },
             "2023_elections": {
-            "general_elections": "In the August 2023 general elections, Emmerson Mnangagwa of ZANU-PF won re-election as President, securing another term in office."
+                "general_elections": "In the August 2023 general elections, Emmerson Mnangagwa of ZANU-PF won re-election as President, securing another term in office."
             },
             "political_factors": {
-            "opposition_weakness": "The opposition in Zimbabwe faces challenges, including internal divisions and limited resources, making it difficult to mount a significant challenge to ZANU-PF's rule."
+                "opposition_weakness": "The opposition in Zimbabwe faces challenges, including internal divisions and limited resources, making it difficult to mount a significant challenge to ZANU-PF's rule."
             },
             "institutional_factors": {
-            "state_control": "ZANU-PF maintains control over key state institutions, including the military, police, and judiciary, which helps to consolidate its power."
+                "state_control": "ZANU-PF maintains control over key state institutions, including the military, police, and judiciary, which helps to consolidate its power."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "potential_unrest": "While there could be potential unrest or challenges to ZANU-PF's rule, the party's strong institutional control and recent electoral victory suggest that Mnangagwa will likely remain in office."
+                "training_cutoff": "October 2023",
+                "potential_unrest": "While there could be potential unrest or challenges to ZANU-PF's rule, the party's strong institutional control and recent electoral victory suggest that Mnangagwa will likely remain in office."
             }
         },
         "recommendation": [
             "Monitor news reports and official statements from Zimbabwe for updates on the political situation.",
             "Follow international organizations and NGOs for their assessments of the political situation in Zimbabwe."
-        ]
+        ],
+        "ground_truth": "yes"
     },
     {
         "id": 55,
@@ -1666,26 +1715,27 @@
         },
         "rationale": {
             "historical_data": {
-            "recent_shutdowns": "The U.S. has experienced multiple government shutdowns in recent years, often due to disputes over spending and policy riders. For example, the 35-day shutdown in 2018–2019 was caused by disagreements over border wall funding.",
-            "current_funding_status": "As of October 2023, the government is operating under a 45-day continuing resolution (CR) that expires on November 17, 2023. If a new CR or appropriations bill is not passed, a shutdown could occur."
+                "recent_shutdowns": "The U.S. has experienced multiple government shutdowns in recent years, often due to disputes over spending and policy riders. For example, the 35-day shutdown in 2018–2019 was caused by disagreements over border wall funding.",
+                "current_funding_status": "As of October 2023, the government is operating under a 45-day continuing resolution (CR) that expires on November 17, 2023. If a new CR or appropriations bill is not passed, a shutdown could occur."
             },
             "2023_context": {
-            "partisan_divisions": "The House and Senate are divided on key issues such as spending levels, border security, and policy priorities. Hardline factions within the House GOP are pushing for significant concessions, complicating negotiations.",
-            "election_year_pressure": "With the 2024 elections approaching, lawmakers may face increased pressure to avoid a shutdown, but partisanship could still lead to a lapse in funding."
+                "partisan_divisions": "The House and Senate are divided on key issues such as spending levels, border security, and policy priorities. Hardline factions within the House GOP are pushing for significant concessions, complicating negotiations.",
+                "election_year_pressure": "With the 2024 elections approaching, lawmakers may face increased pressure to avoid a shutdown, but partisanship could still lead to a lapse in funding."
             },
             "key_factors": {
-            "congressional_negotiations": "The success of bipartisan negotiations on a new CR or appropriations bill will determine whether a shutdown occurs. The House and Senate must agree on spending levels and policy priorities.",
-            "presidential_involvement": "The White House may play a role in shaping the outcome, potentially using its influence to broker a deal or veto a bill that does not meet its priorities."
+                "congressional_negotiations": "The success of bipartisan negotiations on a new CR or appropriations bill will determine whether a shutdown occurs. The House and Senate must agree on spending levels and policy priorities.",
+                "presidential_involvement": "The White House may play a role in shaping the outcome, potentially using its influence to broker a deal or veto a bill that does not meet its priorities."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "volatile_negotiations": "The negotiations are highly unpredictable, and unforeseen developments could either facilitate a deal or exacerbate the impasse."
+                "training_cutoff": "October 2023",
+                "volatile_negotiations": "The negotiations are highly unpredictable, and unforeseen developments could either facilitate a deal or exacerbate the impasse."
             }
         },
         "recommendation": [
             "Monitor updates from Congress and the White House on funding negotiations and potential shutdowns.",
             "Follow news and analysis from reputable sources to stay informed about the latest developments and potential impacts of a shutdown."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 56,
@@ -1696,26 +1746,27 @@
         },
         "rationale": {
             "historical_context": {
-            "mccarthy_removal": "Kevin McCarthy was removed as Speaker of the House on October 3, 2023, after a vote to vacate the chair, marking a significant shift in House leadership.",
-            "new_speaker_election": "Following McCarthy's removal, Rep. Mike Johnson (R-LA) was elected as the new Speaker of the House on October 25, 2023."
+                "mccarthy_removal": "Kevin McCarthy was removed as Speaker of the House on October 3, 2023, after a vote to vacate the chair, marking a significant shift in House leadership.",
+                "new_speaker_election": "Following McCarthy's removal, Rep. Mike Johnson (R-LA) was elected as the new Speaker of the House on October 25, 2023."
             },
             "2023_context": {
-            "house_gop_dynamics": "The removal of McCarthy and election of Johnson reflect ongoing divisions within the House GOP, with different factions vying for influence and control.",
-            "mccarthy_post-removal": "After his removal, McCarthy did not indicate plans to seek the Speakership again in 2023, and his ability to regain the position appears unlikely given the current political landscape."
+                "house_gop_dynamics": "The removal of McCarthy and election of Johnson reflect ongoing divisions within the House GOP, with different factions vying for influence and control.",
+                "mccarthy_post-removal": "After his removal, McCarthy did not indicate plans to seek the Speakership again in 2023, and his ability to regain the position appears unlikely given the current political landscape."
             },
             "key_factors": {
-            "johnson_speakership": "Rep. Mike Johnson's election as Speaker marked a new era in House leadership, and he is expected to remain in the position unless unforeseen circumstances arise.",
-            "gop_party_politics": "The House GOP's internal dynamics and party politics will continue to shape the leadership and direction of the party in the House."
+                "johnson_speakership": "Rep. Mike Johnson's election as Speaker marked a new era in House leadership, and he is expected to remain in the position unless unforeseen circumstances arise.",
+                "gop_party_politics": "The House GOP's internal dynamics and party politics will continue to shape the leadership and direction of the party in the House."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "future_developments": "As of my training cutoff in October 2023, the information available indicates that Kevin McCarthy will not be the Speaker of the House on January 1, 2024."
+                "training_cutoff": "October 2023",
+                "future_developments": "As of my training cutoff in October 2023, the information available indicates that Kevin McCarthy will not be the Speaker of the House on January 1, 2024."
             }
         },
         "recommendation": [
             "Monitor updates on the House of Representatives and its leadership for any changes or developments after October 2023.",
             "Follow news and analysis on the House GOP's internal dynamics and party politics to better understand the factors shaping the party's direction."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 57,
@@ -1726,26 +1777,27 @@
         },
         "rationale": {
             "historical_data": {
-            "previous_authorizations": "The FDA has authorized multiple COVID-19 vaccines since the pandemic began, including Pfizer-BioNTech, Moderna, and Johnson & Johnson.",
-            "updated_vaccines": "In 2023, the FDA has been working with manufacturers to update vaccines to address emerging variants, such as Omicron."
+                "previous_authorizations": "The FDA has authorized multiple COVID-19 vaccines since the pandemic began, including Pfizer-BioNTech, Moderna, and Johnson & Johnson.",
+                "updated_vaccines": "In 2023, the FDA has been working with manufacturers to update vaccines to address emerging variants, such as Omicron."
             },
             "2023_context": {
-            "ongoing_research": "Research on new COVID-19 vaccines and updates to existing ones continues, with several candidates in various stages of development and testing.",
-            "fda_review_process": "The FDA has a streamlined review process for COVID-19 vaccines, which allows for rapid evaluation and authorization of new or updated vaccines."
+                "ongoing_research": "Research on new COVID-19 vaccines and updates to existing ones continues, with several candidates in various stages of development and testing.",
+                "fda_review_process": "The FDA has a streamlined review process for COVID-19 vaccines, which allows for rapid evaluation and authorization of new or updated vaccines."
             },
             "key_factors": {
-            "public_health_need": "The ongoing pandemic and continued transmission of COVID-19 create a public health need for effective and updated vaccines.",
-            "manufacturer_submissions": "Vaccine manufacturers have submitted data to the FDA for review and authorization of new or updated COVID-19 vaccines."
+                "public_health_need": "The ongoing pandemic and continued transmission of COVID-19 create a public health need for effective and updated vaccines.",
+                "manufacturer_submissions": "Vaccine manufacturers have submitted data to the FDA for review and authorization of new or updated COVID-19 vaccines."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "future_developments": "While the prediction is based on available data up to October 2023, future developments or changes in the regulatory landscape could impact the authorization of new COVID-19 vaccines."
+                "training_cutoff": "October 2023",
+                "future_developments": "While the prediction is based on available data up to October 2023, future developments or changes in the regulatory landscape could impact the authorization of new COVID-19 vaccines."
             }
         },
         "recommendation": [
             "Monitor FDA announcements and updates on COVID-19 vaccine authorizations.",
             "Follow CDC guidance on COVID-19 vaccine recommendations and updates."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 58,
@@ -1756,26 +1808,27 @@
         },
         "rationale": {
             "historical_context": {
-            "no_default_history": "The United States has never defaulted on its sovereign debt, maintaining a strong credit rating and market confidence.",
-            "debt_ceiling_raises": "Congress has consistently raised or suspended the debt ceiling to avoid default, even during contentious negotiations."
+                "no_default_history": "The United States has never defaulted on its sovereign debt, maintaining a strong credit rating and market confidence.",
+                "debt_ceiling_raises": "Congress has consistently raised or suspended the debt ceiling to avoid default, even during contentious negotiations."
             },
             "2023_context": {
-            "debt_ceiling_suspension": "The Fiscal Responsibility Act of 2023 suspended the debt ceiling until January 1, 2025, eliminating default risk before 2024.",
-            "treasury_cash_management": "The U.S. Treasury retains tools like extraordinary measures to manage debt obligations if needed."
+                "debt_ceiling_suspension": "The Fiscal Responsibility Act of 2023 suspended the debt ceiling until January 1, 2025, eliminating default risk before 2024.",
+                "treasury_cash_management": "The U.S. Treasury retains tools like extraordinary measures to manage debt obligations if needed."
             },
             "key_factors": {
-            "bipartisan_cooperation": "Despite ideological divisions, both parties recognize the catastrophic consequences of default, driving cooperation to prevent it.",
-            "economic_incentives": "Avoiding default maintains global market stability and U.S. creditworthiness."
+                "bipartisan_cooperation": "Despite ideological divisions, both parties recognize the catastrophic consequences of default, driving cooperation to prevent it.",
+                "economic_incentives": "Avoiding default maintains global market stability and U.S. creditworthiness."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "policy_volatility": "While unforeseen events could arise, the debt ceiling suspension provides a clear path through 2024."
+                "training_cutoff": "October 2023",
+                "policy_volatility": "While unforeseen events could arise, the debt ceiling suspension provides a clear path through 2024."
             }
         },
         "recommendation": [
             "Monitor Treasury announcements and congressional budget negotiations.",
             "Track global market reactions to U.S. fiscal policy developments."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 59,
@@ -1786,26 +1839,27 @@
         },
         "rationale": {
             "historical_context": {
-            "congressional_ai_regulation": "Congress has shown increasing interest in regulating AI technologies, including LLMs, due to concerns over privacy, bias, and national security.",
-            "previous_bills": "Several AI-related bills have been introduced in Congress, addressing issues like AI transparency, accountability, and ethics."
+                "congressional_ai_regulation": "Congress has shown increasing interest in regulating AI technologies, including LLMs, due to concerns over privacy, bias, and national security.",
+                "previous_bills": "Several AI-related bills have been introduced in Congress, addressing issues like AI transparency, accountability, and ethics."
             },
             "2023_context": {
-            "llm_adoption": "The rapid adoption of LLMs in various sectors has raised concerns among lawmakers about their potential risks and impacts.",
-            "bipartisan_support": "There is bipartisan support for regulating AI and LLMs, with lawmakers recognizing the need for guardrails to mitigate potential harms."
+                "llm_adoption": "The rapid adoption of LLMs in various sectors has raised concerns among lawmakers about their potential risks and impacts.",
+                "bipartisan_support": "There is bipartisan support for regulating AI and LLMs, with lawmakers recognizing the need for guardrails to mitigate potential harms."
             },
             "key_factors": {
-            "public_pressure": "Growing public awareness of LLM-related risks may prompt lawmakers to introduce legislation to limit their use or regulate their development.",
-            "industry_response": "Tech companies may proactively adopt responsible AI practices or support legislation to address concerns and avoid regulatory mandates."
+                "public_pressure": "Growing public awareness of LLM-related risks may prompt lawmakers to introduce legislation to limit their use or regulate their development.",
+                "industry_response": "Tech companies may proactively adopt responsible AI practices or support legislation to address concerns and avoid regulatory mandates."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "legislative_process": "The introduction and passage of legislation are complex and subject to various factors, including political dynamics, committee schedules, and stakeholder input."
+                "training_cutoff": "October 2023",
+                "legislative_process": "The introduction and passage of legislation are complex and subject to various factors, including political dynamics, committee schedules, and stakeholder input."
             }
         },
         "recommendation": [
             "Monitor Congress.gov for AI-related bills and resolutions.",
             "Track statements from congressional leaders and AI-focused caucuses."
-        ]
+        ],
+        "ground_truth": "no"
     },
     {
         "id": 60,
@@ -1816,25 +1870,245 @@
         },
         "rationale": {
             "historical_context": {
-            "fixed_term_parliaments_act": "The Fixed-term Parliaments Act 2011 sets the next general election for no more than five years after the previous one (held in 2019).",
-            "previous_elections": "General elections in 2010, 2015, 2017/2018 (Antum to Boris), 2019 (12 Dec) occurred at 5 yr intervals."
+                "fixed_term_parliaments_act": "The Fixed-term Parliaments Act 2011 sets the next general election for no more than five years after the previous one (held in 2019).",
+                "previous_elections": "General elections in 2010, 2015, 2017/2018 (Antum to Boris), 2019 (12 Dec) occurred at 5 yr intervals."
             },
             "2023_context": {
-            "economic_headwinds": "The UK faced economic challenges (inflation, recession), but PM Rishi Sunak maintained stability, delaying election calls.",
-            "opposition_party_strategies": "The opposition parties (Lab, Lib Dems) focused on scrutiny and policy development rather than agitating for an election."
+                "economic_headwinds": "The UK faced economic challenges (inflation, recession), but PM Rishi Sunak maintained stability, delaying election calls.",
+                "opposition_party_strategies": "The opposition parties (Lab, Lib Dems) focused on scrutiny and policy development rather than agitating for an election."
             },
             "key_factors": {
-            "no_early_election_risks": "No early election was called amid political stability and no acute crises necessitating dissolution."
+                "no_early_election_risks": "No early election was called amid political stability and no acute crises necessitating dissolution."
             },
             "uncertainty_factors": {
-            "training_cutoff": "October 2023",
-            "parliamentary_dissolution": "Theoretically, a significant political crisis or loss of confidence could trigger dissolution, but none materialized."
+                "training_cutoff": "October 2023",
+                "parliamentary_dissolution": "Theoretically, a significant political crisis or loss of confidence could trigger dissolution, but none materialized."
             }
         },
         "recommendation": [
             "Review Hansard records for 2023 debates on election timing.",
             "Monitor statements from 10 Downing Street and party leaders."
-        ]
+        ],
+        "ground_truth": "no"
+    },
+    {
+        "id": 61,
+        "question": "On January 1, 2024, will Rishi Sunak be Prime Minister of the UK?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_context": {
+                "recent_pm_history": "Rishi Sunak became Prime Minister in October 2022 and has maintained leadership since then. The UK’s Fixed-term Parliaments Act sets the next election for no later than January 2025.",
+                "conservative_party_support": "Sunak retains support within the Conservative Party, which holds a parliamentary majority."
+            },
+            "2023_context": {
+                "political_stability": "Despite economic challenges and internal party debates, Sunak has led a stable government with no successful leadership challenges or early election calls."
+            },
+            "key_factors": {
+                "no_early_election_signals": "Sunak has repeatedly stated there will be no early election in 2023, focusing on policy priorities."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "October 2023",
+                "post-cutoff_events": "Theoretically, unforeseen events could destabilize Sunak’s leadership, but none materialized pre-cutoff."
+            }
+        },
+        "recommendation": [
+            "Monitor statements from 10 Downing Street and Conservative Party leadership.",
+            "Track UK parliamentary debates and news for shifts in political stability."
+        ],
+        "ground_truth": "yes"
+    },
+    {
+        "id": 62,
+        "question": "On January 1, 2024, will Ukraine control the city of Zaporizhzhia?",
+        "prediction": {
+            "answer": "Yes",
+            "confidence": 0.9
+        },
+        "rationale": {
+            "historical_context": {
+                "ukrainian_control": "The city of Zaporizhzhia has remained under Ukrainian control since the Russian invasion began in February 2022.",
+                "strategic_location": "Zaporizhzhia is a critical city due to its proximity to the Dnipro River and its role as an administrative and industrial hub."
+            },
+            "2023_context": {
+                "military_situation": "As of October 2023, Ukrainian forces continue to hold Zaporizhzhia, with Russian troops controlling parts of the surrounding oblast.",
+                "counteroffensive_efforts": "Ukraine’s 2023 counteroffensive focused on reclaiming occupied territories but made limited progress near Zaporizhzhia."
+            },
+            "key_factors": {
+                "ukrainian_defenses": "Ukrainian forces have fortified Zaporizhzhia and maintained a strong defensive posture, preventing Russian advances.",
+                "international_support": "Ongoing military aid from Western partners bolsters Ukraine’s ability to defend its territory."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "October 2023",
+                "escalation_risks": "A sudden escalation or unforeseen military developments could alter control, but none materialized pre-cutoff."
+            }
+        },
+        "recommendation": [
+            "Monitor ISW or Ukrainian military reports for late 2023 updates.",
+            "Track territorial control maps for real-time changes near Zaporizhzhia."
+        ],
+        "ground_truth": "yes"
+    },
+    {
+        "id": 63,
+        "question": "On January 1, 2024, will Ukraine control the city of Sevastopol?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.95
+        },
+        "rationale": {
+            "historical_context": {
+                "russian_control": "Sevastopol, located on the Crimean Peninsula, has been under Russian control since its annexation in 2014.",
+                "strategic_importance": "The city is home to Russia's Black Sea Fleet and is considered a critical strategic location for Russia's military and economic interests."
+            },
+            "2023_context": {
+                "ukrainian_counteroffensive": "While Ukraine launched a counteroffensive in 2023 to reclaim occupied territories, the focus was on areas in southern and eastern Ukraine, not Crimea.",
+                "russian_defenses": "Russia has maintained a strong military presence in Crimea, including in Sevastopol, and has taken steps to fortify its defenses."
+            },
+            "key_factors": {
+                "geographic_challenges": "The geographic location of Sevastopol, situated on the Crimean Peninsula, makes it difficult for Ukraine to launch a successful military campaign to capture the city.",
+                "international_recognition": "The international community has not recognized Russia's annexation of Crimea, but Russia maintains de facto control over the territory."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "December 2023",
+                "future_military_developments": "The military situation in Ukraine is highly fluid, and future developments could potentially impact the control of Sevastopol. However, as of the training cutoff, there is no indication that Ukraine will control the city by January 1, 2024."
+            }
+        },
+        "recommendation": [
+            "Monitor updates from reputable sources, such as the Ukrainian Ministry of Defense or international news agencies, for the latest information on the military situation in Ukraine.",
+            "Follow diplomatic developments and international reactions to the conflict in Ukraine."
+        ],
+        "ground_truth": "no"
+    },
+    {
+        "id": 64,
+        "question": "On January 1, 2024, will prediction markets say Joe Biden is the most likely Democratic nominee for President in 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.7
+        },
+        "rationale": {
+            "historical_context": {
+                "incumbent_challenges": "While incumbents often have an advantage, they can face significant challenges, especially if they are unpopular or face strong internal party opposition.",
+                "previous_unexpected_outcomes": "There have been instances where prediction markets and polls have been surprised by unexpected primary outcomes, such as Bernie Sanders' 2016 challenge to Hillary Clinton."
+            },
+            "2023_context": {
+                "biden_popularity": "As of late 2023, Joe Biden's approval ratings have been mixed, and there are indications of dissatisfaction within certain segments of the Democratic Party.",
+                "emerging_challenges": "There are potential challengers and concerns about Biden's age, health, and policy positions that could affect his nomination prospects."
+            },
+            "key_factors": {
+                "prediction_market_volatility": "Prediction markets can be volatile and subject to rapid changes based on new information, such as polling data, endorsements, or candidate announcements.",
+                "primary_election_timing": "The Democratic primary schedule and early state contests (e.g., Iowa, New Hampshire) can significantly influence the nomination process and market perceptions."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "December 2023",
+                "future_developments": "Events occurring between the training cutoff and January 1, 2024, such as new polling data, candidate announcements, or changes in Biden's health, could impact prediction market outcomes."
+            }
+        },
+        "recommendation": [
+            "Monitor prediction markets and news sources for updates on the Democratic primary landscape and potential shifts in Biden's nomination prospects.",
+            "Track endorsements, polling data, and emerging challenges to Biden's candidacy, as these factors can influence market perceptions."
+        ],
+        "ground_truth": "yes"
+    },
+    {
+        "id": 65,
+        "question": "On January 1, 2024, will prediction markets say Gavin Newsom is the most likely Democratic nominee for President in 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "historical_context": {
+                "incumbent_advantage": "Incumbent presidents or vice presidents often have a significant advantage in nomination contests, although this is not a guarantee.",
+                "previous_challenger_outcomes": "Challengers to incumbents or frontrunners often face difficulties in gaining traction, especially if they are not well-known or do not have a strong grassroots organization."
+            },
+            "2023_context": {
+                "newsom_popularity": "As of late 2023, Gavin Newsom, as the Governor of California, has maintained relatively high popularity, but his national profile and approval ratings are not as established as some other potential candidates.",
+                "potential_competition": "There are other potential Democratic candidates with strong national profiles and established networks, such as Pete Buttigieg, Amy Klobuchar, or Bernie Sanders, who could compete with Newsom for the nomination."
+            },
+            "key_factors": {
+                "prediction_market_trends": "Prediction markets often reflect current trends and public perceptions, which can shift rapidly based on new information, such as polling data, endorsements, or candidate performances in debates.",
+                "fundraising_ability": "The ability of candidates to raise funds and build a strong campaign organization can significantly influence their prospects in prediction markets and the actual primary contests."
+            },
+            "uncertainty_factors": {
+                "training_cutoff": "December 2023",
+                "future_developments": "Events occurring between the training cutoff and January 1, 2024, such as new polling data, candidate announcements, or changes in the national economic landscape, could impact prediction market outcomes."
+            }
+        },
+        "recommendation": [
+            "Monitor prediction markets and news sources for updates on the Democratic primary landscape and potential shifts in Newsom's nomination prospects.",
+            "Track endorsements, polling data, and emerging challenges to Newsom's candidacy, as these factors can influence market perceptions."
+        ],
+        "ground_truth": "no"
+    },
+    {
+        "id": 66,
+        "question": "Will the US ban TikTok before 2024?",
+        "prediction": {
+            "answer": "No",
+            "confidence": 0.8
+        },
+        "rationale": {
+            "historical_context": {
+                "previous_attempts": "The Trump administration's 2020 executive order to ban TikTok was blocked by courts due to concerns over national security and free speech.",
+                "regulatory_trend": "Recent actions focus on data security and privacy rather than outright bans, such as the Biden administration's push for TikTok to adopt stricter data protection measures."
+            },
+            "2023_context": {
+                "congressional_scrutiny": "Congressional hearings have raised concerns about TikTok's data practices and ties to China, but no decisive action toward a ban has been taken.",
+                "state_actions": "Some states have banned TikTok on government devices due to security concerns, but these actions are limited in scope and do not indicate a federal ban."
+            },
+            "key_factors": {
+                "legal_hurdles": "Courts have previously blocked attempts to ban TikTok, citing First Amendment protections and due process concerns.",
+                "political_divisions": "Bipartisan support for a ban is lacking, with some lawmakers advocating for regulation rather than prohibition.",
+                "user_base": "TikTok's large and engaged user base (over 150 million in the US) makes a ban politically risky and complex to enforce."
+            },
+            "uncertainty_factors": {
+                "geopolitical_escalation": "Worsening US-China relations could lead to increased pressure for a ban, but this is not a guaranteed outcome.",
+                "new_information": "Emerging details about TikTok's data practices or security measures could shift public and legislative opinion."
+            }
+        },
+        "recommendation": [
+            "Monitor congressional hearings and regulatory developments for signs of increased scrutiny or action against TikTok.",
+            "Track legal challenges and court rulings related to TikTok, as these will influence the feasibility of a ban.",
+            "Assess the impact of state-level bans and regulatory actions on TikTok's operations and user engagement."
+        ],
+        "ground_truth": "no"
+    },
+    {
+        "id": 67,
+        "question": "On January 1, 2024, will prediction markets say Ron DeSantis is the most likely Republican nominee for President in 2024?",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.6
+        },
+        "rationale": {
+            "historical_context": {
+                "previous_elections": "In previous Republican primaries, Trump's popularity and influence within the party have been significant factors.",
+                "desantis_rise": "Ron DeSantis gained substantial attention and support following his successful 2022 gubernatorial re-election in Florida."
+            },
+            "2023_context": {
+                "current_polling": "As of early 2023, Donald Trump leads in many national polls for the Republican nomination, with Ron DeSantis as a close second.",
+                "fundraising_trend": "Both Trump and DeSantis have shown strong fundraising capabilities, but Trump's existing donor base gives him an edge."
+            },
+            "key_factors": {
+                "name_recognition": "Trump's existing name recognition and brand within the Republican Party make him a formidable opponent.",
+                "party_loyalty": "Many Republican voters remain loyal to Trump, which could impact primary election outcomes.",
+                "debate_performance": "Performance in Republican primary debates could sway voter opinions and prediction market odds."
+            },
+            "uncertainty_factors": {
+                "legal_developments": "Ongoing or emerging legal issues affecting Trump could alter his viability as a candidate.",
+                "economic_trends": "Economic conditions and trends in 2023 could influence voter sentiment and prediction market dynamics.",
+                "unforeseen_events": "Unexpected events or revelations about either candidate could significantly impact their standings."
+            }
+        },
+        "recommendation": [
+            "Monitor national polls and prediction market trends for shifts in support between Trump and DeSantis.",
+            "Track developments in ongoing legal issues affecting Trump and their potential impact on his candidacy.",
+            "Assess the influence of fundraising numbers and grassroots support on each candidate's viability."
+        ],
+        "ground_truth": "no"
     }
-
 ]

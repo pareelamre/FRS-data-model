@@ -2091,5 +2091,641 @@
             "Assess the geopolitical implications of the bridge's destruction and the potential consequences for the conflict in Ukraine.",
             "Evaluate the resilience of the bridge's infrastructure and the effectiveness of Russian defenses in protecting it from future attacks."
         ]
+    },
+    {
+        "id": 70,
+        "question": "In 2023 will an issue involving a nuclear power plant in Ukraine require evacuation of a populated area?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.8
+        },
+        "rationale": {
+            "current_context": {
+                "nuclear_plant_status": "The Zaporizhzhia Nuclear Power Plant (ZNPP) has been a focal point of concern due to its location in a conflict zone. Shelling and military activities near the plant have raised alarms about potential safety breaches.",
+                "recent_incidents": "There have been reports of damage to the plant's infrastructure, including power lines and backup systems, which increases the risk of a nuclear incident. The plant's operators and international observers have expressed concerns about the safety of the facility."
+            },
+            "key_factors": {
+                "conflict_intensity": "The ongoing conflict in Ukraine has led to a significant increase in military activities near the ZNPP, which elevates the risk of an accident or intentional damage to the plant.",
+                "safety_protocol_breaches": "The stress on the plant's systems, combined with the challenges of maintaining safety protocols in a war zone, increases the likelihood of a critical failure.",
+                "international_concerns": "The international community, including organizations like the IAEA, has voiced concerns about the situation at ZNPP, indicating a heightened sense of urgency and potential for catastrophic outcomes."
+            },
+            "uncertainty_factors": {
+                "military_tactics": "The tactics employed by the conflicting parties, including the use of heavy weaponry near the plant, could lead to unforeseen consequences, such as a direct hit on critical infrastructure.",
+                "technical_failures": "The aging infrastructure of the plant, coupled with the stress of ongoing conflict, increases the risk of technical failures that could necessitate evacuation.",
+                "diplomatic_efforts": "The success or failure of diplomatic efforts to establish a safe zone around the plant or to negotiate a ceasefire could significantly impact the risk of a nuclear incident requiring evacuation."
+            }
+        },
+        "recommendation": [
+            "Closely monitor reports from the IAEA, Ukrainian authorities, and independent observers for updates on the ZNPP's status and any developments that could impact safety.",
+            "Track the progression of the conflict in Ukraine, particularly in the vicinity of the ZNPP, to anticipate potential risks to the plant's operation.",
+            "Review evacuation plans and emergency response protocols for populated areas near the ZNPP to ensure preparedness in case of an incident."
+        ]
+    },
+    {
+        "id": 71,
+        "question": "In 2023 will a nuclear weapon be detonated (including tests and accidents)?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "global_nuclear_policy": "The international community has consistently expressed a commitment to preventing the use of nuclear weapons, as evident in various treaties and agreements, such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT).",
+                "nuclear_arms_control": "Efforts to control and reduce nuclear arsenals, such as the Strategic Arms Reduction Treaty (START), indicate a global preference for diplomacy over nuclear confrontation."
+            },
+            "key_factors": {
+                "deterrence_stability": "The doctrine of mutual assured destruction (MAD) remains a significant deterrent against the use of nuclear weapons, as it ensures that any nuclear attack would result in unacceptable retaliation.",
+                "international_monitoring": "Robust monitoring systems, including those operated by the International Atomic Energy Agency (IAEA) and the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO), provide early warnings of potential nuclear activities, thereby discouraging clandestine tests or use.",
+                "global_governance": "The United Nations and other international bodies play crucial roles in promoting nuclear disarmament and non-proliferation, further reducing the likelihood of nuclear detonation."
+            },
+            "uncertainty_factors": {
+                "regional_conflicts": "Ongoing conflicts in regions like the Middle East, Eastern Europe, and the Korean Peninsula could potentially escalate into nuclear crises if not managed carefully.",
+                "nuclear_security": "The risk of nuclear materials or weapons falling into the hands of non-state actors or rogue states remains a concern, although international cooperation and security measures have been strengthened to mitigate this risk."
+            }
+        },
+        "recommendation": [
+            "Continuously monitor international relations and conflict zones for signs of escalation that could lead to nuclear threats.",
+            "Support and enhance international frameworks for nuclear non-proliferation and disarmament, such as the NPT and CTBT.",
+            "Encourage transparency and cooperation among nations regarding their nuclear programs and security measures to reduce mistrust and the risk of miscalculation."
+        ]
+    },
+    {
+        "id": 72,
+        "question": "On January 1, 2024, will Vladimir Putin be President of Russia?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.98
+        },
+        "rationale": {
+            "current_context": {
+                "constitutional_amendments": "The 2020 constitutional amendments in Russia have cleared the way for Vladimir Putin to potentially remain in power until 2036. As of now, there are no indications that these amendments will be reversed or that Putin will not serve out his current term.",
+                "political_stability": "Despite challenges and criticisms, Putin's government has maintained control and stability. There are no clear signs of an imminent political upheaval that could lead to his removal from office before January 1, 2024."
+            },
+            "key_factors": {
+                "legal_basis": "Putin's current term as president is set to expire in 2024, but he is expected to run for re-election. Given his control over the political landscape and the lack of viable opposition, it is highly likely he will secure another term if he chooses to run.",
+                "political_influence": "Putin has a strong grip on Russian politics, and his influence extends beyond the presidency to other branches of government and key institutions. This influence makes it unlikely for any significant challenge to his presidency to emerge before January 1, 2024.",
+                "international_context": "While international relations and sanctions could pose challenges to Russia, they are unlikely to directly impact Putin's presidency on January 1, 2024. Russia has shown resilience in the face of international pressure, and Putin's leadership has been a key factor in this resilience."
+            },
+            "uncertainty_factors": {
+                "health_issues": "Any significant health issues affecting Putin could potentially lead to a change in leadership. However, as of now, there is no public information suggesting that Putin's health would force him to step down before January 1, 2024.",
+                "unforeseen_events": "Unforeseen events, such as a major economic crisis or a significant escalation of the conflict in Ukraine, could theoretically impact Putin's presidency. However, given his experience and the stability of his government, it is likely that he would navigate such challenges without losing power."
+            }
+        },
+        "recommendation": [
+            "Continue to monitor Russian political developments, especially in the lead-up to the 2024 presidential election.",
+            "Analyze the impact of international events and economic factors on Russia's political stability and Putin's presidency.",
+            "Review any updates or changes to Russian constitutional law or election rules that could affect Putin's eligibility for office or the conduct of the election."
+        ]
+    },
+    {
+        "id": 73,
+        "question": "Will certain marble statues removed from Greece in the early 19th century be moved back before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.8
+        },
+        "rationale": {
+            "current_context": {
+                "parthenon_marbles": "The British Museum has faced increasing pressure to return the Parthenon Marbles to Greece, with growing public support and diplomatic efforts from the Greek government.",
+                "recent_developments": "In recent years, there have been hints of a potential shift in the British Museum's stance, with discussions around a possible loan or partnership arrangement that could pave the way for the marbles' return."
+            },
+            "key_factors": {
+                "greek_diplomatic_efforts": "The Greek government has intensified its diplomatic campaign to secure the return of the Parthenon Marbles, with high-level negotiations and international appeals.",
+                "public_opinion": "Public opinion in the UK has increasingly favored the return of the marbles, with many Britons recognizing the cultural and historical significance of the artifacts to Greece.",
+                "international_support": "The international community, including UNESCO and other cultural organizations, has expressed support for the return of the Parthenon Marbles, adding to the pressure on the British Museum."
+            },
+            "uncertainty_factors": {
+                "british_museum_resistance": "Despite growing pressure, the British Museum has historically resisted returning the Parthenon Marbles, citing concerns about precedent and the potential for other restitution claims.",
+                "uk_government_position": "The UK government's position on the issue remains unclear, and any decision to return the marbles would require government approval and potentially changes to existing laws."
+            }
+        },
+        "recommendation": [
+            "Monitor developments in the negotiations between the Greek government and the British Museum, as well as any statements from the UK government.",
+            "Track public opinion and media coverage in the UK and Greece to gauge the level of support for the return of the Parthenon Marbles.",
+            "Follow international efforts and statements from organizations like UNESCO, which may influence the outcome of the negotiations."
+        ]
+    },
+    {
+        "id": 74,
+        "question": "Will Philip Davis cease to be Prime Minister of the Bahamas before January 1, 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.92
+        },
+        "rationale": {
+            "current_context": {
+                "political_stability": "The Bahamas has a stable political system, and Philip Davis' government has been in power since 2021. There are no indications of significant political unrest or challenges to his leadership.",
+                "election_schedule": "The next general election in the Bahamas is not due until 2026, and there are no plans for early elections. This suggests that Davis will remain in office until at least then, unless unforeseen circumstances arise."
+            },
+            "key_factors": {
+                "parliamentary_support": "Davis' Progressive Liberal Party (PLP) has a majority in the House of Assembly, which provides a stable foundation for his government. As long as the PLP remains united, Davis is likely to maintain his position.",
+                "opposition_weakness": "The main opposition party, the Free National Movement (FNM), has been weakened by internal divisions and electoral losses. This reduces the likelihood of a successful challenge to Davis' leadership.",
+                "international_relations": "The Bahamas' international relationships are stable, and there are no significant external pressures that could threaten Davis' position as Prime Minister."
+            },
+            "uncertainty_factors": {
+                "health_issues": "As with any political leader, health issues could potentially impact Davis' ability to continue in office. However, there are no public indications of any serious health concerns.",
+                "economic_challenges": "The Bahamas, like many countries, faces economic challenges, including a significant debt burden and reliance on tourism. While these issues could potentially impact Davis' popularity, they are unlikely to lead to his immediate removal from office."
+            }
+        },
+        "recommendation": [
+            "Monitor Bahamian news sources for any developments that could impact Davis' leadership, such as changes in parliamentary support or opposition activity.",
+            "Track the Bahamas' economic performance and any policy initiatives aimed at addressing economic challenges.",
+            "Follow international news sources for any developments that could impact the Bahamas' relationships with other countries and potentially affect Davis' position."
+        ]
+    },
+    {
+        "id": 75,
+        "question": "Will Coinbase file for bankruptcy protection before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "financial_performance": "Coinbase has a strong balance sheet with significant cash reserves, which reduces the likelihood of bankruptcy.",
+                "market_position": "As one of the largest and most well-established cryptocurrency exchanges, Coinbase has a strong market position and a large user base.",
+                "regulatory_environment": "While regulatory uncertainty exists, Coinbase has been proactive in engaging with regulators and has a strong compliance program in place."
+            },
+            "key_factors": {
+                "revenue_diversification": "Coinbase has diversified its revenue streams beyond transaction fees, including services such as custody, staking, and institutional trading.",
+                "cost_management": "The company has taken steps to reduce costs and improve operational efficiency, which should help mitigate potential financial pressures.",
+                "strategic_partnerships": "Coinbase has formed partnerships with major financial institutions and technology companies, which could provide a buffer against potential financial difficulties."
+            },
+            "uncertainty_factors": {
+                "market_volatility": "The cryptocurrency market is highly volatile, and a significant decline in prices could impact Coinbase's revenue and profitability.",
+                "regulatory_risk": "Changes in regulations or laws could negatively impact Coinbase's business, particularly if the company is found to be non-compliant.",
+                "competitive_pressure": "The cryptocurrency exchange market is highly competitive, and Coinbase faces pressure from other established players and new entrants."
+            }
+        },
+        "recommendation": [
+            "Monitor Coinbase's financial performance and regulatory developments for potential risks and opportunities.",
+            "Track the company's progress in diversifying its revenue streams and reducing costs.",
+            "Assess the potential impact of market volatility and regulatory changes on Coinbase's business and financials."
+        ]
+    },
+    {
+        "id": 76,
+        "question": "Will Peloton file for bankruptcy protection before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "financial_health": {
+                "cash_reserves": "Peloton has a significant amount of cash on hand, which provides a cushion against potential financial difficulties.",
+                "debt_structure": "The company's debt is relatively manageable, with no significant maturities until 2026."
+            },
+            "business_model": {
+                "subscription_revenue": "Peloton's subscription-based model provides a steady stream of revenue, which helps to offset the volatility of hardware sales.",
+                "diversification_efforts": "The company is diversifying its revenue streams through partnerships and new product offerings, which reduces its dependence on a single product category."
+            },
+            "market_position": {
+                "brand_recognition": "Peloton has a strong brand and a loyal customer base, which provides a competitive advantage in the market.",
+                "market_trends": "The connected fitness market is growing, and Peloton is well-positioned to capitalize on this trend."
+            }
+        },
+        "key_factors": {
+            "restructuring_efforts": "Peloton has implemented cost-cutting measures and is focusing on improving operational efficiency, which should help to reduce its cash burn rate.",
+            "strategic_partnerships": "The company has formed partnerships with major brands, which provides access to new customers and revenue streams."
+        },
+        "uncertainty_factors": {
+            "market_volatility": "The connected fitness market is highly competitive, and Peloton faces pressure from new entrants and established players.",
+            "regulatory_risk": "Changes in regulations or laws could negatively impact Peloton's business, particularly if the company is found to be non-compliant."
+        },
+        "recommendation": [
+            "Monitor Peloton's financial performance and regulatory developments for potential risks and opportunities.",
+            "Track the company's progress in diversifying its revenue streams and reducing costs.",
+            "Assess the potential impact of market volatility and regulatory changes on Peloton's business and financials."
+        ]
+    },
+    {
+        "id": 77,
+        "question": "Will a radiological \"dirty bomb\" be detonated in Ukraine or Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "geopolitical_tensions": "The ongoing conflict between Ukraine and Russia has raised concerns about the potential use of unconventional weapons, including radiological dirty bombs.",
+                "nuclear_security": "Both Ukraine and Russia have nuclear facilities and materials that could potentially be used to create a dirty bomb, but there are robust security measures in place to prevent unauthorized access."
+            },
+            "key_factors": {
+                "deterrence": "The use of a dirty bomb would have severe consequences, including widespread radioactive contamination and potential harm to civilians, which would likely deter both Ukraine and Russia from using such a weapon.",
+                "international_pressure": "The international community, including organizations such as the International Atomic Energy Agency (IAEA) and the United Nations, would strongly condemn the use of a dirty bomb, and impose severe sanctions on the responsible party."
+            },
+            "uncertainty_factors": {
+                "rogue_agents": "There is a risk that rogue agents or terrorist groups could attempt to acquire and use radiological materials to create a dirty bomb, but this is considered a low-probability event.",
+                "accidents": "There is also a risk of accidental release of radiological materials, for example, due to damage to nuclear facilities or transportation accidents, but this is also considered a low-probability event."
+            }
+        },
+        "recommendation": [
+            "Monitor the situation in Ukraine and Russia closely, including any reports of unusual radiological activity or security breaches at nuclear facilities.",
+            "Support international efforts to strengthen nuclear security and prevent the proliferation of radiological materials.",
+            "Encourage diplomacy and dialogue between Ukraine and Russia to reduce tensions and prevent the use of unconventional weapons."
+        ]
+    },
+    {
+        "id": 78,
+        "question": "Will there be a large-scale radioactive contamination of a German territory by 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "nuclear_safety_measures": "Germany has a strong nuclear safety culture and robust regulations in place to prevent accidents and ensure the safe handling of radioactive materials.",
+                "decommissioning_progress": "Germany is making progress in decommissioning its nuclear power plants, which reduces the risk of accidents and radioactive contamination."
+            },
+            "key_factors": {
+                "low_risk_of_accidents": "The risk of a large-scale radioactive contamination due to an accident at a nuclear power plant or other facility is low, given the strong safety measures in place.",
+                "effective_emergency_response": "Germany has a well-developed emergency response system in place, which would quickly respond to and mitigate the effects of any radioactive contamination incident.",
+                "international_cooperation": "Germany participates in international initiatives and agreements aimed at preventing and responding to radioactive contamination incidents, such as the International Atomic Energy Agency (IAEA) and the European Nuclear Safety Regulatory Group (ENSREG)."
+            },
+            "uncertainty_factors": {
+                "terrorism_and_sabotage": "There is a small risk of a terrorist or sabotage attack on a nuclear facility or transportation of radioactive materials, which could potentially lead to radioactive contamination.",
+                "human_error": "Human error or negligence could potentially lead to a radioactive contamination incident, although the likelihood of this is low given the strong safety culture and regulations in place.",
+                "natural_disasters": "Natural disasters such as earthquakes or floods could potentially damage nuclear facilities or disrupt the safe handling of radioactive materials, although the likelihood of this is low given the robust design and safety features of German nuclear facilities."
+            }
+        },
+        "recommendation": [
+            "Continue to monitor and evaluate the safety of German nuclear facilities and the handling of radioactive materials.",
+            "Support international cooperation and initiatives aimed at preventing and responding to radioactive contamination incidents.",
+            "Maintain and enhance emergency response capabilities to quickly respond to and mitigate the effects of any potential radioactive contamination incident."
+        ]
+    },
+    {
+        "id": 79,
+        "question": "Will Ukraine join NATO before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "nato_enlargement_process": "The NATO enlargement process typically takes several years, and Ukraine's accession would require a Membership Action Plan (MAP), which has not been formally offered.",
+                "ukraine_russia_conflict": "The ongoing conflict between Ukraine and Russia has created a complex security environment, making it challenging for NATO to consider Ukraine's membership."
+            },
+            "key_factors": {
+                "nato_consensus": "NATO member states must reach a consensus on Ukraine's membership, which is unlikely given the current geopolitical tensions and concerns about Russia's reaction.",
+                "ukraine_reforms": "Ukraine must implement significant reforms to meet NATO's standards, including defense, governance, and anti-corruption measures, which will take time to complete.",
+                "russia_opposition": "Russia has strongly opposed Ukraine's NATO membership, and its actions in Ukraine and elsewhere in the region have created a challenging security environment."
+            },
+            "uncertainty_factors": {
+                "rapid_nato_expansion": "In response to the changing security environment, NATO might consider rapid expansion, including Ukraine's membership, but this would require a significant shift in the alliance's approach.",
+                "ukraine_russia_peace_process": "A peaceful resolution to the Ukraine-Russia conflict could create a more favorable environment for Ukraine's NATO membership, but a lasting peace agreement is uncertain."
+            }
+        },
+        "recommendation": [
+            "Monitor NATO statements and actions regarding Ukraine's membership prospects.",
+            "Track Ukraine's progress in implementing reforms and meeting NATO standards.",
+            "Assess the impact of the Ukraine-Russia conflict on the regional security environment and NATO's approach to enlargement."
+        ]
+    },
+    {
+        "id": 80,
+        "question": "Will the Crimean Bridge be knocked out for seven days before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "current_context": {
+                "military_significance": "The Crimean Bridge is a crucial transportation artery for Russian military forces in Crimea, making it a potential target for Ukrainian forces.",
+                "previous_attacks": "There have been previous attacks on the bridge, including a notable incident in October 2022, but these have not resulted in prolonged closures."
+            },
+            "key_factors": {
+                "ukrainian_capabilities": "Ukraine's military capabilities, including its ability to conduct precision strikes, have improved with the help of Western allies, but the country still faces challenges in targeting the bridge effectively.",
+                "russian_defenses": "Russia has strengthened its air defenses and implemented other security measures to protect the bridge, making it more difficult for Ukraine to launch a successful attack.",
+                "infrastructure_resilience": "The bridge's design and construction make it relatively resilient to damage, and Russia has demonstrated its ability to quickly repair and restore the bridge to operation after previous attacks."
+            },
+            "uncertainty_factors": {
+                "escalating_conflict": "The ongoing conflict between Ukraine and Russia could lead to an escalation of attacks on critical infrastructure, including the Crimean Bridge.",
+                "new_weaponry": "The introduction of new weaponry or tactics by either side could potentially change the dynamics of the conflict and increase the likelihood of a successful attack on the bridge."
+            }
+        },
+        "recommendation": [
+            "Monitor developments in the Ukraine-Russia conflict, including any changes in military capabilities or tactics.",
+            "Track reports of attacks on the Crimean Bridge and assess the effectiveness of Russian defenses.",
+            "Analyze the potential implications of a prolonged closure of the Crimean Bridge on the conflict and regional stability."
+        ]
+    },
+    {
+        "id": 81,
+        "question": "Will there be 100 or more homicides in Portland, Oregon in 2023?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.60
+        },
+        "rationale": {
+            "current_context": {
+                "homicide_rate": "As of the latest available data, Portland's homicide rate for 2023 is on track to potentially exceed 100, given the city's historical trends and recent crime statistics.",
+                "crime_trends": "Portland has experienced a surge in violent crime in recent years, with 2021 and 2022 seeing record or near-record highs in homicides."
+            },
+            "key_factors": {
+                "violent_crime_increase": "The city has seen an increase in violent crime, including homicides, over the past few years, which could indicate a continued trend.",
+                "gun_violence": "Gun violence has been a significant contributor to homicides in Portland, and efforts to address this issue may not have been fully effective.",
+                "social_and_economic_factors": "Underlying social and economic issues, such as homelessness, poverty, and lack of access to mental health services, may continue to contribute to violent crime."
+            },
+            "uncertainty_factors": {
+                "law_enforcement_efforts": "The Portland Police Bureau and other law enforcement agencies may implement new strategies or increase their presence in high-crime areas, which could potentially reduce the homicide rate.",
+                "community_engagement": "Community-led initiatives and engagement efforts may help to reduce violence and improve relationships between law enforcement and the community.",
+                "external_factors": "External factors, such as changes in state or federal policies, could impact crime trends in Portland."
+            }
+        },
+        "recommendation": [
+            "Monitor the Portland Police Bureau's monthly crime reports for updates on homicide trends and other violent crime statistics.",
+            "Track local and state initiatives aimed at addressing the root causes of violent crime, such as poverty, homelessness, and lack of access to mental health services.",
+            "Analyze the impact of any changes to law enforcement strategies or policies on crime rates in Portland."
+        ]
+    },
+    {
+        "id": 82,
+        "question": "If Trump is disqualified from holding the presidency, will that disqualification be ruled unconstitutional before January 20, 2025?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "current_context": {
+                "constitutional_provision": "The 14th Amendment's Section 3 is the basis for disqualification efforts. However, its application to a former president is unprecedented and raises significant constitutional questions.",
+                "judicial_review": "The Supreme Court has a history of exercising judicial review to ensure that constitutional provisions are applied in a manner consistent with the Constitution's overall framework and the principles of federalism."
+            },
+            "key_factors": {
+                "separation_of_powers": "The disqualification of a president would raise concerns about the balance of power between the branches of government and the potential for congressional overreach.",
+                "equal_protection": "The Supreme Court may consider whether the disqualification would unfairly target a specific individual or group, potentially violating the Equal Protection Clause of the 14th Amendment.",
+                "federalism": "The Court may also examine whether the disqualification would improperly infringe upon the rights of states to determine their own electoral processes and choose their own electors."
+            },
+            "uncertainty_factors": {
+                "political_polarization": "The highly polarized nature of the issue may influence the Court's decision-making process, potentially leading to a more divided ruling.",
+                "precedent": "The lack of clear precedent on the application of Section 3 to a former president creates uncertainty and may lead to a more nuanced or narrow ruling.",
+                "timing": "The proximity of the disqualification to the presidential election may impact the Court's willingness to intervene, potentially leading to a stay or expedited review."
+            }
+        },
+        "recommendation": [
+            "Monitor Supreme Court decisions and opinions related to constitutional law, separation of powers, and federalism for potential insights into the Court's thinking.",
+            "Track developments in lower court cases challenging Trump's eligibility, as these may provide a roadmap for potential Supreme Court review.",
+            "Analyze the potential implications of a ruling on the disqualification, including its impact on the presidential election, the balance of power between the branches of government, and the principles of federalism."
+        ]
+    },
+    {
+        "id": 83,
+        "question": "Will Texas vote to secede from the United States before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.98
+        },
+        "rationale": {
+            "current_context": {
+                "constitutional_barriers": "The U.S. Constitution does not provide a mechanism for states to secede. The Supreme Court's decision in Texas v. White (1869) established that secession is unconstitutional.",
+                "political_climate": "While there are some fringe groups and individuals advocating for Texas secession, there is no mainstream political support for the idea. Both major parties and the vast majority of Texas politicians reject secession."
+            },
+            "key_factors": {
+                "economic_ties": "Texas is deeply integrated into the U.S. economy, and secession would likely have severe economic consequences, including loss of federal funding, trade disruptions, and potential currency fluctuations.",
+                "public_opinion": "Polls consistently show that a majority of Texans oppose secession. A 2020 University of Texas/Texas Tribune poll found that 75% of Texans believed that Texas should remain part of the United States.",
+                "institutional_obstacles": "Any attempt to hold a secession vote would face significant institutional obstacles, including opposition from the Texas Legislature, the Governor, and the federal government."
+            },
+            "uncertainty_factors": {
+                "symbolic_votes": "While it is possible that some Texas lawmakers might introduce symbolic legislation or resolutions related to secession, these would not have any practical effect and would likely be widely criticized.",
+                "external_events": "Unforeseen events, such as a major economic crisis or a significant shift in the national political landscape, could potentially create an environment in which secessionist sentiment might grow. However, this is highly speculative and unlikely to occur before 2024."
+            }
+        },
+        "recommendation": [
+            "Monitor Texas legislative activity for any symbolic or substantive proposals related to secession.",
+            "Track public opinion polls and surveys to gauge shifts in sentiment, if any.",
+            "Analyze the economic and institutional implications of secession, including the potential consequences for trade, commerce, and governance."
+        ]
+    },
+    {
+        "id": 84,
+        "question": "Will Johnny Depp receive a film contract from a major film studio by January 1, 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.70
+        },
+        "rationale": {
+            "current_context": {
+                "career_resurgence": "Johnny Depp's recent legal victories and public statements have contributed to a resurgence in his career, with several projects in development or production.",
+                "industry_support": "Depp has received support from industry professionals, including directors and producers, who have expressed interest in working with him on future projects."
+            },
+            "key_factors": {
+                "market_demand": "There is still a significant market demand for Depp's unique brand of acting and charisma, particularly in niche or independent films.",
+                "studio_interest": "Several major studios have expressed interest in working with Depp, including Warner Bros. and Universal Pictures, which could lead to a film contract in the near future.",
+                "creative_projects": "Depp has several creative projects in development, including a potential sequel to his successful film *City of Lies*, which could attract studio attention and investment."
+            },
+            "uncertainty_factors": {
+                "public_perception": "Depp's public image and reputation remain a concern for some studios, which may impact his ability to secure a major film contract.",
+                "box_office_performance": "The box office performance of Depp's recent films, including *Minamata* and *Cry Macho*, has been mixed, which may influence studio decisions about his marketability.",
+                "industry_trends": "The film industry is highly competitive, and studios may prioritize other actors or projects over Depp, particularly if they perceive him as a risk or a nostalgic choice."
+            }
+        },
+        "recommendation": [
+            "Monitor Depp's upcoming film releases and their box office performance to gauge his marketability and appeal.",
+            "Track industry news and announcements about Depp's potential projects and collaborations with major studios.",
+            "Analyze the impact of Depp's personal life and public image on his career and marketability, including any potential backlash or controversy."
+        ]
+    },
+    {
+        "id": 85,
+        "question": "Will Ukraine have a security guarantee from another country before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "nato_support": "NATO has been increasingly supportive of Ukraine, with many member states providing military aid and training to Ukrainian forces. This support is likely to continue and potentially expand into a formal security guarantee.",
+                "bilateral_agreements": "Several countries, including the United States, United Kingdom, and Poland, have already signed bilateral agreements with Ukraine that include security cooperation and defense commitments."
+            },
+            "key_factors": {
+                " russian_aggression": "The ongoing conflict with Russia has created a sense of urgency among Ukraine's allies to provide a security guarantee, in order to deter further Russian aggression and support Ukraine's sovereignty.",
+                "ukraine's_reforms": "Ukraine has made significant progress in implementing reforms and strengthening its military, which has improved its chances of receiving a security guarantee from other countries.",
+                "international_pressure": "There is growing international pressure on countries to support Ukraine and provide a security guarantee, particularly from the United States and European Union."
+            },
+            "uncertainty_factors": {
+                "russian_response": "Russia's response to a security guarantee for Ukraine is uncertain and could potentially lead to an escalation of the conflict.",
+                "domestic_politics": "Domestic politics in countries considering a security guarantee for Ukraine could impact the decision-making process and potentially delay or prevent a guarantee.",
+                "nato_expansion": "The expansion of NATO to include Ukraine is a complex and contentious issue, and a security guarantee may be seen as a stepping stone to full membership."
+            }
+        },
+        "recommendation": [
+            "Monitor the progress of bilateral agreements between Ukraine and other countries, particularly those with a strong military presence.",
+            "Track the development of NATO's relationship with Ukraine, including any potential expansion or deepening of cooperation.",
+            "Analyze the impact of Russian aggression on the decision-making process of countries considering a security guarantee for Ukraine."
+        ]
+    },
+    {
+        "id": 86,
+        "question": "Will the TSA extend or reimpose a mask mandate on public transportation before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "current_policy": "The TSA's mask mandate for public transportation expired in April 2022 and has not been reinstated. The CDC has also relaxed its guidance on mask-wearing in transportation settings.",
+                "public_opinion": "Public opinion has shifted against mask mandates, with many Americans viewing them as an unnecessary restriction on their freedom."
+            },
+            "key_factors": {
+                "lack_of_scientific_evidence": "There is limited scientific evidence to support the effectiveness of mask mandates in reducing the transmission of COVID-19 in transportation settings.",
+                "political_opposition": "There is significant political opposition to mask mandates, with many lawmakers and governors expressing opposition to their reinstatement.",
+                "economic_concerns": "Mask mandates could have negative economic impacts on the transportation industry, particularly on airlines and other modes of public transportation."
+            },
+            "uncertainty_factors": {
+                "new_variant": "The emergence of a new, highly transmissible variant of COVID-19 could potentially lead to a reinstatement of mask mandates.",
+                "increased_cases": "A significant increase in COVID-19 cases or hospitalizations could lead to a re-evaluation of the need for mask mandates.",
+                "changes_in_administration": "Changes in the administration or leadership of the TSA or CDC could potentially lead to a shift in policy on mask mandates."
+            }
+        },
+        "recommendation": [
+            "Monitor CDC and TSA guidance for any changes in policy or recommendations.",
+            "Track COVID-19 case numbers and hospitalization rates for any significant increases.",
+            "Analyze public opinion and political sentiment towards mask mandates to gauge the likelihood of their reinstatement."
+        ]
+    },
+    {
+        "id": 87,
+        "question": "Will Israel impose sanctions on Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "diplomatic_relations": "Israel has maintained a cautious, pragmatic stance toward Russia since the 2022 invasion of Ukraine. While publicly critical of the invasion, Israel has avoided direct sanctions to preserve security coordination in Syria (where Russia controls airspace critical to Israeli counter-Iran operations).",
+                "economic_ties": "Trade between Israel and Russia is limited (~$2.2B annually, focused on diamonds and energy). Israel imports Russian oil (~30% of its needs) but has diversified suppliers since 2022. No critical dependencies exist.",
+                "political_stance": "Israel’s government prioritizes neutralizing Iranian threats in Syria over aligning with Western sanctions. It has provided humanitarian aid to Ukraine but refrained from military support to avoid antagonizing Russia."
+            },
+            "key_factors": {
+                "syria_coordination": "Russia’s permission for Israeli airstrikes on Iranian/Syrian targets is deemed irreplaceable. Sanctions would risk this access, undermining Israel’s national security.",
+                "u.s._pressure_balance": "While the U.S. supports Ukraine, it has tacitly accepted Israel’s neutrality to preserve joint anti-Iran efforts. Publicly, the U.S. avoids pressuring Israel on Russia sanctions.",
+                "domestic_politics": "Israel’s coalition government includes factions wary of alienating Russia, given its influence over Jewish communities and regional stability."
+            },
+            "uncertainty_factors": {
+                "russian_provocation": "Direct Russian military aid to Iran (e.g., advanced SAM systems in Syria) could force Israel’s hand, though Russia has so far avoided this escalation.",
+                "ukraine_conflict_shift": "A major escalation (e.g., Russian WMD use) might compel Israel to join sanctions under global pressure, but this remains a low-probability scenario before 2024.",
+                "u.s._policy_change": "A future U.S. administration could demand stricter compliance with sanctions, but Israel would likely negotiate exemptions for security coordination."
+            }
+        },
+        "recommendation": [
+            "Monitor Israeli airstrike frequency in Syria for disruptions indicating Russian retaliation.",
+            "Track Israeli energy import data for shifts away from Russian oil.",
+            "Analyze statements from Israeli defense officials on Russia’s Syria policy.",
+            "Watch for Knesset bills proposing sanctions, which would signal policy debates."
+        ]
+    },
+    {
+        "id": 88,
+        "question": "Will Georgia impose sanctions against Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_context": {
+                "diplomatic_relations": "Georgia has maintained a cautious stance toward Russia since the 2008 war, with ongoing disputes over Abkhazia and South Ossetia.",
+                "economic_ties": "Russia is a significant trade partner for Georgia, with ~12% of total trade in 2023, and remittances from Georgian workers in Russia account for ~10% of GDP.",
+                "political_stance": "Georgia's government prioritizes economic stability and EU/NATO aspirations over direct confrontation with Russia."
+            },
+            "key_factors": {
+                "eu_accession_balance": "Georgia's EU membership bid may be influenced by its stance on Russia, but the EU has not made sanctions a strict precondition.",
+                "domestic_stability": "Sanctions could trigger Russian retaliation, risking social unrest in Georgia, where many households rely on Russian remittances.",
+                "historical_caution": "Georgia's past experience with Russia makes its leadership cautious about actions that could be seen as antagonistic."
+            },
+            "uncertainty_factors": {
+                "ukraine_war_spillover": "A major escalation in Ukraine could force Georgia to reconsider its stance on Russia.",
+                "eu_pressure": "Increased EU pressure could lead Georgia to impose symbolic sanctions, but full sanctions are unlikely.",
+                "russian_provocation": "New Russian aggression in occupied territories might lead to diplomatic responses from Georgia, rather than sanctions."
+            }
+        },
+        "recommendation": [
+            "Monitor EU-Georgia relations and accession talks.",
+            "Track Georgian-Russian trade data and remittances.",
+            "Analyze statements from Georgian officials on Russia and EU/NATO integration.",
+            "Watch for developments in Ukraine and potential spillover effects on Georgia's relations with Russia."
+        ]
+    },
+    {
+        "id": 89,
+        "question": "Will there be a serious radiation incident at any nuclear plant in Ukraine before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.70
+        },
+        "rationale": {
+            "current_context": {
+                "nuclear_plant_status": "Ukraine's nuclear plants, including the Zaporizhzhia Nuclear Power Plant, are currently under various levels of Russian control or influence, with ongoing military conflict in the surrounding areas.",
+                "safety_measures": "Despite the challenging circumstances, Ukrainian nuclear operators and international organizations like the IAEA have implemented additional safety measures to mitigate the risk of a serious radiation incident.",
+                "international_pressure": "The international community, including the IAEA, the EU, and the US, has been actively engaged in efforts to ensure the safe operation of Ukraine's nuclear plants and to prevent any potential radiation incidents."
+            },
+            "key_factors": {
+                "technical_safeguards": "Ukraine's nuclear plants have robust technical safeguards in place, including multiple layers of protection and backup systems, to prevent a serious radiation incident.",
+                "operational_precautions": "Nuclear operators in Ukraine have taken operational precautions, such as reducing power output and implementing enhanced safety protocols, to minimize the risk of an incident.",
+                "international_cooperation": "The international community has been cooperating closely with Ukraine to ensure the safe operation of its nuclear plants, including providing technical assistance and support."
+            },
+            "uncertainty_factors": {
+                "conflict_esculation": "The ongoing military conflict in Ukraine poses a significant risk to the safe operation of the country's nuclear plants, and any escalation of the conflict could increase the likelihood of a serious radiation incident.",
+                "human_error": "The risk of human error, particularly in high-stress environments, is always a concern in the operation of nuclear plants, and could potentially contribute to a serious radiation incident.",
+                "infrastructure_damage": "Damage to the infrastructure of Ukraine's nuclear plants, either as a result of military action or other factors, could also increase the risk of a serious radiation incident."
+            }
+        },
+        "recommendation": [
+            "Monitor the situation at Ukraine's nuclear plants, including the Zaporizhzhia Nuclear Power Plant, for any signs of instability or increased risk.",
+            "Track international efforts to support the safe operation of Ukraine's nuclear plants, including technical assistance and cooperation.",
+            "Analyze the potential risks and consequences of a serious radiation incident at a Ukrainian nuclear plant, including the potential for environmental and health impacts.",
+            "Watch for updates from the IAEA and other international organizations on the safety and security of Ukraine's nuclear plants."
+        ]
+    },
+    {
+        "id": 90,
+        "question": "Will any member of NATO call for Hungary to be expelled before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "current_context": {
+                "nato_unity": "NATO's emphasis on unity and cooperation among member states makes it unlikely for any member to call for Hungary's expulsion.",
+                "hungarys_role": "Hungary is a contributing member of NATO, participating in various missions and operations, and its expulsion would create a significant gap in the alliance's collective defense.",
+                "diplomatic_efforts": "NATO members have been engaging in diplomatic efforts to address concerns and differences with Hungary, rather than resorting to public calls for expulsion."
+            },
+            "key_factors": {
+                "strategic_interests": "NATO members prioritize their strategic interests, including maintaining a strong and unified alliance, over public criticism or calls for expulsion.",
+                "institutions_and_processes": "NATO has established institutions and processes for addressing disputes and concerns among member states, reducing the likelihood of public calls for expulsion.",
+                "international_relations": "The international relations landscape, including the ongoing conflict in Ukraine, makes it essential for NATO members to maintain a united front and avoid public divisions."
+            },
+            "uncertainty_factors": {
+                "hungarys_domestic_policies": "Hungary's domestic policies and actions, particularly those related to democratic values and human rights, could lead to increased criticism and pressure from other NATO members.",
+                "nato_enlargement": "NATO's enlargement plans, including the potential accession of new member states, could create tensions and disagreements among existing members, potentially leading to public calls for expulsion.",
+                "external_factors": "External factors, such as changes in the global security landscape or shifts in the policies of major powers, could impact NATO's dynamics and lead to unexpected developments, including calls for expulsion."
+            }
+        },
+        "recommendation": [
+            "Monitor NATO statements and communiqués for any hints of criticism or concern regarding Hungary's actions or policies.",
+            "Track developments in Hungary's domestic politics and their potential impact on its relationships with other NATO members.",
+            "Analyze the dynamics of NATO's institutions and processes, including the role of the North Atlantic Council and the NATO Secretary General.",
+            "Watch for any shifts in the international relations landscape that could affect NATO's unity and cohesion."
+        ]
     }
 ]

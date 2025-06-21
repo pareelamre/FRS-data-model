@@ -2201,5 +2201,658 @@
             "Track satellite imagery or open-source intelligence (OSINT) for signs of damage or repair activity on the bridge.",
             "Assess Russia's logistical adaptations (e.g., increased use of ferries, rail) to gauge the bridge's operational criticality."
         ]
+    },
+    {
+        "id": 70,
+        "question": "In 2023 will an issue involving a nuclear power plant in Ukraine require evacuation of a populated area?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.65
+        },
+        "rationale": {
+            "current_context": {
+                "nuclear_plant_status": "The Zaporizhzhia Nuclear Power Plant (ZNPP), Europe's largest, has been under Russian control since March 2022. While shelling near the plant and power disruptions have raised safety concerns, no critical radiation leaks or reactor damage requiring evacuation have occurred as of 2023.",
+                "IAEA_involvement": "The International Atomic Energy Agency (IAEA) maintains a presence at ZNPP and regularly reports on safety conditions. Their assessments, while highlighting risks, have not indicated an imminent threat necessitating evacuation."
+            },
+            "key_factors": {
+                "conflict_dynamics": "The ongoing war in Ukraine increases risks, but both sides have incentives to avoid catastrophic nuclear incidents. ZNPP's reactors are designed with modern safety features and have been in a 'cold shutdown' state, reducing immediate risks.",
+                "historical_precedent": "Past nuclear incidents (e.g., Chernobyl) inform current safety protocols. Evacuations are a last resort, typically requiring severe radiation leaks or reactor meltdowns, which no credible reports predict for 2023.",
+                "international_oversight": "Global pressure and IAEA monitoring reduce the likelihood of unchecked escalation. Ukraine and Russia have both engaged in negotiations to stabilize the plant's situation."
+            },
+            "uncertainty_factors": {
+                "military_actions": "Unplanned attacks or sabotage near ZNPP could damage critical infrastructure, potentially triggering a crisis.",
+                "equipment_failure": "Prolonged stress on staff, disrupted maintenance, or loss of off-site power could increase risks of technical failures.",
+                "political_provocation": "Deliberate escalation by either side for strategic purposes might destabilize the plant's operations."
+            }
+        },
+        "recommendation": [
+            "Monitor IAEA reports and Ukrainian energy operator Energoatom for real-time updates on ZNPP's status.",
+            "Track diplomatic efforts (e.g., UN initiatives) to demilitarize the plant and restore stable operations.",
+            "Review radiation sensor data from independent networks (e.g., CTBTO) for early signs of leaks."
+        ]
+    },
+    {
+        "id": 71,
+        "question": "In 2023 will a nuclear weapon be detonated (including tests and accidents)?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.9
+        },
+        "rationale": {
+            "historical_context": {
+                "test_moratorium": "Most nuclear-armed states (e.g., U.S., Russia, China) observe voluntary moratoriums on nuclear testing. The last confirmed nuclear test by North Korea occurred in 2017.",
+                "treaty_compliance": "The Comprehensive Nuclear-Test-Ban Treaty (CTBT) has established a global norm against testing, though it has not entered into force. No signatory has conducted tests since the 1990s."
+            },
+            "2023_context": {
+                "geopolitical_tensions": "While tensions remain high (e.g., Russia-Ukraine war, North Korean missile tests), no state has publicly threatened or demonstrated intent to conduct a nuclear test or use nuclear weapons in 2023.",
+                "accident_prevention": "Nuclear-armed states maintain stringent safety protocols for weapons handling. Historical accidents (e.g., Broken Arrows) have not resulted in detonations."
+            },
+            "key_factors": {
+                "deterrence_logic": "Nuclear use risks catastrophic retaliation, incentivizing restraint even in conflicts. Accidental detonation is mitigated by robust safety mechanisms (e.g., Permissive Action Links).",
+                "monitoring_systems": "The International Monitoring System (IMS) and satellite surveillance detect nuclear explosions reliably. No such events were reported in 2023."
+            },
+            "uncertainty_factors": {
+                "escalation_risks": "A sudden escalation in conflicts (e.g., Russia-NATO tensions) could theoretically increase nuclear posturing, but not necessarily testing or use.",
+                "non-state_actors": "Theft or acquisition of nuclear weapons by non-state actors remains a theoretical risk, but no credible evidence suggests this occurred in 2023."
+            }
+        },
+        "recommendation": [
+            "Monitor reports from the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO) for seismic, radionuclide, or hydroacoustic evidence of tests.",
+            "Track geopolitical developments in conflict zones (e.g., Ukraine, Korean Peninsula) for shifts in nuclear rhetoric or posture.",
+            "Review updates from nuclear safety organizations (e.g., IAEA) on weapon storage and handling protocols."
+        ]
+    },
+    {
+        "id": 72,
+        "question": "On January 1, 2024, will Vladimir Putin be President of Russia?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "political_status": "Vladimir Putin has been the dominant political figure in Russia since 1999, serving as president or prime minister. Following constitutional amendments in 2020, he is eligible to remain president until 2036.",
+                "election_timeline": "The next Russian presidential election is scheduled for March 2024. As of January 1, 2024, Putin will still hold the presidency unless he resigns, is removed, or dies unexpectedly before that date."
+            },
+            "key_factors": {
+                "legal_framework": "The 2020 constitutional reforms reset Putin’s prior term limits, allowing him to run for two additional six-year terms starting in 2024. There is no legal barrier to his continued presidency on January 1, 2024.",
+                "political_control": "Putin maintains firm control over Russia’s political institutions, security apparatus, and media. No viable opposition exists to challenge his authority before the March 2024 election.",
+                "historical_precedent": "Putin has consistently retained power through elections and constitutional adjustments. There is no historical evidence of voluntary resignation or involuntary removal from office."
+            },
+            "uncertainty_factors": {
+                "health_concerns": "Unverified reports about Putin’s health occasionally surface, but no credible evidence suggests a near-term incapacity.",
+                "regime_stability": "While the war in Ukraine has created domestic and international pressures, Putin’s regime has shown resilience, making a sudden collapse before January 2024 highly unlikely."
+            }
+        },
+        "recommendation": [
+            "Monitor official Russian state media and Kremlin statements for updates on Putin’s status and election preparations.",
+            "Track geopolitical analyses from reputable think tanks for assessments of Russian political stability.",
+            "Review international election observer reports (if available) closer to March 2024 for insights into the electoral process."
+        ]
+    },
+    {
+        "id": 73,
+        "question": "Will certain marble statues removed from Greece in the early 19th century be moved back before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "parthenon_marbles": "The 'Elgin Marbles' (Parthenon Marbles) removed from Greece in the early 19th century remain housed in the British Museum. Greece has long demanded their return, but no binding agreement has been reached as of 2023.",
+                "recent_negotiations": "Diplomatic talks between Greece and the UK have intensified in recent years, including discussions about a potential 'cultural partnership' or loan arrangement, but no concrete plans for permanent repatriation by 2024 have been confirmed."
+            },
+            "key_factors": {
+                "legal_barriers": "The British Museum Act 1963 prohibits the museum from deaccessioning objects except in limited circumstances, creating a legal hurdle to permanent repatriation without parliamentary action.",
+                "political_will": "While UK public opinion increasingly supports repatriation, the British government and museum trustees have historically resisted permanent returns, citing precedent and concerns about 'opening the floodgates' for other restitution claims.",
+                "international_pressure": "UNESCO and global cultural organizations have urged resolution, but the lack of enforceable international treaties on historical artifacts limits leverage."
+            },
+            "uncertainty_factors": {
+                "diplomatic_breakthrough": "A sudden shift in UK policy or a high-profile agreement (e.g., long-term loan structured as de facto repatriation) could bypass legal constraints, though this remains speculative.",
+                "public_campaigns": "Intensified activism, such as the Parthenon Project's efforts, might accelerate negotiations, but 2024 is an ambitious timeline for implementation."
+            }
+        },
+        "recommendation": [
+            "Monitor statements from the British Museum, UK government, and Greek Ministry of Culture for updates on loan/partnership proposals.",
+            "Track legislative developments in the UK Parliament regarding amendments to the British Museum Act.",
+            "Analyze outcomes of UNESCO's Intergovernmental Committee for Promoting the Return of Cultural Property (ICPRCP) meetings on the issue."
+        ]
+    },
+    {
+        "id": 74,
+        "question": "Will Philip Davis cease to be Prime Minister of the Bahamas before January 1, 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "term_and_elections": "Philip Davis became Prime Minister of the Bahamas after his Progressive Liberal Party (PLP) won the September 2021 general election. The next general election is constitutionally due by 2026, and no early elections or votes of no confidence have been signaled as of 2023.",
+                "political_stability": "The PLP holds a parliamentary majority (32 of 39 seats), and there is no public evidence of significant internal party dissent or external pressure that would force Davis to resign before 2024."
+            },
+            "key_factors": {
+                "constitutional_framework": "The Bahamas' parliamentary system requires a Prime Minister to retain the confidence of the House of Assembly. Without a formal no-confidence motion or resignation, Davis remains in office until the next election.",
+                "historical_precedent": "Bahamian Prime Ministers typically serve full terms unless exceptional circumstances arise (e.g., Hubert Ingraham’s 2012 electoral loss after a full term). No such crisis exists in 2023.",
+                "public_opinion": "While inflation and crime are ongoing concerns, Davis’ administration has not faced catastrophic approval ratings or mass protests that would destabilize his leadership."
+            },
+            "uncertainty_factors": {
+                "health_issues": "Unverified rumors about Davis’ health occasionally circulate, but no credible reports suggest incapacitation.",
+                "unforeseen_scandals": "A major scandal or policy failure could theoretically trigger a crisis, but no such events are evident as of 2023."
+            }
+        },
+        "recommendation": [
+            "Monitor Bahamian parliamentary records for no-confidence motions or legislative challenges to Davis’ leadership.",
+            "Track local media (e.g., The Nassau Guardian) for shifts in public sentiment or PLP internal dynamics.",
+            "Review statements from opposition parties (e.g., Free National Movement) for signs of escalating pressure on the government."
+        ]
+    },
+    {
+        "id": 75,
+        "question": "Will Coinbase file for bankruptcy protection before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "financial_health": "As of Q3 2023, Coinbase reported approximately $5.5 billion in cash and cash equivalents, with no significant debt maturing before 2024. The company remains profitable in select quarters, though revenue remains volatile due to crypto market cycles.",
+                "market_conditions": "Crypto markets rebounded in 2023 (e.g., Bitcoin +150% YTD), boosting trading volumes and Coinbase’s transaction revenue. Regulatory clarity remains a challenge, but no existential liquidity crisis is evident.",
+                "regulatory_risk": "The SEC sued Coinbase in June 2023 for alleged securities violations, but litigation is unlikely to conclude before 2024. Bankruptcy would require catastrophic financial penalties or operational shutdowns, which are not currently indicated."
+            },
+            "key_factors": {
+                "solvency": "Coinbase’s strong balance sheet and access to capital markets make near-term insolvency highly improbable absent a sudden, unforeseen collapse in crypto asset values.",
+                "diversification": "Coinbase has expanded into non-trading revenue streams (e.g., staking, custody, derivatives), reducing reliance on spot trading fees.",
+                "historical_precedent": "Major crypto exchanges (e.g., FTX) filed for bankruptcy due to fraud or leverage, not regulatory action. Coinbase’s compliance-focused model and transparency differentiate it from failed peers."
+            },
+            "uncertainty_factors": {
+                "black_swan_events": "A systemic crypto market crash (e.g., Bitcoin below $10,000) could strain revenue, but Coinbase’s liquidity likely buffers short-term shocks.",
+                "regulatory_extremes": "An unlikely SEC-mandated shutdown of U.S. operations would force restructuring, but global subsidiaries and offshore revenue could mitigate this risk."
+            }
+        },
+        "recommendation": [
+            "Monitor Coinbase’s quarterly filings for liquidity metrics (e.g., cash burn rate, user growth).",
+            "Track progress of SEC v. Coinbase litigation and potential settlements.",
+            "Analyze crypto market volatility (e.g., Bitcoin dominance, altcoin volumes) for impacts on revenue."
+        ]
+    },
+    {
+        "id": 76,
+        "question": "Will Peloton file for bankruptcy protection before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_context": {
+                "financial_health": {
+                    "cash_reserves": "As of Q3 2023, Peloton reported ~$813 million in cash and equivalents, down from previous quarters but still sufficient for near-term liquidity. The company has reduced its cash burn through cost-cutting measures (e.g., layoffs, outsourcing manufacturing).",
+                    "debt": "Peloton holds ~$2.7 billion in long-term debt, with no significant maturities until 2026, reducing immediate bankruptcy pressure."
+                },
+                "market_position": {
+                    "subscriber_base": "Peloton retains ~3 million paid subscribers (2023), with steady subscription revenue (~60% of total revenue) providing recurring income despite hardware sales declines.",
+                    "brand_value": "Peloton remains a recognizable brand in connected fitness, though competition from lower-cost alternatives (e.g., Hydrow, Apple Fitness+) has intensified."
+                }
+            },
+            "key_factors": {
+                "restructuring_efforts": "CEO Barry McCarthy’s turnaround plan (initiated in 2022) focuses on subscription growth, cost reduction, and partnerships (e.g., Amazon, Hilton) to offset hardware challenges.",
+                "product_pivot": "Shift toward app-based subscriptions and rental models targets broader audiences, reducing reliance on expensive bike/treadmill sales.",
+                "historical_precedent": "Companies like Fitbit survived financial stress via acquisitions; Peloton’s brand could attract buyout interest, though no offers are public as of 2023."
+            },
+            "uncertainty_factors": {
+                "consumer_demand": "Post-pandemic fitness equipment demand remains weak; a recession could further depress discretionary spending.",
+                "debt_refinancing": "Peloton’s ability to refinance 2026 debt hinges on proving sustainable profitability, which remains unproven.",
+                "operational_risk": "Supply chain disruptions or recalls (e.g., 2021 treadmill safety issues) could strain finances."
+            }
+        },
+        "recommendation": [
+            "Monitor quarterly cash burn rates and subscription growth in Peloton’s earnings reports.",
+            "Track refinancing negotiations for 2026 debt maturities.",
+            "Assess adoption of rental/app-based models and partnerships with third-party retailers."
+        ]
+    },
+    {
+        "id": 77,
+        "question": "Will a radiological \"dirty bomb\" be detonated in Ukraine or Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "current_context": {
+                "geopolitical_risk": {
+                    "war_dynamics": "The Russia-Ukraine war (2022–present) has seen accusations of potential radiological false-flag operations, but no confirmed use of dirty bombs as of Q3 2023. Both sides deny intent to deploy such weapons.",
+                    "nuclear_facilities": "Concerns persist over Ukraine’s Zaporizhzhia Nuclear Plant (occupied by Russia), but IAEA monitors report no unauthorized radioactive material diversion."
+                },
+                "technical_feasibility": {
+                    "material_access": "Radiological sources (e.g., medical/industrial isotopes like Cs-137) exist in Ukraine and Russia, but securing weapons-grade quantities requires significant expertise and coordination.",
+                    "weaponization_barriers": "Effective dispersal of radioactive material via conventional explosives is technically challenging; most scenarios would cause localized contamination rather than mass casualties."
+                }
+            },
+            "key_factors": {
+                "state_actor_motivations": {
+                    "russia": "Deploying a dirty bomb would risk catastrophic NATO escalation and global condemnation, outweighing tactical benefits.",
+                    "ukraine": "Using such a weapon would undermine Western support and contradict its narrative of victimhood in the conflict."
+                },
+                "non-state_actor_risk": {
+                    "terror_groups": "Groups like ISIS or Chechen militants lack demonstrated capability to acquire/weaponize radiological materials in the theater.",
+                    "rogue_agents": "Low likelihood of insiders bypassing security protocols for nuclear/radiological sites in either country."
+                },
+                "historical_precedent": {
+                    "dirty_bomb_attempts": "No successful detonation of a radiological weapon has occurred globally since the 1996 Chechen separatist threat (which was a hoax)."
+                }
+            },
+            "uncertainty_factors": {
+                "false_flag_propaganda": "Russia’s October 2022 claims of Ukrainian dirty bomb plans highlight risks of fabricated narratives escalating tensions.",
+                "accidental_release": "Damage to nuclear/medical facilities (e.g., shelling of Zaporizhzhia) could unintentionally disperse radioactive material, mimicking a dirty bomb’s effects.",
+                "black_market_activity": "Looting of Ukrainian hospitals/labs during occupation raises risks of unsecured radiological materials entering illicit networks."
+            }
+        },
+        "recommendation": [
+            "Monitor IAEA reports on radioactive material security at Ukrainian nuclear facilities.",
+            "Track Russian/Ukrainian accusations of radiological plots via official channels (e.g., UN Security Council briefings).",
+            "Analyze OSCE/CTBTO data for unexplained radiation spikes in the region.",
+            "Assess proliferation risks in post-Soviet states with orphaned radiological sources."
+        ]
+    },
+    {
+        "id": 78,
+        "question": "Will there be a large-scale radioactive contamination of a German territory by 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "nuclear_infrastructure": "Germany phased out its last operational nuclear reactors in April 2023, leaving only decommissioning and waste storage facilities, which are subject to stringent EU and national safety regulations.",
+                "safety_protocols": "Germany maintains robust radiation protection laws and emergency response frameworks (e.g., the Federal Office for Radiation Protection, BfS) to mitigate risks from nuclear waste, medical isotopes, and industrial sources."
+            },
+            "key_factors": {
+                "low_operational_risk": "With no active nuclear power plants, the primary risks are limited to waste storage sites (e.g., Gorleben, Asse II), which are monitored and engineered to prevent leaks.",
+                "terrorism_deterrence": "Radiological materials in Germany are tightly controlled, and security agencies prioritize preventing illicit acquisition by extremist groups (e.g., far-right networks, ISIS sympathizers).",
+                "cross-border_safety": "Neighboring countries like France and Belgium operate nuclear reactors, but Germany participates in international safety initiatives (e.g., EU Stress Tests) to address transboundary risks."
+            },
+            "uncertainty_factors": {
+                "decommissioning_incidents": "Accidents during reactor dismantling or waste transport (e.g., CASTOR shipments) could theoretically release radiation, but historical precedent shows no major contamination events.",
+                "industrial_accidents": "Rare mishaps involving medical/industrial radioactive sources (e.g., cesium-137 in hospitals) might occur but are unlikely to escalate to large-scale contamination.",
+                "dirty_bomb_scenario": "Though a radiological attack is a non-zero risk, Germany’s intelligence and law enforcement agencies actively monitor and disrupt potential plots."
+            }
+        },
+        "recommendation": [
+            "Track reports from the BfS and ENSI (Swiss Nuclear Safety Inspectorate) for anomalies in radiation monitoring networks.",
+            "Monitor decommissioning progress at sites like Gundremmingen and Brokdorf for safety compliance.",
+            "Assess geopolitical developments (e.g., Russia-Ukraine war) for indirect risks to European nuclear infrastructure."
+        ]
+    },
+    {
+        "id": 79,
+        "question": "Will Ukraine join NATO before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "nato_membership_process": "NATO requires unanimous consent from all 31 member states for new entrants. Ukraine formally applied for accelerated membership in September 2022, but no Membership Action Plan (MAP) has been granted as of 2023.",
+                "ongoing_conflict": "NATO’s founding treaty (Article 10) discourages admitting states with unresolved territorial disputes. Ukraine’s sovereignty remains contested due to Russia’s occupation of Crimea and eastern regions."
+            },
+            "key_factors": {
+                "political_hesitation": "Key members (e.g., Germany, France) prioritize avoiding direct confrontation with Russia and seek diplomatic resolutions to the war before considering Ukrainian accession.",
+                "reform_requirements": "Ukraine must still meet NATO’s defense, governance, and anti-corruption benchmarks, which are delayed by wartime resource allocation.",
+                "historical_precedent": "No country has joined NATO during active warfare. Finland and Sweden’s 2023 accession followed decades of alignment and peacetime preparation."
+            },
+            "uncertainty_factors": {
+                "fast-track_exceptions": "A symbolic political decision could bypass procedural norms, but this would risk alliance cohesion and escalation with Russia.",
+                "war_outcome": "A decisive Ukrainian victory in 2023 might shift NATO calculus, but ratification timelines would likely extend beyond 2024."
+            }
+        },
+        "recommendation": [
+            "Monitor NATO summit communiqués (e.g., July 2024 Washington Summit) for language on Ukraine’s membership prospects.",
+            "Track progress in bilateral security agreements (e.g., U.S.-Ukraine) as interim alternatives to NATO accession.",
+            "Analyze reforms under Ukraine’s Annual National Program (ANP) for NATO compliance."
+        ]
+    },
+    {
+        "id": 80,
+        "question": "Will the Crimean Bridge be knocked out for seven days before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "strategic_importance": "The Crimean Bridge is a critical supply route for Russian forces in occupied Crimea and southern Ukraine. Previous attacks (e.g., October 2022, July 2023) caused temporary disruptions, but Russia has demonstrated rapid repair capabilities.",
+                "defensive_measures": "Russia has bolstered air defenses (e.g., Pantsir-S1 systems) and patrols around the bridge, complicating Ukraine’s ability to sustain damage sufficient for a week-long closure."
+            },
+            "key_factors": {
+                "ukrainian_capability": "Ukraine possesses Western-supplied long-range weapons (e.g., Storm Shadow/SCALP-EG missiles) but faces challenges in overwhelming Russian defenses to inflict irreversible structural damage.",
+                "russian_response": "Moscow prioritizes the bridge’s functionality for military/logistical purposes, pre-positioning repair crews and materials to minimize downtime.",
+                "historical_precedent": "Past strikes caused 1–3 days of disruption; achieving a seven-day shutdown would require unprecedented destruction of multiple spans or support structures."
+            },
+            "uncertainty_factors": {
+                "technological_innovation": "New Ukrainian drone/missile tactics (e.g., naval drones, decoy strikes) could bypass defenses, but efficacy for prolonged bridge closure remains unproven.",
+                "escalation_risk": "A catastrophic attack might provoke Russian retaliation against Ukrainian infrastructure or Western partners, deterring Kyiv from maximalist targeting."
+            }
+        },
+        "recommendation": [
+            "Monitor Ukrainian strike patterns on Russian logistics hubs (e.g., Novorossiysk, Rostov) for evolving capabilities.",
+            "Analyze satellite imagery/Russian reports for bridge repair timelines after future attacks.",
+            "Track Western arms deliveries (e.g., ATACMS, F-16s) that could enhance Ukraine’s precision-strike capacity."
+        ]
+    },
+    {
+        "id": 81,
+        "question": "Will there be 100 or more homicides in Portland, Oregon in 2023?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "recent_trends": "Portland recorded 101 homicides in 2022, a 29% decrease from its peak in 2021. By December 2023, reported homicides totaled 78, continuing the downward trend.",
+                "policy_interventions": "Increased police patrols, community violence prevention programs, and state/federal task forces targeting gun violence contributed to the decline."
+            },
+            "key_factors": {
+                "historical_data": "Portland has not exceeded 100 homicides since 2021. The 2023 rate aligns with pre-pandemic levels (e.g., 36 homicides in 2019).",
+                "law_enforcement_focus": "Concentrated efforts on seizing illegal firearms and addressing gang-related violence reduced lethal incidents.",
+                "socioeconomic_factors": "Post-pandemic stabilization of housing, mental health services, and employment rates likely mitigated stressors linked to violent crime."
+            },
+            "uncertainty_factors": {
+                "data_lag": "Year-end totals may adjust slightly due to delayed reporting or reclassifications (e.g., deaths later ruled accidental).",
+                "external_shocks": "Unpredictable events (e.g., mass shootings, gang conflicts) could temporarily spike numbers but are unlikely to reach 100."
+            }
+        },
+        "recommendation": [
+            "Review quarterly Portland Police Bureau crime reports for granular trends in homicide causes (e.g., domestic violence, drug-related).",
+            "Analyze the impact of Oregon’s Measure 110 revisions (drug decriminalization rollbacks) on crime patterns.",
+            "Monitor federal grants for community safety programs to assess long-term efficacy."
+        ]
+    },
+    {
+        "id": 82,
+        "question": "If Trump is disqualified from holding the presidency, will that disqualification be ruled unconstitutional before January 20, 2025?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_context": {
+                "legal_basis": "Disqualification efforts center on the 14th Amendment’s Section 3 (insurrection clause). Multiple state-level challenges are pending, but no binding precedent exists for its application to a former president.",
+                "supreme_court_dynamics": "The U.S. Supreme Court’s conservative majority (6-3) is likely skeptical of novel constitutional interpretations that could bar Trump from ballots. Historically, the Court avoids high-stakes political questions unless compelled."
+            },
+            "key_factors": {
+                "judicial_caution": "Courts may defer to Congress or voters on eligibility disputes to avoid perceptions of partisanship. The Supreme Court could rule procedural issues (e.g., states lacking authority to enforce Section 3 unilaterally) moot the disqualification.",
+                "political_impact": "Disqualifying Trump risks destabilizing electoral legitimacy. The Court might prioritize institutional credibility over strict constitutional interpretation.",
+                "historical_precedent": "Section 3 has rarely been invoked post-1860s. Modern courts lack clear guidance, increasing the likelihood of a narrow ruling favoring Trump’s eligibility."
+            },
+            "uncertainty_factors": {
+                "state_actions": "Aggressive disqualification rulings in key states (e.g., Colorado, Michigan) could force expedited Supreme Court review, altering timelines.",
+                "public_opinion": "Intense polarization might pressure the Court to avoid appearing to 'meddle' in the election, incentivizing a procedural dismissal.",
+                "congressional_role": "If Congress codifies Section 3 enforcement (unlikely in a divided legislature), it could reshape the legal landscape."
+            }
+        },
+        "recommendation": [
+            "Track rulings in pivotal states (e.g., Colorado’s ongoing litigation) for signals of judicial leanings.",
+            "Monitor the Supreme Court’s emergency docket for expedited case filings related to Trump’s eligibility.",
+            "Analyze amicus briefs from constitutional scholars and historical experts in key cases to gauge legal arguments."
+        ]
+    },
+    {
+        "id": 83,
+        "question": "Will Texas vote to secede from the United States before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "legal_framework": "The U.S. Constitution does not permit unilateral secession. The Supreme Court ruled in *Texas v. White* (1869) that states cannot secede from the Union, and any attempt would be unconstitutional.",
+                "political_reality": "While secessionist rhetoric exists (e.g., the Texas Nationalist Movement), mainstream Texas politicians and both major U.S. political parties reject the idea. No credible legislative effort or referendum has advanced."
+            },
+            "key_factors": {
+                "historical_precedent": "No state has successfully seceded since the Civil War. Modern attempts (e.g., 2012-2016 petitions) were symbolic and lacked legal or federal recognition.",
+                "economic_interdependence": "Texas relies on federal funding, interstate commerce, and integration with U.S. institutions (e.g., currency, defense). Secession would trigger catastrophic economic and logistical disruptions.",
+                "public_opinion": "Polls consistently show most Texans oppose secession. A 2021 UT/TxT poll found only 13% supported leaving the Union."
+            },
+            "uncertainty_factors": {
+                "fringe_movements": "Hyper-partisan rhetoric or protests could amplify media attention but lack institutional backing.",
+                "federal_response": "Any secession vote would be immediately invalidated by federal courts, likely with bipartisan support from Congress and the executive branch."
+            }
+        },
+        "recommendation": [
+            "Monitor Texas legislative proposals for symbolic secession resolutions, which may emerge for political posturing but lack legal weight.",
+            "Track federal-state tensions (e.g., immigration, energy policy) that could inflame secessionist narratives.",
+            "Analyze polling trends to gauge shifts in public sentiment, though drastic changes before 2024 are highly unlikely."
+        ]
+    },
+    {
+        "id": 84,
+        "question": "Will Johnny Depp receive a film contract from a major film studio by January 1, 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "career_status": "Johnny Depp's career has faced significant turbulence following his high-profile legal battles (e.g., 2022 defamation trial with Amber Heard). While he won the defamation case, major studios remain cautious due to reputational risks and past box-office underperformances (e.g., *Fantastic Beasts: The Secrets of Dumbledore*).",
+                "recent_projects": "Depp has focused on independent films (e.g., *Jeanne du Barry*, 2023) and music collaborations, signaling a shift away from mainstream Hollywood roles."
+            },
+            "key_factors": {
+                "studio_risk_aversion": "Major studios prioritize brand safety and profitability. Depp's polarizing public image and age (60+) reduce his appeal for tentpole franchises.",
+                "market_trends": "Studios increasingly favor younger stars or ensemble casts for blockbusters, with limited demand for Depp’s niche appeal outside legacy franchises like *Pirates of the Caribbean*.",
+                "personal_priorities": "Depp has publicly expressed disillusionment with Hollywood, suggesting he may avoid mainstream projects for creative independence."
+            },
+            "uncertainty_factors": {
+                "legacy_franchise_revival": "Disney could theoretically revive *Pirates of the Caribbean* with Depp, but no credible reports suggest active negotiations as of late 2023.",
+                "public_sentiment_shift": "A surge in fan demand or critical acclaim for his indie work might incentivize studios to reconsider, though timelines for such shifts are tight before 2024."
+            }
+        },
+        "recommendation": [
+            "Monitor Depp’s collaborations with auteurs or indie platforms (e.g., A24) for signals of industry rehabilitation.",
+            "Track box-office performance of *Jeanne du Barry* and similar projects to gauge marketability.",
+            "Analyze studio announcements for legacy franchise reboots that could leverage Depp’s nostalgia appeal."
+        ]
+    },
+    {
+        "id": 85,
+        "question": "Will Ukraine have a security guarantee from another country before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "existing_commitments": "As of 2023, NATO members and G7 states (e.g., U.S., UK, Germany) have already begun formalizing bilateral security agreements with Ukraine, such as the U.S.-Ukraine Strategic Partnership signed in September 2023.",
+                "nato_support": "While full NATO membership remains delayed, the July 2023 Vilnius Summit reaffirmed long-term security assurances, with individual NATO states pledging to provide advanced weapons, intelligence sharing, and economic aid."
+            },
+            "key_factors": {
+                "bilateral_agreements": "Multiple countries (e.g., France, Poland) are negotiating binding pacts to ensure sustained military support and deter future Russian aggression, even if not labeled as 'NATO-style' guarantees.",
+                "urgency_of_conflict": "The ongoing war incentivizes Ukraine’s allies to institutionalize support mechanisms ahead of potential geopolitical shifts (e.g., U.S. 2024 elections).",
+                "precedent": "The UK-Ukraine Security Cooperation Agreement (October 2023) includes commitments to immediate consultations if Ukraine is attacked again, setting a template for others."
+            },
+            "uncertainty_factors": {
+                "legal_ambiguity": "The term 'security guarantee' lacks a universal definition; agreements may avoid binding mutual defense clauses to prevent escalation with Russia.",
+                "domestic_politics": "Leadership changes in partner nations (e.g., U.S. Congress) could delay ratification or dilute commitments.",
+                "russian_response": "Moscow may retaliate against guarantor states, though NATO’s nuclear umbrella likely deters direct confrontation."
+            }
+        },
+        "recommendation": [
+            "Monitor signing ceremonies for bilateral pacts ahead of the 2024 NATO Summit in Washington, D.C.",
+            "Track legislative approvals of aid packages in the U.S. Congress and EU Parliament to gauge political sustainability.",
+            "Analyze the specificity of security pledges (e.g., troop deployments, arms provisions) to assess their enforceability."
+        ]
+    },
+    {
+        "id": 86,
+        "question": "Will the TSA extend or reimpose a mask mandate on public transportation before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.90
+        },
+        "rationale": {
+            "current_context": {
+                "policy_status": "The federal mask mandate for public transportation (including planes, trains, and buses) was lifted in April 2022 following a court ruling. As of late 2023, no federal mandate exists, and enforcement is left to states or individual carriers.",
+                "public_health_trends": "COVID-19 hospitalizations and deaths remain low relative to pandemic peaks, and public tolerance for mask mandates has waned. The CDC no longer recommends universal masking in transportation settings."
+            },
+            "key_factors": {
+                "political_will": "Reimposing a federal mandate would face significant legal and political opposition. The Biden administration has shifted to a 'post-pandemic' stance, focusing on vaccines and treatments over mandates.",
+                "carrier_policies": "Most airlines and transit systems have made masks optional. Reinstating mandates would disrupt operations and risk backlash from passengers.",
+                "variant_risk": "While new variants (e.g., BA.2.86) are monitored, none have shown sufficient severity to justify renewed mandates. Broader population immunity reduces perceived urgency."
+            },
+            "uncertainty_factors": {
+                "variant_emergence": "A highly transmissible, vaccine-resistant variant with severe outcomes could prompt temporary mandates, though this is unlikely before 2024.",
+                "legal_challenges": "Any attempt to reintroduce a federal mandate would face immediate lawsuits, delaying implementation.",
+                "state/local_action": "Some Democratic-led states (e.g., California) might independently impose transit masking, but these would not constitute a TSA-led federal policy."
+            }
+        },
+        "recommendation": [
+            "Monitor CDC variant tracking and hospitalization rates for unexpected spikes.",
+            "Track TSA press releases or regulatory filings for changes in transportation security directives.",
+            "Analyze public statements from the White House COVID-19 Response Team for shifts in strategy."
+        ]
+    },
+    {
+        "id": 87,
+        "question": "Will Israel impose sanctions on Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "diplomatic_relations": "Israel has maintained a cautious, pragmatic stance toward Russia since the 2022 invasion of Ukraine. While publicly critical of the invasion, Israel has avoided direct sanctions to preserve security coordination in Syria (where Russia controls airspace critical to Israeli counter-Iran operations).",
+                "economic_ties": "Trade between Israel and Russia is limited (~$2.2B annually, focused on diamonds and energy). Israel imports Russian oil (~30% of its needs) but has diversified suppliers since 2022. No critical dependencies exist.",
+                "political_stance": "Israel’s government prioritizes neutralizing Iranian threats in Syria over aligning with Western sanctions. It has provided humanitarian aid to Ukraine but refrained from military support to avoid antagonizing Russia."
+            },
+            "key_factors": {
+                "syria_coordination": "Russia’s permission for Israeli airstrikes on Iranian/Syrian targets is deemed irreplaceable. Sanctions would risk this access, undermining Israel’s national security.",
+                "u.s._pressure_balance": "While the U.S. supports Ukraine, it has tacitly accepted Israel’s neutrality to preserve joint anti-Iran efforts. Publicly, the U.S. avoids pressuring Israel on Russia sanctions.",
+                "domestic_politics": "Israel’s coalition government includes factions wary of alienating Russia, given its influence over Jewish communities and regional stability."
+            },
+            "uncertainty_factors": {
+                "russian_provocation": "Direct Russian military aid to Iran (e.g., advanced SAM systems in Syria) could force Israel’s hand, though Russia has so far avoided this escalation.",
+                "ukraine_conflict_shift": "A major escalation (e.g., Russian WMD use) might compel Israel to join sanctions under global pressure, but this remains a low-probability scenario before 2024.",
+                "u.s._policy_change": "A future U.S. administration could demand stricter compliance with sanctions, but Israel would likely negotiate exemptions for security coordination."
+            }
+        },
+        "recommendation": [
+            "Monitor Israeli airstrike frequency in Syria for disruptions indicating Russian retaliation.",
+            "Track Israeli energy import data for shifts away from Russian oil.",
+            "Analyze statements from Israeli defense officials on Russia’s Syria policy.",
+            "Watch for Knesset bills proposing sanctions, which would signal policy debates."
+        ]
+    },
+    {
+        "id": 88,
+        "question": "Will Georgia impose sanctions against Russia before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_context": {
+                "diplomatic_relations": "Georgia has maintained a cautious, non-confrontational stance toward Russia since the 2008 Russo-Georgian War. Despite ongoing territorial disputes over Abkhazia and South Ossetia, Georgia prioritizes economic stability and EU/NATO aspirations over direct confrontation.",
+                "economic_ties": "Russia remains a significant trade partner for Georgia (~12% of total trade in 2023), particularly in agriculture and wine exports. Remittances from Georgian workers in Russia account for ~10% of GDP, creating strong economic disincentives for sanctions.",
+                "political_stance": "Georgia's ruling party, Georgian Dream, emphasizes 'pragmatic neutrality' to avoid provoking Russia. The government has refused to join Western sanctions against Russia despite EU pressure, citing national interests."
+            },
+            "key_factors": {
+                "eu_accession_balance": "Georgia applied for EU membership in 2022 but risks alienating Russia, which could destabilize its economy or escalate territorial conflicts. The EU has not made sanctions a strict membership precondition.",
+                "domestic_stability": "Sanctions could trigger Russian retaliation (e.g., trade restrictions, visa bans for Georgian workers), risking social unrest in a country where 20% of households rely on Russian remittances.",
+                "historical_caution": "Georgia's traumatic experience in 2008 makes its leadership highly risk-averse regarding actions that could be perceived as antagonizing Russia."
+            },
+            "uncertainty_factors": {
+                "ukraine_war_spillover": "A dramatic escalation in Ukraine involving NATO could force Georgia to align more decisively with the West.",
+                "eu_pressure": "If the EU explicitly ties sanctions compliance to membership progress, Georgia might impose symbolic restrictions (e.g., on luxury goods), but full sanctions remain unlikely.",
+                "russian_provocation": "New Russian aggression in occupied territories might galvanize public opinion, but the government would likely respond diplomatically rather than with sanctions."
+            }
+        },
+        "recommendation": [
+            "Monitor EU-Georgia accession talks for mentions of sanctions as a membership criterion.",
+            "Track Georgian-Russian trade data for unexpected declines signaling unofficial restrictions.",
+            "Analyze statements from Georgian Dream leadership on 'West vs. Russia' balancing acts.",
+            "Watch for protests or opposition movements demanding stronger anti-Russia measures."
+        ]
+    },
+    {
+        "id": 89,
+        "question": "Will there be a serious radiation incident at any nuclear plant in Ukraine before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.70
+        },
+        "rationale": {
+            "current_context": {
+                "plant_status": "Ukraine's Zaporizhzhia Nuclear Power Plant (ZNPP), Europe's largest, remains under Russian occupation since March 2022. All six reactors are in 'cold shutdown' mode, reducing immediate meltdown risks, but safety systems rely on unstable external power supplies.",
+                "military_risks": "Frequent shelling near ZNPP and damaged infrastructure (e.g., power lines) heighten risks. IAEA reports repeated emergency diesel generator use to cool spent fuel, a critical vulnerability.",
+                "international_involvement": "The IAEA maintains a permanent presence at ZNPP, and global attention incentivizes Russia/Ukraine to avoid catastrophic incidents. No reactor containment structures have been breached despite shelling."
+            },
+            "key_factors": {
+                "defense_incentives": "Both Russia (occupying ZNPP) and Ukraine (seeking Western support) have strategic reasons to prevent radiation leaks. Deliberate sabotage is unlikely but not impossible.",
+                "technical_safeguards": "Soviet-era VVER reactors at ZNPP have robust containment designs. Cold shutdowns reduce fission product risks, though spent fuel pools remain a concern.",
+                "diplomatic_containment": "UN Security Council and IAEA prioritize ZNPP stability. Backchannel talks reportedly address emergency protocols."
+            },
+            "uncertainty_factors": {
+                "escalation_scenarios": "A Ukrainian counteroffensive targeting occupied ZNPP could disrupt safety systems. Russian forces might weaponize the plant under extreme pressure.",
+                "human_error": "Stressed/understaffed personnel (reports of Russian coercion of ZNPP workers) increase accident risks during maintenance or power transitions.",
+                "infrastructure_collapse": "Prolonged power outages or cooling system failures could lead to gradual radiation release, though not necessarily a 'serious' incident by IAEA criteria."
+            }
+        },
+        "recommendation": [
+            "Monitor IAEA updates on ZNPP power supply stability and spent fuel pool conditions.",
+            "Track Russian military movements near ZNPP for signs of defensive hardening or sabotage preparations.",
+            "Analyze Ukrainian energy ministry reports on alternative power grid backups for occupied plants.",
+            "Watch for UN Security Council emergency sessions related to nuclear safety in Ukraine."
+        ]
+    },
+    {
+        "id": 90,
+        "question": "Will any member of NATO call for Hungary to be expelled before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.80
+        },
+        "rationale": {
+            "current_context": {
+                "nato_unity": "NATO prioritizes alliance cohesion, particularly amid heightened tensions with Russia over Ukraine. Public calls to expel a member would undermine collective security and set a destabilizing precedent.",
+                "hungarys_position": "Hungary under PM Viktor Orbán has criticized NATO's Ukraine policies and delayed some decisions (e.g., Sweden's accession), but remains a compliant member on core defense obligations. It hosts NATO battlegroups and contributes to missions.",
+                "legal_mechanisms": "NATO lacks a formal expulsion process. Article 13 outlines voluntary withdrawal, not forced removal. Any expulsion push would require unanimous support, which Hungary could veto."
+            },
+            "key_factors": {
+                "strategic_restraint": "Even critical members (e.g., Poland, Baltic states) avoid public expulsion rhetoric to prevent fragmenting the alliance. Private frustrations are resolved through diplomacy.",
+                "orbáns_balancing_act": "Hungary calibrates its pro-Russia rhetoric to avoid crossing red lines (e.g., still approving Finland's NATO accession, maintaining troop contributions).",
+                "us_priorities": "The U.S. focuses on maintaining NATO unity against China/Russia. Publicly targeting Hungary risks empowering Orbán's anti-Western narratives domestically."
+            },
+            "uncertainty_factors": {
+                "ukraine_escalation": "If Hungary vetoes major Ukraine aid or blocks NATO defense plans, pressure could grow—but more likely via sanctions (e.g., frozen EU funds) than expulsion calls.",
+                "domestic_shifts": "A radical policy shift (e.g., Hungary inviting Russian bases) might trigger expulsion debates, but Orbán has avoided such overt provocations.",
+                "election_politics": "Populist leaders in NATO states (e.g., Slovakia’s Fico) might rhetorically sympathize with Orbán, diluting anti-Hungary consensus."
+            }
+        },
+        "recommendation": [
+            "Monitor NATO communiqués for indirect criticism of Hungary’s stances.",
+            "Track Orbán’s votes on NATO Ukraine-related decisions (e.g., funding, training missions).",
+            "Analyze U.S./EU diplomatic cables leaked or reported regarding Hungary’s NATO role.",
+            "Watch for Fidesz-led protests against NATO policies, testing alliance tolerance limits."
+        ]
     }
 ]

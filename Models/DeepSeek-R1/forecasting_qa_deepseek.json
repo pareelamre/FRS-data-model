@@ -1,4 +1,4 @@
-[
+    [
     {
         "id": 1,
         "question": "Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",
@@ -2853,6 +2853,374 @@
             "Track Orbán’s votes on NATO Ukraine-related decisions (e.g., funding, training missions).",
             "Analyze U.S./EU diplomatic cables leaked or reported regarding Hungary’s NATO role.",
             "Watch for Fidesz-led protests against NATO policies, testing alliance tolerance limits."
+        ]
+    },
+    {
+        "id": 91,
+        "question": "Will a state actor successfully use an ASAT weapon against a foreign satellite before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.75
+        },
+        "rationale": {
+            "current_context": {
+                "asat_testing_trends": "Major powers (U.S., Russia, China, India) have tested ASATs on their own satellites, but no state has deliberately targeted a foreign satellite. Recent tests (e.g., Russia’s 2021 strike) generated international condemnation due to debris risks.",
+                "geopolitical_restraint": "Attacking a foreign satellite would escalate tensions to near-act-of-war levels, risking retaliation. Even amid Ukraine/Taiwan tensions, states avoid kinetic ASAT use in favor of jamming, spoofing, or cyberattacks.",
+                "international_norms": "UN resolutions (e.g., 2022 U.S. moratorium on destructive ASAT tests) reflect growing consensus against reckless space weapons. China and Russia propose rival treaties but avoid overt ASAT aggression."
+            },
+            "key_factors": {
+                "debris_risks": "Destroying a satellite creates long-lasting debris, threatening all space assets—including the attacker’s. This acts as a mutual deterrent.",
+                "attribution_capabilities": "Major powers can track ASAT launches in real-time, making covert strikes unlikely. Public attribution would force diplomatic/military responses.",
+                "alternative_tools": "Non-kinetic counterspace tactics (e.g., signal interference, dazzle lasers) offer plausible deniability and avoid debris, making them preferable to ASATs."
+            },
+            "uncertainty_factors": {
+                "crisis_escalation": "A direct military conflict (e.g., China-Taiwan) could incentivize ASAT use to blind adversaries, though nuclear escalation fears may still deter this.",
+                "proxy_actors": "A state might use a proxy (e.g., commercial entity) to mask an ASAT strike, but attribution capabilities reduce this likelihood.",
+                "technological_miscalculation": "Mishaps during ASAT tests or satellite intercepts could be misinterpreted as deliberate attacks, sparking unintended crises."
+            }
+        },
+        "recommendation": [
+            "Monitor U.S. Space Command/NORAD reports for unusual satellite debris or tracking anomalies.",
+            "Analyze UN debates on space arms control for shifts in major powers’ stances.",
+            "Track dual-use technologies (e.g., “satellite servicing” robots) that could mask ASAT capabilities.",
+            "Watch for increased jamming/spoofing incidents against GPS or Starlink in conflict zones as a precursor to kinetic escalation."
+        ]
+    },
+    {
+        "id": 92,
+        "question": "Will Russia be removed from the UN Security Council by 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "un_charter_rules": "The UN Security Council's permanent membership (P5) is codified in the UN Charter. Removing a permanent member requires a Charter amendment, which needs approval by two-thirds of the General Assembly and ratification by all P5 members, including Russia itself.",
+                "geopolitical_realities": "Russia retains significant diplomatic influence and veto power. Efforts to remove it would face opposition from China and possibly other states wary of undermining the P5 structure.",
+                "post_ukraine_invasion_dynamics": "Despite widespread condemnation of Russia’s war in Ukraine, no formal proposal to remove Russia from the Security Council has gained traction, as states prioritize pragmatic engagement over procedural reforms."
+            },
+            "key_factors": {
+                "legal_impossibility": "Russia’s veto power allows it to block any Charter amendment targeting its status. Historical precedent (e.g., China’s seat transitioning to the PRC in 1971) involved state succession, not expulsion.",
+                "p5_unity_interests": "Other P5 members (e.g., China) oppose weakening the veto system, fearing similar challenges to their own positions.",
+                "alternative_pressure_tools": "Critics focus on isolating Russia diplomatically (e.g., General Assembly resolutions) rather than pursuing legally futile expulsion."
+            },
+            "uncertainty_factors": {
+                "radical_un_reform_movement": "A sustained global campaign to overhaul Security Council structure could theoretically emerge, but consensus is lacking.",
+                "russian_state_collapse": "Hypothetical fragmentation of Russia might revive debates about state succession, but this is not a credible near-term scenario.",
+                "unilateral_actions": "Western states could symbolically challenge Russia’s credentials (e.g., via seat denial), but this would lack legal force without Charter changes."
+            },
+            "evidence_and_indicators": {
+                "historical_precedent": "No P5 member has ever been expelled. The USSR/Russia has held its seat since 1945, even during the Cold War.",
+                "recent_statements": "UN Secretary-General António Guterres and key states (e.g., U.S., France) have emphasized reforming Security Council membership to include new powers (e.g., India, Brazil), not removing existing ones.",
+                "veto_usage_patterns": "Russia has used its veto aggressively (e.g., blocking Ukraine-related resolutions), reinforcing its determination to retain P5 privileges."
+            }
+        },
+        "recommendation": [
+            "Monitor UN General Assembly debates on Security Council reform for shifts in rhetoric toward expulsion mechanisms.",
+            "Track legal scholarship or UN reports exploring pathways to bypass P5 vetoes for institutional reforms.",
+            "Analyze Russia’s bilateral alliances (e.g., with China, Iran) for signs of weakening support for its UN role.",
+            "Watch for symbolic challenges to Russia’s credentials, such as votes to deny its delegates participation in UN bodies."
+        ]
+    },
+    {
+        "id": 93,
+        "question": "Will China reverse its decision to ban financial institutions from trading and engaging in cryptocurrency transactions before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "china_regulatory_environment": "China has maintained strict anti-crypto policies since 2021, including bans on crypto mining, trading, and financial institution participation. The government prioritizes control over financial risks and promotion of its state-backed digital yuan (e-CNY).",
+                "political_priorities": "The Chinese Communist Party (CCP) views decentralized cryptocurrencies as a threat to financial stability, capital controls, and its centralized economic governance model. Recent crackdowns on crypto-related activities (e.g., 2023 offshore exchange probes) reinforce this stance.",
+                "global_crypto_volatility": "High-profile collapses (e.g., FTX) and regulatory uncertainty in other nations have likely strengthened China’s resolve to avoid crypto-related systemic risks."
+            },
+            "key_factors": {
+                "e_cny_agenda": "China aims to position the digital yuan as a global CBDC leader. Reversing crypto bans would undermine this strategic goal.",
+                "capital_control_imperatives": "Cryptocurrencies enable cross-border capital flows that bypass China’s strict capital controls—a red line for regulators.",
+                "ideological_opposition": "The CCP distrusts decentralized systems that challenge state authority. Crypto’s anonymity clashes with China’s surveillance-driven governance."
+            },
+            "uncertainty_factors": {
+                "economic_pressures": "A severe economic downturn might incentivize China to tolerate crypto for innovation or foreign investment, but current policies prioritize stability over growth risks.",
+                "hk_crypto_experiments": "Hong Kong’s pro-crypto regulatory moves (2023) could test mainland tolerance, but its 'one country, two systems' framework limits spillover.",
+                "us_china_tech_rivalry": "If crypto becomes critical to U.S.-led financial infrastructure, China might reassess—but would likely develop state-controlled alternatives instead."
+            },
+            "evidence_and_indicators": {
+                "recent_policy_signals": "No softening of rhetoric; 2023 regulations expanded bans to include NFTs and offshore crypto platforms.",
+                "state_media_narratives": "State outlets (e.g., People’s Daily) continue to frame crypto as speculative, wasteful, and linked to criminal activity.",
+                "institutional_compliance": "Major banks and tech firms (e.g., Ant Group) actively block crypto transactions to align with CCP directives."
+            }
+        },
+        "recommendation": [
+            "Monitor PBOC and MIIT statements for shifts in crypto-related rhetoric or pilot programs.",
+            "Track Hong Kong’s crypto regulatory developments as a potential pressure valve.",
+            "Analyze e-CNY adoption metrics to assess China’s commitment to state-backed digital currency dominance.",
+            "Watch for clandestine crypto mining resurgences in China, which could signal policy enforcement gaps."
+        ]
+    },
+    {
+        "id": 94,
+        "question": "Will Shanghai continue to subsidize up to 30% of investment in semiconductor materials and equipment projects within the city until 2024?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.85
+        },
+        "rationale": {
+            "current_context": {
+                "national_strategic_priority": "China’s semiconductor self-sufficiency drive remains a top priority under the 'Made in China 2025' initiative. Subsidies for domestic chip manufacturing are central to countering U.S.-led tech restrictions.",
+                "shanghai_policy_alignment": "Shanghai has positioned itself as a hub for semiconductor innovation, with existing subsidies (e.g., 2022 policies offering 30% support for key equipment R&D) aligning with national goals.",
+                "global_supply_chain_pressures": "Ongoing chip shortages and geopolitical tensions incentivize sustained investment in local semiconductor capabilities."
+            },
+            "key_factors": {
+                "political_commitment": "The Chinese Communist Party (CCP) prioritizes semiconductor independence, with Shanghai’s municipal government likely to maintain subsidies to meet central mandates.",
+                "economic_incentives": "Subsidies attract foreign and domestic firms to establish operations in Shanghai, boosting local GDP and technological competitiveness.",
+                "industry_momentum": "Recent expansions by SMIC, Hua Hong Semiconductor, and others in Shanghai suggest subsidies are yielding results, creating pressure to sustain them."
+            },
+            "uncertainty_factors": {
+                "fiscal_constraints": "A slowing economy or budget reallocations (e.g., toward AI or renewables) could reduce subsidy budgets.",
+                "international_sanctions": "Escalating U.S./EU restrictions on semiconductor exports might limit Shanghai’s access to advanced equipment, reducing subsidy effectiveness.",
+                "policy_optimization": "Subsidy criteria could tighten to focus on cutting-edge projects (e.g., 14nm nodes or below), excluding lower-tier investments."
+            },
+            "evidence_and_indicators": {
+                "recent_announcements": "Shanghai’s 2023 Action Plan for Integrated Circuits reiterated support for semiconductor projects, though specific subsidy rates were not updated.",
+                "project_investments": "In 2023, Shanghai-based chipmakers secured $7B+ in state-backed funding, signaling continued fiscal backing.",
+                "national_fund_allocations": "China’s Big Fund III raised $45B in 2024, with Shanghai-based firms expected to receive significant allocations."
+            }
+        },
+        "recommendation": [
+            "Monitor Shanghai Municipal Commission of Economy and Informatization statements for subsidy renewals.",
+            "Track semiconductor capex announcements in Shanghai’s Pudong and Lingang zones.",
+            "Analyze China’s export controls on gallium/germanium (used in chips) for indirect policy signals.",
+            "Watch for U.S. Treasury responses to Chinese subsidies under the CHIPS Act’s “guardrails” clause."
+        ]
+    },
+    {
+        "id": 95,
+        "question": "Will China reverse its ban on bitcoin mining and trading before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.9
+        },
+        "rationale": {
+            "current_context": {
+                "national_regulatory_stance": "China’s 2021 blanket ban on cryptocurrency mining and trading was driven by financial risk control, energy consumption concerns, and alignment with its digital yuan (eCBDC) ambitions. The policy remains strictly enforced.",
+                "geopolitical_priorities": "China prioritizes financial stability and capital controls. Cryptocurrencies are seen as threats to monetary sovereignty and tools for circumventing capital flight restrictions.",
+                "environmental_policy": "Bitcoin mining’s high energy consumption conflicts with China’s carbon neutrality goals, especially after the 2021 crackdown on coal-powered mining regions like Inner Mongolia."
+            },
+            "key_factors": {
+                "digital_yuan_promotion": "The People’s Bank of China (PBOC) continues to expand the e-CNY pilot, aiming to dominate the digital payments landscape. Reversing the crypto ban would undermine this strategic initiative.",
+                "financial_risk_aversion": "Cryptocurrencies are viewed as speculative and destabilizing, conflicting with Beijing’s emphasis on systemic financial control post-Evergrande crisis.",
+                "regulatory_inertia": "China’s policy reversals on high-profile bans are rare unless tied to top leadership directives, which currently favor blockchain infrastructure over decentralized crypto assets."
+            },
+            "uncertainty_factors": {
+                "economic_pressure": "A prolonged economic downturn could spur exploration of alternative revenue streams, though crypto is unlikely to be prioritized over sectors like manufacturing or AI.",
+                "global_crypto_adoption": "If major economies (e.g., U.S., EU) formalize crypto frameworks, China might reassess, but ideological opposition to decentralized systems remains entrenched.",
+                "underground_mining_resurgence": "Reports of covert mining operations persist, but these are targeted for shutdowns rather than prompting policy relaxation."
+            },
+            "evidence_and_indicators": {
+                "recent_enforcement_actions": "In 2023, Sichuan and Yunnan provinces dismantled illegal mining farms, signaling sustained enforcement.",
+                "central_bank_statements": "PBOC reiterated in Q1 2024 that crypto trading remains illegal and pledged to 'maintain high-pressure regulation.'",
+                "state_media_narratives": "Xinhua and People’s Daily continue publishing anti-crypto articles, emphasizing risks like money laundering and energy waste.",
+                "digital_yuan_expansion": "e-CNY trials expanded to 23 cities in 2023, with transactions surpassing $250B, reducing incentives to accommodate competitors like Bitcoin."
+            }
+        },
+        "recommendation": [
+            "Monitor PBOC and MIIT policy statements for any rare shifts in crypto rhetoric.",
+            "Track energy consumption data in regions historically tied to mining (e.g., Sichuan hydropower usage).",
+            "Analyze China’s stance in global crypto regulatory forums (e.g., FATF).",
+            "Observe Hong Kong’s crypto regulatory experiments for spillover effects, though Beijing treats it as a separate jurisdiction."
+        ]
+    },
+    {
+        "id": 96,
+        "question": "Will China get involved in the Russo-Ukrainian conflict by 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.88
+        },
+        "rationale": {
+            "current_context": {
+                "non_intervention_doctrine": "China adheres to a long-standing policy of non-interference in other states' internal affairs, prioritizing sovereignty and territorial integrity as core diplomatic principles.",
+                "strategic_partnership_with_russia": "While China maintains economic and geopolitical ties with Russia, it has avoided direct military collaboration in Ukraine to prevent secondary sanctions and preserve relations with the EU.",
+                "economic_priorities": "China’s focus on post-pandemic economic recovery and Taiwan/South China Sea tensions limits appetite for entanglement in Eastern Europe."
+            },
+            "key_factors": {
+                "diplomatic_balancing": "China positions itself as a neutral mediator (e.g., 2023 peace proposal), seeking to leverage the conflict to enhance global influence without taking sides.",
+                "sanction_avoidance": "Direct involvement risks triggering Western sanctions, which could destabilize China’s export-dependent economy and tech sector.",
+                "global_image_management": "Overt support for Russia would damage China’s relationships with developing nations that oppose the invasion, undermining its 'Global South' leadership aspirations."
+            },
+            "uncertainty_factors": {
+                "russian_collapse_scenario": "A sudden Russian military/political collapse might force China to reconsider aid to prevent a U.S.-aligned government in Moscow.",
+                "taiwan_contingency": "Escalation over Taiwan could redirect China’s strategic focus, reducing bandwidth for Ukraine engagement.",
+                "nato_expansion": "Perceived NATO overreach (e.g., deeper involvement in Asia) might provoke indirect Chinese support for Russia via arms sales or sanctions evasion."
+            },
+            "evidence_and_indicators": {
+                "trade_data": "China-Russia trade hit $240B in 2023, including dual-use goods (microchips, drones), but no confirmed lethal weapon transfers.",
+                "diplomatic_statements": "Xi Jinping’s May 2024 speech reiterated calls for Ukraine ceasefire but avoided condemning Russia’s territorial claims.",
+                "multilateral_actions": "China abstained from UN votes condemning Russia’s invasion but blocked no resolutions outright.",
+                "military_posturing": "No PLA deployments or joint exercises with Russia near Ukraine; focus remains on Indo-Pacific."
+            }
+        },
+        "recommendation": [
+            "Monitor China-Russia trade disclosures for shifts in dual-use exports (e.g., semiconductors, drones).",
+            "Track Xi-Putin communications for coded support signals (e.g., 'no-limits partnership' rhetoric).",
+            "Analyze China’s participation in Ukraine reconstruction talks for economic leverage opportunities.",
+            "Observe PLA mobilization near Taiwan as proxy for strategic bandwidth allocation."
+        ]
+    },
+    {
+        "id": 97,
+        "question": "Will Peter Daszak be the president of EcoHealth Alliance on January 1, 2024?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.8
+        },
+        "rationale": {
+            "current_context": {
+                "organizational_leadership": "Peter Daszak has been president of EcoHealth Alliance since its inception in 2010, with no public announcements of resignation or succession planning as of October 2023.",
+                "controversy_and_scrutiny": "EcoHealth Alliance faced intense scrutiny over its NIH-funded research collaborations (e.g., Wuhan Institute of Virology), but Daszak has retained leadership despite congressional investigations and media criticism.",
+                "mission_alignment": "Daszak’s expertise in zoonotic disease research aligns with EcoHealth’s focus on pandemic prevention, incentivizing organizational continuity."
+            },
+            "key_factors": {
+                "institutional_stability": "No board-level changes or public pressure for leadership turnover have been reported, suggesting stability in Daszak’s role.",
+                "funding_dependencies": "EcoHealth’s reliance on federal grants and partnerships may favor retaining Daszak, given his established networks and grant-management experience.",
+                "lack_of_successor": "No clear successor has been publicly identified, reducing the likelihood of abrupt leadership changes."
+            },
+            "uncertainty_factors": {
+                "ongoing_investigations": "Congressional probes into COVID-19 origins could intensify pressure for accountability, potentially prompting resignations.",
+                "public_backlash": "Heightened politicization of pandemic research might strain donor relations, forcing organizational restructuring.",
+                "personal_decisions": "Daszak could voluntarily step down to mitigate reputational risks, though no indications exist as of 2023."
+            },
+            "evidence_and_indicators": {
+                "recent_statements": "Daszak remains listed as president on EcoHealth’s official website and participated in a September 2023 press briefing on bat coronavirus research.",
+                "grant_activity": "EcoHealth continues to secure NIH funding (e.g., August 2023 grant renewal for Southeast Asia pathogen surveillance), implying operational normalcy.",
+                "media_coverage": "Major outlets (e.g., NYT, Science) referenced Daszak as president in October 2023 articles, with no mention of pending departures."
+            }
+        },
+        "recommendation": [
+            "Monitor EcoHealth Alliance’s leadership page and press releases for updates.",
+            "Track congressional hearings or NIH reports addressing EcoHealth’s management.",
+            "Analyze Daszak’s public engagements (e.g., conferences, interviews) for continuity signals.",
+            "Review IRS 990 filings for executive compensation or board member changes."
+        ]
+    },
+    {
+        "id": 98,
+        "question": "Will Kim Jong-un remain the de facto leader of North Korea until (at least) January 1, 2024?",
+        "ground_truth": "yes",
+        "prediction": {
+            "answer": true,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "hereditary_leadership": "North Korea’s political system is built around the Kim family dynasty, with Kim Jong-un consolidating power since 2011. No public succession plans or challenges have emerged.",
+                "regime_control": "The regime maintains strict control over the military, state media, and internal security, suppressing dissent and ensuring loyalty.",
+                "recent_public_appearances": "Kim has been visibly active in 2023, overseeing missile tests and diplomatic engagements, signaling stable leadership."
+            },
+            "key_factors": {
+                "institutional_stability": "The Workers’ Party of Korea and military leadership remain aligned with Kim, with no reported factional disputes threatening his authority.",
+                "propaganda_and_cult_of_personality": "State media continues to reinforce Kim’s image as an infallible leader, critical for maintaining public legitimacy.",
+                "lack_of_viable_successors": "While Kim’s sister, Kim Yo-jong, holds influence, there is no declared heir, reducing immediate succession risks."
+            },
+            "uncertainty_factors": {
+                "health_concerns": "Kim’s history of obesity and reported health issues (e.g., 2020 speculation about cardiovascular problems) could pose sudden risks.",
+                "military_discontent": "A catastrophic economic collapse or failed military provocations might strain loyalty among elites, though this is currently unlikely.",
+                "external_pressure": "Escalating sanctions or U.S./South Korea military posturing could destabilize the regime, but Pyongyang has historically adapted to such pressures."
+            },
+            "evidence_and_indicators": {
+                "state_media_reports": "KCNA regularly features Kim directing military and policy activities, most recently in September 2023 missile launches.",
+                "international_relations": "China and Russia continue diplomatic and economic engagement, tacitly reinforcing Kim’s legitimacy.",
+                "purge_absence": "No high-profile purges or executions in 2023, suggesting relative internal stability compared to earlier years."
+            }
+        },
+        "recommendation": [
+            "Monitor North Korean state media for changes in Kim’s public visibility or rhetoric.",
+            "Analyze defector reports and satellite imagery for signs of elite unrest or military mobilization.",
+            "Track China-North Korea trade data for economic stability indicators.",
+            "Observe South Korean intelligence assessments for warnings about leadership changes."
+        ]
+    },
+    {
+        "id": 99,
+        "question": "Will Google block third-party cookies on Chrome before 2024?",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.9
+        },
+        "rationale": {
+            "current_context": {
+                "google_announcements": "Google has delayed third-party cookie deprecation multiple times, most recently confirming in July 2023 that the phase-out will begin in Q1 2024 (1% of users) and scale through Q3 2024.",
+                "regulatory_engagement": "The UK Competition and Markets Authority (CMA) is overseeing Google’s Privacy Sandbox rollout to prevent anti-competitive effects, requiring compliance checks before full implementation.",
+                "industry_preparation": "Advertisers and developers are still testing Privacy Sandbox APIs (e.g., Topics, FLEDGE), with full industry readiness unlikely before 2024."
+            },
+            "key_factors": {
+                "timeline_commitments": "Google’s public timeline explicitly states 2024 for third-party cookie blocking, with no pre-2024 full rollout announced.",
+                "regulatory_hurdles": "CMA or EU antitrust scrutiny could theoretically delay the timeline further, but Google has aligned its schedule with regulator feedback.",
+                "technical_complexity": "Chrome’s scale (65% browser market share) demands extensive testing to avoid disrupting ad ecosystems, which Google is pacing for 2024."
+            },
+            "uncertainty_factors": {
+                "accelerated_testing": "An earlier-than-expected 1% user test in late 2023 could signal progress, but blocking would still not scale until 2024.",
+                "legal_challenges": "A sudden regulatory injunction (e.g., from ongoing EU investigations) might pause plans, though this is unlikely before 2024.",
+                "security_issues": "Critical vulnerabilities in Privacy Sandbox tools could delay the timeline, but no such flaws have been reported publicly."
+            },
+            "evidence_and_indicators": {
+                "chromium_documentation": "Chromium project updates show Privacy Sandbox features targeting 2024 releases.",
+                "google_developer_communications": "Q3 2023 developer guides emphasize 2024 preparation, with no mention of pre-2024 blocking.",
+                "ad_industry_reports": "IAB and ANA reports continue to reference 2024 as the key deadline for cookie deprecation."
+            }
+        },
+        "recommendation": [
+            "Monitor Chromium blog and Google’s Privacy Sandbox timeline for official updates.",
+            "Track CMA and EU regulatory statements for approval or delays.",
+            "Audit ad-tech stack compatibility with Privacy Sandbox APIs.",
+            "Analyze Chrome beta releases for early cookie-blocking tests."
+        ]
+
+    },
+    {
+        "id": 100,
+        "question": "Will copyright of at least one of the depictions of Mickey Mouse be extended beyond the current deadline of January 1, 2024",
+        "ground_truth": "no",
+        "prediction": {
+            "answer": false,
+            "confidence": 0.95
+        },
+        "rationale": {
+            "current_context": {
+                "copyright_history": "Mickey Mouse’s earliest depiction in 'Steamboat Willie' (1928) is set to enter the public domain on January 1, 2024, under U.S. copyright law (95-year term for pre-1978 works).",
+                "disney_lobbying_efforts": "Disney historically lobbied for the 1998 Copyright Term Extension Act, but no significant legislative push for further extensions has emerged since.",
+                "legal_precedents": "Congress has not extended copyright terms since 1998, and public domain advocates strongly oppose further extensions."
+            },
+            "key_factors": {
+                "statutory_deadline": "The 95-year term for 'Steamboat Willie' expires on January 1, 2024, with no active bills in Congress proposing an extension.",
+                "political_climate": "Current bipartisan skepticism of corporate copyright extensions and focus on antitrust/consumer issues reduce legislative appetite for renewal.",
+                "disney_strategy": "Disney has shifted focus to trademark protections (e.g., branding, logos) to retain control over Mickey Mouse, which are unaffected by copyright expiration."
+            },
+            "uncertainty_factors": {
+                "last_minute_legislation": "A surprise legislative effort could theoretically delay expiration, but Congress has shown no interest in 2023-2024.",
+                "litigation_loopholes": "Disney could attempt lawsuits to block public domain use (e.g., trademark claims), but this does not extend copyright itself.",
+                "international_copyrights": "Some international jurisdictions may retain longer terms, but U.S. law governs the primary commercial market."
+            },
+            "evidence_and_indicators": {
+                "congressional_records": "No copyright extension bills introduced in the 118th Congress (2023-2024).",
+                "disney_public_statements": "Disney has not publicly advocated for copyright extensions since 2018.",
+                "legal_commentary": "Scholars (e.g., Rebecca Tushnet, Lawrence Lessig) widely assert the 2024 expiration as inevitable."
+            }
+        },
+        "recommendation": [
+            "Monitor U.S. Copyright Office and Congressional records for last-minute legislative activity.",
+            "Track Disney’s legal filings for trademark-based challenges to public domain usage.",
+            "Review international copyright laws for jurisdiction-specific protections.",
+            "Analyze public domain derivative works post-2024 to assess enforcement trends."
         ]
     }
 ]

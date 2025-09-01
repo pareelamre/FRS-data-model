@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="300">
+<text x="80.0" y="20" text-anchor="middle" font-size="16">Answer Distribution</text>
+<rect x="20" y="60.0" width="40" height="200.0" fill="steelblue" />
+<text x="40.0" y="280" text-anchor="middle" font-size="12">no</text>
+<text x="40.0" y="55.0" text-anchor="middle" font-size="12">391.00</text>
+<rect x="80" y="145.93350383631713" width="40" height="114.06649616368287" fill="steelblue" />
+<text x="100.0" y="280" text-anchor="middle" font-size="12">yes</text>
+<text x="100.0" y="140.93350383631713" text-anchor="middle" font-size="12">223.00</text>
+</svg>

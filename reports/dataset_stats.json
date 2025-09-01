@@ -1,0 +1,10 @@
+{
+  "num_questions": 614,
+  "answer_counts": {
+    "no": 391,
+    "yes": 223
+  },
+  "avg_question_length_chars": 80.77524429967427,
+  "avg_article_length_words": 1353.926049023681,
+  "avg_articles_per_question": 3.920195439739414
+}

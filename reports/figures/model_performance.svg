@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300">
+<text x="160.0" y="20" text-anchor="middle" font-size="16">Model Performance</text>
+<text x="80.0" y="280" text-anchor="middle" font-size="12">Accuracy</text>
+<rect x="20" y="92.87671232876713" width="40" height="167.12328767123287" fill="steelblue" />
+<text x="40.0" y="87.87671232876713" text-anchor="middle" font-size="10">0.84</text>
+<rect x="60" y="70.3896103896104" width="40" height="189.6103896103896" fill="orange" />
+<text x="80.0" y="65.3896103896104" text-anchor="middle" font-size="10">0.95</text>
+<text x="220.0" y="280" text-anchor="middle" font-size="12">Precision</text>
+<rect x="160" y="138.26086956521738" width="40" height="121.73913043478262" fill="steelblue" />
+<text x="180.0" y="133.26086956521738" text-anchor="middle" font-size="10">0.61</text>
+<rect x="200" y="92.0" width="40" height="168.0" fill="orange" />
+<text x="220.0" y="87.0" text-anchor="middle" font-size="10">0.84</text>
+<text x="360.0" y="280" text-anchor="middle" font-size="12">Recall</text>
+<rect x="300" y="95.29411764705884" width="40" height="164.70588235294116" fill="steelblue" />
+<text x="320.0" y="90.29411764705884" text-anchor="middle" font-size="10">0.82</text>
+<rect x="340" y="60.0" width="40" height="200.0" fill="orange" />
+<text x="360.0" y="55.0" text-anchor="middle" font-size="10">1.00</text>
+<text x="500.0" y="280" text-anchor="middle" font-size="12">F1</text>
+<rect x="440" y="120.0" width="40" height="140.0" fill="steelblue" />
+<text x="460.0" y="115.0" text-anchor="middle" font-size="10">0.70</text>
+<rect x="480" y="77.39130434782606" width="40" height="182.60869565217394" fill="orange" />
+<text x="500.0" y="72.39130434782606" text-anchor="middle" font-size="10">0.91</text>
+<rect x="200" y="30" width="10" height="10" fill="steelblue" />
+<text x="215" y="40" font-size="12">Llama-4-Scout-17B</text>
+<rect x="200" y="45" width="10" height="10" fill="orange" />
+<text x="215" y="55" font-size="12">DeepSeek-R1</text>
+</svg>

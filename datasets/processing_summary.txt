@@ -1,0 +1,25 @@
+DATASET PROCESSING SUMMARY
+========================================
+
+Generated: 2025-09-01 11:32:10
+Total records: 300
+
+SOURCE DISTRIBUTION:
+--------------------
+  DeepSeek-R1: 100 records
+  LLaMA-3.3-70B: 100 records
+  LLaMA-4-Scout-17B: 100 records
+
+BASIC STATISTICS:
+--------------------
+Average question length: 80.1 characters
+Average background length: 1297.3 characters
+Average rationale length: 1297.3 characters
+Average total text length: 2674.7 characters
+
+FEATURE STATISTICS:
+--------------------
+Records with conditionals: 57 (19.0%)
+Records with confidence markers: 123 (41.0%)
+Records with temporal expressions: 298 (99.3%)
+Records with numerical probabilities: 37 (12.3%)

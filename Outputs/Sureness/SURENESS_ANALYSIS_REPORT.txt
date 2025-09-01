@@ -1,0 +1,180 @@
+"""
+Sureness Score Analysis - Final Report
+=====================================
+
+Generated: August 14, 2025
+Analysis: Nuanced Sureness Score from Modal & Hedging Language
+
+OVERVIEW
+--------
+This analysis implements a sophisticated rule-based system to extract continuous 
+sureness scores (0-1) from model rationales by analyzing modal verbs, certainty 
+expressions, intensifiers, hedges, numerical probabilities, negation, and conditionals.
+
+METHODOLOGY
+-----------
+The sureness extractor employs a compositional scoring approach:
+
+1. LEXICON-BASED SCORING:
+   - High certainty modals (0.8-0.95): will, must, certainly, definitely
+   - Medium certainty modals (0.6-0.8): should, would, likely, probably  
+   - Low certainty modals (0.3-0.5): may, might, could, possibly
+   - Certainty verbs/adjectives with empirically-derived weights
+   - Intensifiers (+0.03 to +0.10): highly, very, extremely
+   - Downtoners (-0.04 to -0.08): somewhat, slightly, barely
+
+2. CONTEXTUAL ADJUSTMENTS:
+   - Negation detection within 3-token windows (flips contribution)
+   - Hedge penalties (-0.04 each, capped at -0.15)
+   - Conditional penalties (-0.05 each, capped at -0.15)
+   - Numerical probability integration (30% → 0.30 score)
+
+3. SCORING ALGORITHM:
+   - Base score: numerical probability mean or 0.5 neutral
+   - Cue aggregation: weighted contributions with convergence factor
+   - Modifier application: intensifiers and hedges
+   - Contextual penalties: negation and conditionals
+   - Final clamping to [0,1] range
+
+DATASET RESULTS
+---------------
+Total Samples: 300 (100 per model)
+Models: DeepSeek-R1, LLaMA-3.3-70B, LLaMA-4-Scout-17B
+
+SURENESS DISTRIBUTION:
+- Mean Score: 0.511 ± 0.152
+- Median Score: 0.500
+- Range: 0.000 - 1.000
+
+LABEL DISTRIBUTION:
+- High sureness (>0.7): 27 samples (9.0%)
+- Medium sureness (0.4-0.7): 214 samples (71.3%)  
+- Low sureness (<0.4): 59 samples (19.7%)
+
+MODEL COMPARISON:
+LLaMA-3.3-70B: 0.527 ± 0.158 (highest mean sureness)
+LLaMA-4-Scout-17B: 0.505 ± 0.155  
+DeepSeek-R1: 0.500 ± 0.142 (lowest mean sureness)
+
+LINGUISTIC ANALYSIS
+-------------------
+MODAL EXPRESSION USAGE:
+- Total modal expressions: 1,128 across all samples
+- Average per sample: 3.76 modals
+- Low certainty modals dominate: 68.4% of all modals
+- Medium certainty: 21.4%, High certainty: 10.2%
+
+TOP CERTAINTY EXPRESSIONS:
+1. could: 406 occurrences (low certainty)
+2. may: 190 occurrences (low certainty)
+3. would: 138 occurrences (medium certainty)
+4. potentially: 108 occurrences (low certainty)
+5. likely: 76 occurrences (medium certainty)
+
+LINGUISTIC MODIFIERS:
+- Hedging: 26.3% of samples contain hedge words
+- Intensifiers: 5.0% of samples (rare but impactful)
+- Negation: 20.7% of samples with negated expressions
+- Conditionals: 18.7% of samples with conditional structures
+
+NUMERICAL PROBABILITIES:
+- Present in 11.7% of samples (35 total)
+- Mean probability: 42.5%
+- Range: 11% - 99%
+
+MODEL-SPECIFIC INSIGHTS
+-----------------------
+DeepSeek-R1:
+- Most conservative in modal usage (3.17 avg per sample)
+- Highest conditional usage (23.0%)
+- Balanced hedge usage (24.0%)
+
+LLaMA-3.3-70B:  
+- Highest modal density (4.58 avg per sample)
+- Most frequent hedging (30.0%)
+- Moderate conditional usage (17.0%)
+
+LLaMA-4-Scout-17B:
+- Moderate modal usage (3.53 avg per sample)  
+- Balanced linguistic patterns
+- Lowest conditional usage (16.0%)
+
+CORRELATIONS
+------------
+Sureness vs Usefulness: r = -0.120 (weak negative)
+- Suggests that higher certainty may not always correlate with higher usefulness
+- Could indicate over-confidence in less useful predictions
+
+VALIDATION RESULTS
+------------------
+Unit Test Performance: 5/5 tests passed
+
+✅ "It will likely pass" → 0.760 (expected >0.7)
+✅ "It might possibly fail" → 0.400 (expected <0.45)  
+✅ "There is a 70% chance" → 0.700 (expected ≈0.70)
+✅ "It will not pass" → 0.140 (expected <0.4)
+✅ "If X, then Y might happen" → 0.370 (expected <0.5)
+
+RESEARCH IMPLICATIONS  
+--------------------
+1. UNCERTAINTY QUANTIFICATION:
+   - Models exhibit predominantly medium uncertainty (71.3%)
+   - Low uncertainty more common than high uncertainty
+   - Suggests appropriate epistemic humility in forecasting
+
+2. MODEL DIFFERENCES:
+   - LLaMA-3.3-70B shows highest sureness and modal density
+   - DeepSeek-R1 most conservative in certainty expression  
+   - Systematic differences in uncertainty communication styles
+
+3. LINGUISTIC PATTERNS:
+   - Heavy reliance on low-certainty modals ("could", "may")
+   - Hedging strategies common across all models
+   - Conditional reasoning present but not dominant
+
+4. METHODOLOGICAL CONTRIBUTIONS:
+   - Compositional scoring captures linguistic nuance
+   - Contextual adjustments improve accuracy
+   - Scalable rule-based approach without GPU dependencies
+
+APPLICATIONS
+-----------
+- Confidence calibration assessment
+- Model comparison for uncertainty expression
+- Reliability analysis for forecasting systems
+- Integration with existing evaluation metrics
+- Correlation studies with prediction accuracy
+
+DELIVERABLES
+-----------
+✅ sureness_extractor.py - Main extraction module
+✅ combined_with_sureness.csv - Enhanced dataset with sureness scores
+✅ Visualization suite in Outputs/Sureness/:
+   - sureness_kde_by_model.png - Distribution overlays
+   - sureness_means_by_model.png - Model comparison bars
+✅ CLI interface for batch processing
+✅ Comprehensive component tracking and JSON logging
+✅ Unit test validation suite
+
+FUTURE ENHANCEMENTS
+------------------
+- Integration with ground truth for calibration curves
+- Learning-based refinement using logistic regression
+- Cross-domain validation on different text types
+- Temporal dynamics analysis of uncertainty patterns
+- Advanced sentence-level weighting algorithms
+
+TECHNICAL SPECIFICATIONS
+------------------------
+Dependencies: pandas, numpy, matplotlib, seaborn, scipy
+Performance: ~300 samples processed in <30 seconds
+Memory: Lightweight rule-based approach
+Output: 12 new columns + detailed component tracking
+Format: Research-grade visualizations (300 DPI)
+
+========================================
+Report Generated: August 14, 2025
+Version: 1.0
+Contact: Research Analysis Framework
+========================================
+"""

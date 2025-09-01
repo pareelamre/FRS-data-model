@@ -1,0 +1,218 @@
+DETAILED PEARSON CORRELATION ANALYSIS REPORT
+============================================================
+
+Generated: 2025-08-13 18:46:29
+Dataset: 300 samples across 3 models
+Variables analyzed: 33 numeric features
+
+EXECUTIVE SUMMARY
+--------------------
+• Total variable pairs examined: 528
+• Statistically significant correlations: 230 (43.6%)
+• Positive correlations: 267 (50.6%)
+• Negative correlations: 261 (49.4%)
+• Mean absolute correlation: 0.145
+• Strongest correlation: 1.000
+
+CORRELATION STRENGTH DISTRIBUTION
+-----------------------------------
+• Very Weak: 468 (88.6%)
+• Weak: 37 (7.0%)
+• Moderate: 17 (3.2%)
+• Very Strong: 3 (0.6%)
+• Strong: 3 (0.6%)
+
+EFFECT SIZE DISTRIBUTION (Cohen's Conventions)
+---------------------------------------------
+• Negligible: 275 (52.1%)
+• Small: 193 (36.6%)
+• Medium: 37 (7.0%)
+• Large: 23 (4.4%)
+
+TOP 15 STRONGEST CORRELATIONS
+------------------------------
+ 1. has_timeframe <-> uncertainty_sources_count
+    r =  1.000***, p = 0.0000
+    Strength: Very Strong, Effect Size: Large
+
+ 2. rationale_length_chars <-> rationale_length_words
+    r =  0.983***, p = 0.0000
+    Strength: Very Strong, Effect Size: Large
+
+ 3. causal_present <-> causal_frequency
+    r =  0.966***, p = 0.0000
+    Strength: Very Strong, Effect Size: Large
+
+ 4. prediction_has_qualifier <-> prediction_categorical
+    r = -0.885***, p = 0.0000
+    Strength: Strong, Effect Size: Large
+
+ 5. numbers_count <-> dates_count
+    r =  0.807***, p = 0.0000
+    Strength: Strong, Effect Size: Large
+
+ 6. uncertainty_present <-> uncertainty_frequency
+    r =  0.790***, p = 0.0000
+    Strength: Strong, Effect Size: Large
+
+ 7. rationale_length_words <-> unique_words_ratio
+    r = -0.674***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+ 8. temporal_present <-> usefulness_score
+    r =  0.661***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+ 9. rationale_length_sentences <-> avg_sentence_length
+    r = -0.656***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+10. rationale_length_chars <-> rationale_length_sentences
+    r =  0.640***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+11. prediction_confidence <-> prediction_categorical
+    r =  0.613***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+12. rationale_length_chars <-> named_entities_count
+    r =  0.599***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+13. rationale_length_words <-> named_entities_count
+    r =  0.598***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+14. conditions_present <-> usefulness_score
+    r =  0.590***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+15. rationale_length_chars <-> unique_words_ratio
+    r = -0.584***, p = 0.0000
+    Strength: Moderate, Effect Size: Large
+
+STRONGEST POSITIVE CORRELATIONS (r > 0.5)
+----------------------------------------
+• has_timeframe <-> uncertainty_sources_count
+  r = 1.000*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_chars <-> rationale_length_words
+  r = 0.983*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• causal_present <-> causal_frequency
+  r = 0.966*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• numbers_count <-> dates_count
+  r = 0.807*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• uncertainty_present <-> uncertainty_frequency
+  r = 0.790*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• temporal_present <-> usefulness_score
+  r = 0.661*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_chars <-> rationale_length_sentences
+  r = 0.640*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• prediction_confidence <-> prediction_categorical
+  r = 0.613*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_chars <-> named_entities_count
+  r = 0.599*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_words <-> named_entities_count
+  r = 0.598*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• conditions_present <-> usefulness_score
+  r = 0.590*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• conditions_present <-> condition_frequency
+  r = 0.578*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_words <-> rationale_length_sentences
+  r = 0.569*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• dates_count <-> temporal_present
+  r = 0.539*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• uncertainty_frequency <-> confidence_frequency
+  r = 0.528*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• confidence_present <-> confidence_frequency
+  r = 0.524*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_words <-> modality_frequency
+  r = 0.521*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+• rationale_length_sentences <-> named_entities_count
+  r = 0.511*** (p = 0.0000)
+  Interpretation: Strong positive relationship - as one increases, the other tends to increase
+
+STRONGEST NEGATIVE CORRELATIONS (r < -0.5)
+----------------------------------------
+• prediction_has_qualifier <-> prediction_categorical
+  r = -0.885*** (p = 0.0000)
+  Interpretation: Strong negative relationship - as one increases, the other tends to decrease
+
+• rationale_length_words <-> unique_words_ratio
+  r = -0.674*** (p = 0.0000)
+  Interpretation: Strong negative relationship - as one increases, the other tends to decrease
+
+• rationale_length_sentences <-> avg_sentence_length
+  r = -0.656*** (p = 0.0000)
+  Interpretation: Strong negative relationship - as one increases, the other tends to decrease
+
+• rationale_length_chars <-> unique_words_ratio
+  r = -0.584*** (p = 0.0000)
+  Interpretation: Strong negative relationship - as one increases, the other tends to decrease
+
+• question_type_binary <-> question_complexity
+  r = -0.544*** (p = 0.0000)
+  Interpretation: Strong negative relationship - as one increases, the other tends to decrease
+
+POTENTIAL METRIC REDUNDANCIES (r > 0.8)
+----------------------------------------
+The following metric pairs show very high correlations and may be measuring
+similar constructs. Consider removing one from each pair to reduce redundancy:
+
+• has_timeframe <-> uncertainty_sources_count (r = 1.000)
+• rationale_length_chars <-> rationale_length_words (r = 0.983)
+• causal_present <-> causal_frequency (r = 0.966)
+• prediction_has_qualifier <-> prediction_categorical (r = -0.885)
+• numbers_count <-> dates_count (r = 0.807)
+
+INTERPRETATION GUIDELINES
+-------------------------
+Correlation Strength (Cohen's conventions):
+• 0.10 - 0.29: Small effect
+• 0.30 - 0.49: Medium effect
+• 0.50 - 1.00: Large effect
+
+Statistical Significance:
+• * p < 0.05 (significant)
+• ** p < 0.01 (highly significant)
+• *** p < 0.001 (very highly significant)
+
+Practical Implications:
+• Strong positive correlations suggest metrics measure similar constructs
+• Strong negative correlations indicate inverse relationships
+• Very high correlations (r > 0.8) may indicate redundancy
+• Non-significant correlations suggest independence between metrics
+• Consider factor analysis if many strong correlations exist

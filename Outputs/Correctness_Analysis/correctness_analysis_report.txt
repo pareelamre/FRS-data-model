@@ -1,0 +1,40 @@
+CORRECTNESS ANALYSIS REPORT
+==================================================
+
+Analysis Date: 2025-08-13 16:36:27
+Significance Threshold: 0.05
+
+
+MODEL: DeepSeek-R1
+------------------------------
+Total Samples: 100
+Correct Answers: 41
+Incorrect Answers: 59
+Accuracy: 0.410
+
+SIGNIFICANT METRICS (p < 0.05):
+  • named_entities_count: Correct answers have lower scores (p=0.0196, effect size=0.496)
+  • rationale_length: Correct answers have lower scores (p=0.0077, effect size=0.662)
+
+
+MODEL: LLaMA-3.3-70B
+------------------------------
+Total Samples: 100
+Correct Answers: 31
+Incorrect Answers: 69
+Accuracy: 0.310
+
+SIGNIFICANT METRICS (p < 0.05):
+  • temporal_present: Correct answers have higher scores (p=0.0123, effect size=0.538)
+
+
+MODEL: LLaMA-4-Scout-17B
+------------------------------
+Total Samples: 100
+Correct Answers: 33
+Incorrect Answers: 67
+Accuracy: 0.330
+
+SIGNIFICANT METRICS (p < 0.05):
+  • rationale_length: Correct answers have lower scores (p=0.0408, effect size=0.640)
+

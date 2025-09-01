@@ -1,0 +1,29 @@
+{
+  "total_responses": 3,
+  "valid_responses": 3,
+  "invalid_responses": 0,
+  "validation_rate": 1.0,
+  "template_performance": {
+    "question_only": {
+      "total": 1,
+      "valid": 1,
+      "validation_rate": 1.0,
+      "answer_extraction_rate": 1.0
+    },
+    "json_basic": {
+      "total": 1,
+      "valid": 1,
+      "validation_rate": 1.0,
+      "answer_extraction_rate": 1.0
+    },
+    "json_components": {
+      "total": 1,
+      "valid": 1,
+      "validation_rate": 1.0,
+      "answer_extraction_rate": 1.0
+    }
+  },
+  "common_errors": {},
+  "answer_extraction_rate": 1.0,
+  "rationale_extraction_rate": 1.0
+}

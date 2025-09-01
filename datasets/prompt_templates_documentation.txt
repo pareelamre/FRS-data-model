@@ -1,0 +1,232 @@
+PROMPT ENGINEERING TEMPLATES DOCUMENTATION
+==================================================
+
+Template: question_only
+Type: Q
+Requires Examples: False
+JSON Output: False
+Components: None
+Template:
+Question: {question}
+
+Please provide your prediction (yes/no) and brief reasoning.
+----------------------------------------
+
+Template: question_background
+Type: Q+B
+Requires Examples: False
+JSON Output: False
+Components: None
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Please provide your prediction (yes/no) and reasoning based on the background information.
+----------------------------------------
+
+Template: question_background_news
+Type: Q+B+News
+Requires Examples: False
+JSON Output: False
+Components: None
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Please provide your prediction (yes/no) and reasoning based on all available information.
+----------------------------------------
+
+Template: full_context
+Type: Q+B+News+R
+Requires Examples: False
+JSON Output: False
+Components: None
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Resolution Criteria:
+{resolution}
+
+Please provide your prediction (yes/no) and comprehensive reasoning considering all provided context.
+----------------------------------------
+
+Template: few_shot
+Type: Few-shot
+Requires Examples: True
+JSON Output: False
+Components: None
+Template:
+Here are some examples of similar forecasting questions and answers:
+
+{examples}
+
+Now, please answer the following question:
+
+Question: {question}
+Background: {background}
+News: {news}
+
+Please provide your prediction (yes/no) and reasoning following the pattern shown in the examples.
+----------------------------------------
+
+Template: rationale_framework
+Type: Rationale
+Requires Examples: False
+JSON Output: False
+Components: conditions, evidence, assumptions, uncertainty
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+When answering, please consider the following aspects:
+- Conditions: What conditions or scenarios could affect this outcome?
+- Evidence: What evidence supports or contradicts this prediction?
+- Assumptions: What key assumptions are you making?
+- Uncertainty: What are the main sources of uncertainty?
+
+Please provide your prediction (yes/no) and comprehensive rationale addressing these components.
+----------------------------------------
+
+Template: comprehensive_rationale
+Type: Rationale
+Requires Examples: False
+JSON Output: False
+Components: conditions, evidence, assumptions, uncertainty, confidence, timeframe, context, alternatives
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Please provide a thorough analysis considering:
+1. Conditions: What specific conditions could influence the outcome?
+2. Evidence: What supporting or contradicting evidence exists?
+3. Assumptions: What assumptions underlie your reasoning?
+4. Uncertainty: What are the key uncertainties and unknowns?
+5. Confidence: How confident are you in your prediction?
+6. Timeframe: How does timing affect your prediction?
+7. Context: What broader contextual factors matter?
+8. Alternatives: What alternative scenarios should be considered?
+
+Provide your prediction (yes/no) and detailed rationale addressing each component.
+----------------------------------------
+
+Template: json_basic
+Type: Components
+Requires Examples: False
+JSON Output: True
+Components: None
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Please respond in the following JSON format:
+
+{{
+  "answer": "yes/no",
+  "rationale": "Your detailed reasoning here"
+}}
+
+Make sure your response is valid JSON.
+----------------------------------------
+
+Template: json_components
+Type: Components
+Requires Examples: False
+JSON Output: True
+Components: conditions, evidence, assumptions, uncertainty, confidence
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Please respond in the following JSON format:
+
+{{
+  "answer": "yes/no",
+  "rationale": "Your overall reasoning",
+  "components": {{
+    "conditions": "Key conditions affecting the outcome",
+    "evidence": "Supporting or contradicting evidence",
+    "assumptions": "Key assumptions made",
+    "uncertainty": "Main sources of uncertainty",
+    "confidence": "Your confidence level and reasoning"
+  }}
+}}
+
+Ensure your response is valid JSON and addresses all components.
+----------------------------------------
+
+Template: json_comprehensive
+Type: Components
+Requires Examples: False
+JSON Output: True
+Components: conditions, evidence, assumptions, uncertainty, confidence, timeframe, context, alternatives
+Template:
+Question: {question}
+
+Background Information:
+{background}
+
+Recent News/Context:
+{news}
+
+Resolution Criteria:
+{resolution}
+
+Please provide a comprehensive analysis in the following JSON format:
+
+{{
+  "answer": "yes/no",
+  "rationale": "Your comprehensive reasoning",
+  "confidence_score": "0.0-1.0",
+  "components": {{
+    "conditions": "Specific conditions that could influence the outcome",
+    "evidence": "Evidence supporting or contradicting your prediction", 
+    "assumptions": "Key assumptions underlying your reasoning",
+    "uncertainty": "Primary sources of uncertainty and risk factors",
+    "confidence": "Explanation of your confidence level",
+    "timeframe": "How timing affects your prediction",
+    "context": "Relevant contextual factors",
+    "alternatives": "Alternative scenarios or outcomes to consider"
+  }},
+  "metadata": {{
+    "reasoning_depth": "superficial/moderate/deep",
+    "information_completeness": "low/medium/high",
+    "prediction_difficulty": "easy/moderate/hard"
+  }}
+}}
+
+Ensure your response is valid JSON.
+----------------------------------------
+

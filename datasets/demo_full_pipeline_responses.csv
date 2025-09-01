@@ -1,0 +1,73 @@
+original_index,template_name,prompt,response,is_valid,validation_errors,extracted_answer,extracted_rationale,cleaned_response,expected_format,component_conditions,component_evidence,component_assumptions,component_uncertainty,component_confidence
+0,question_only,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Please provide your prediction (yes/no) and brief reasoning.","Yes, I believe this will happen based on current trends and available evidence.",True,,yes,ed on current trends and available evidence.,"Yes, I believe this will happen based on current trends and available evidence.",text,,,,,
+1,json_basic,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please respond in the following JSON format:
+
+{
+  ""answer"": ""yes/no"",
+  ""rationale"": ""Your detailed reasoning here""
+}
+
+Make sure your response is valid JSON.","```json
+{
+  ""answer"": ""no"",
+  ""rationale"": ""The technical challenges and timeline constraints make this scenario unlikely within the given timeframe.""
+}
+```",True,,no,The technical challenges and timeline constraints make this scenario unlikely within the given timeframe.,"{
+  ""answer"": ""no"",
+  ""rationale"": ""The technical challenges and timeline constraints make this scenario unlikely within the given timeframe.""
+}",json,,,,,
+2,json_components,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please respond in the following JSON format:
+
+{
+  ""answer"": ""yes/no"",
+  ""rationale"": ""Your overall reasoning"",
+  ""components"": {
+    ""conditions"": ""Key conditions affecting the outcome"",
+    ""evidence"": ""Supporting or contradicting evidence"",
+    ""assumptions"": ""Key assumptions made"",
+    ""uncertainty"": ""Main sources of uncertainty"",
+    ""confidence"": ""Your confidence level and reasoning""
+  }
+}
+
+Ensure your response is valid JSON and addresses all components.","```json
+{
+  ""answer"": ""yes"",
+  ""rationale"": ""Climate models and current trends support this prediction."",
+  ""components"": {
+    ""conditions"": ""Current climate patterns continue"",
+    ""evidence"": ""Temperature records and climate model outputs"",
+    ""assumptions"": ""No major volcanic eruptions or solar events"",
+    ""uncertainty"": ""Natural climate variability could affect results"",
+    ""confidence"": ""High confidence based on scientific consensus""
+  }
+}
+```",True,,yes,Climate models and current trends support this prediction.,"{
+  ""answer"": ""yes"",
+  ""rationale"": ""Climate models and current trends support this prediction."",
+  ""components"": {
+    ""conditions"": ""Current climate patterns continue"",
+    ""evidence"": ""Temperature records and climate model outputs"",
+    ""assumptions"": ""No major volcanic eruptions or solar events"",
+    ""uncertainty"": ""Natural climate variability could affect results"",
+    ""confidence"": ""High confidence based on scientific consensus""
+  }
+}",json,Current climate patterns continue,Temperature records and climate model outputs,No major volcanic eruptions or solar events,Natural climate variability could affect results,High confidence based on scientific consensus

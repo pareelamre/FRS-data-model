@@ -1,0 +1,36 @@
+{
+  "prompt_types": {
+    "base_prompts": [
+      "question_only",
+      "question_background",
+      "question_background_news",
+      "full_context"
+    ],
+    "few_shot": [
+      "few_shot"
+    ],
+    "rationale_framework": [
+      "rationale_framework",
+      "comprehensive_rationale"
+    ],
+    "json_structured": [
+      "json_basic",
+      "json_components",
+      "json_comprehensive"
+    ]
+  },
+  "evaluation_metrics": {
+    "accuracy": "Correct predictions vs ground truth",
+    "rationale_quality": "Quality of reasoning provided",
+    "component_completeness": "Coverage of rationale components",
+    "json_validity": "Validity of JSON output format",
+    "response_length": "Length of generated responses",
+    "confidence_calibration": "Alignment of confidence with accuracy"
+  },
+  "comparison_dimensions": {
+    "context_amount": "Effect of adding more context (Q vs Q+B vs Q+B+News)",
+    "structure_impact": "Free-form vs structured JSON output",
+    "rationale_depth": "Basic vs comprehensive rationale frameworks",
+    "few_shot_benefit": "Performance gain from examples"
+  }
+}

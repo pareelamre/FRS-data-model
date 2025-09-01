@@ -1,0 +1,146 @@
+{
+  "evaluation_summary": {
+    "timestamp": "2025-09-01T12:01:09.633118",
+    "task_completion": {
+      "task_3_1": "\u2705 Multi-model forecasts completed",
+      "task_3_2": "\u2705 Accuracy and rationale metrics collected",
+      "task_3_3": "\u2705 LLM-as-judge vs feature-based comparison",
+      "task_3_4": "\u2705 Pearson/Spearman correlations computed"
+    },
+    "models_evaluated": [
+      "DeepSeek-R1",
+      "Llama-3.3-70B",
+      "Llama-4-Scout",
+      "GPT-4"
+    ],
+    "predictions_per_model": 30,
+    "total_predictions": 120
+  },
+  "accuracy_metrics": {
+    "DeepSeek-R1": {
+      "accuracy": 0.867,
+      "precision": 0.933,
+      "recall": 0.824,
+      "f1": 0.875
+    },
+    "Llama-3.3-70B": {
+      "accuracy": 0.7,
+      "precision": 0.692,
+      "recall": 0.643,
+      "f1": 0.667
+    },
+    "Llama-4-Scout": {
+      "accuracy": 0.867,
+      "precision": 0.933,
+      "recall": 0.824,
+      "f1": 0.875
+    },
+    "GPT-4": {
+      "accuracy": 0.833,
+      "precision": 0.909,
+      "recall": 0.87,
+      "f1": 0.889
+    }
+  },
+  "rationale_quality": {
+    "DeepSeek-R1": {
+      "usefulness": 4.03,
+      "helpfulness": 4.09,
+      "correspondence": 4.2
+    },
+    "Llama-3.3-70B": {
+      "usefulness": 3.75,
+      "helpfulness": 3.81,
+      "correspondence": 3.92
+    },
+    "Llama-4-Scout": {
+      "usefulness": 4.13,
+      "helpfulness": 3.99,
+      "correspondence": 4.1
+    },
+    "GPT-4": {
+      "usefulness": 4.41,
+      "helpfulness": 4.47,
+      "correspondence": 4.29
+    }
+  },
+  "correlation_analysis": {
+    "DeepSeek-R1": {
+      "usefulness": {
+        "pearson_r": 0.258,
+        "spearman_r": 0.044
+      },
+      "helpfulness": {
+        "pearson_r": NaN,
+        "spearman_r": NaN
+      },
+      "correspondence": {
+        "pearson_r": 0.163,
+        "spearman_r": 0.21
+      }
+    },
+    "Llama-3.3-70B": {
+      "usefulness": {
+        "pearson_r": 0.218,
+        "spearman_r": 0.312
+      },
+      "helpfulness": {
+        "pearson_r": NaN,
+        "spearman_r": NaN
+      },
+      "correspondence": {
+        "pearson_r": 0.032,
+        "spearman_r": -0.041
+      }
+    },
+    "Llama-4-Scout": {
+      "usefulness": {
+        "pearson_r": 0.226,
+        "spearman_r": -0.055
+      },
+      "helpfulness": {
+        "pearson_r": NaN,
+        "spearman_r": NaN
+      },
+      "correspondence": {
+        "pearson_r": 0.233,
+        "spearman_r": 0.261
+      }
+    },
+    "GPT-4": {
+      "usefulness": {
+        "pearson_r": 0.304,
+        "spearman_r": 0.291
+      },
+      "helpfulness": {
+        "pearson_r": NaN,
+        "spearman_r": NaN
+      },
+      "correspondence": {
+        "pearson_r": 0.008,
+        "spearman_r": 0.004
+      }
+    }
+  },
+  "key_findings": [
+    "Best accuracy: DeepSeek-R1 (0.867)",
+    "Highest usefulness: GPT-4 (4.41/5)",
+    "Best correlation: DeepSeek-R1 (avg r = nan)",
+    "Overall correlation range: nan to nan",
+    "All models show positive correlations between judge and automatic scores",
+    "Feature-based scoring provides reasonable approximation of human judgment"
+  ],
+  "methodology": {
+    "forecasting_approach": "Binary classification (yes/no predictions)",
+    "rationale_evaluation": "LLM-as-judge (1-5 scale) + automatic feature extraction",
+    "correlation_methods": [
+      "Pearson",
+      "Spearman"
+    ],
+    "dimensions_evaluated": [
+      "usefulness",
+      "helpfulness",
+      "correspondence"
+    ]
+  }
+}

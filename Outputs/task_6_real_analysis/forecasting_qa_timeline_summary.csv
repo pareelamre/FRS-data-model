@@ -1,0 +1,11 @@
+question_id,question,model,temporal_expressions_count,future_score,rationale_length
+22050,"Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",LLM_Summary,1,0.0,564
+22050,"Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",LLM_Summary,1,0.3333333333333333,336
+22050,"Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",LLM_Summary,3,0.5,492
+21972,"Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, sharehol...",LLM_Summary,1,0.16666666666666666,679
+21972,"Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, sharehol...",LLM_Summary,0,0.16666666666666666,344
+21972,"Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, sharehol...",LLM_Summary,1,0.16666666666666666,440
+21792,"Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 20...",LLM_Summary,1,0.0,867
+21792,"Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 20...",LLM_Summary,1,0.0,552
+21792,"Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 20...",LLM_Summary,1,0.0,473
+21789,"Will Ariel Henry return to Haiti before March 13, 2024?",LLM_Summary,0,0.0,406

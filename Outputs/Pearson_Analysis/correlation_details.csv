@@ -1,0 +1,529 @@
+Variable_1,Variable_2,Correlation,P_Value,Abs_Correlation,Strength,Direction,Significant,Effect_Size
+prediction_confidence,has_timeframe,-0.043202531258239626,0.45596100517507643,0.043202531258239626,Very Weak,Negative,False,Negligible
+prediction_confidence,uncertainty_sources_count,-0.043202531258239626,0.45596100517507643,0.043202531258239626,Very Weak,Negative,False,Negligible
+prediction_confidence,rationale_length_chars,0.3312215486849682,4.108284406292163e-09,0.3312215486849682,Weak,Positive,True,Medium
+prediction_confidence,rationale_length_words,0.3359565800822676,2.3867093179993688e-09,0.3359565800822676,Weak,Positive,True,Medium
+prediction_confidence,rationale_length_sentences,0.3132014064620874,2.986552816735004e-08,0.3132014064620874,Weak,Positive,True,Medium
+prediction_confidence,avg_sentence_length,-0.20475061628744218,0.00035770578901257814,0.20475061628744218,Very Weak,Negative,True,Small
+prediction_confidence,avg_word_length,0.024172932892187964,0.6766780149483356,0.024172932892187964,Very Weak,Positive,False,Negligible
+prediction_confidence,unique_words_ratio,-0.28059189158394565,7.840973792395579e-07,0.28059189158394565,Very Weak,Negative,True,Small
+prediction_confidence,named_entities_count,0.19289188661173176,0.0007832869491209265,0.19289188661173176,Very Weak,Positive,True,Small
+prediction_confidence,named_entities_density,-0.18540433301047163,0.0012557522777476876,0.18540433301047163,Very Weak,Negative,True,Small
+prediction_confidence,numbers_count,0.12557523811194257,0.02966296936140621,0.12557523811194257,Very Weak,Positive,True,Small
+prediction_confidence,dates_count,0.15904165326707348,0.005766425561307684,0.15904165326707348,Very Weak,Positive,True,Small
+prediction_confidence,modality_present,0.029434978152779966,0.6115862754228092,0.029434978152779966,Very Weak,Positive,False,Negligible
+prediction_confidence,conditions_present,0.013404270268643,0.8171517158861488,0.013404270268643,Very Weak,Positive,False,Negligible
+prediction_confidence,temporal_present,0.12833544233401215,0.026232355029895314,0.12833544233401215,Very Weak,Positive,True,Small
+prediction_confidence,causal_present,-0.08000438217366601,0.16692624227382943,0.08000438217366601,Very Weak,Negative,False,Negligible
+prediction_confidence,uncertainty_present,-0.012922086013368047,0.8236195332620228,0.012922086013368047,Very Weak,Negative,False,Negligible
+prediction_confidence,confidence_present,-0.008140812090302083,0.8883307747519326,0.008140812090302083,Very Weak,Negative,False,Negligible
+prediction_confidence,modality_frequency,0.04190790631367426,0.46958543859700014,0.04190790631367426,Very Weak,Positive,False,Negligible
+prediction_confidence,condition_frequency,0.101254370870977,0.07995308525783919,0.101254370870977,Very Weak,Positive,False,Small
+prediction_confidence,causal_frequency,-0.07289607475827653,0.20802971283949487,0.07289607475827653,Very Weak,Negative,False,Negligible
+prediction_confidence,uncertainty_frequency,-0.01782600910582297,0.7584696604426552,0.01782600910582297,Very Weak,Negative,False,Negligible
+prediction_confidence,confidence_frequency,0.005901698112937867,0.9189197445680584,0.005901698112937867,Very Weak,Positive,False,Negligible
+prediction_confidence,prediction_length_words,0.03618177489393772,0.5324470284156697,0.03618177489393772,Very Weak,Positive,False,Negligible
+prediction_confidence,prediction_has_qualifier,-0.43764158634374023,1.816971274727743e-15,0.43764158634374023,Weak,Negative,True,Medium
+prediction_confidence,prediction_categorical,0.6127461775411581,2.59125186691076e-32,0.6127461775411581,Moderate,Positive,True,Large
+prediction_confidence,question_length_words,-0.21184123724413725,0.0002190978506688536,0.21184123724413725,Very Weak,Negative,True,Small
+prediction_confidence,question_has_date,0.11086258126701105,0.05509876999398528,0.11086258126701105,Very Weak,Positive,False,Small
+prediction_confidence,question_type_binary,-0.04751799287403993,0.4121800678840944,0.04751799287403993,Very Weak,Negative,False,Negligible
+prediction_confidence,question_complexity,-0.11605566084685252,0.04458560079745929,0.11605566084685252,Very Weak,Negative,True,Small
+prediction_confidence,usefulness_score,0.1073663203033646,0.06327590748933073,0.1073663203033646,Very Weak,Positive,False,Small
+prediction_confidence,correctness,0.37948896999084,1.0345314276085746e-11,0.37948896999084,Weak,Positive,True,Medium
+has_timeframe,uncertainty_sources_count,1.0,0.0,1.0,Very Strong,Positive,True,Large
+has_timeframe,rationale_length_chars,-0.1594299330828704,0.005647015288266037,0.1594299330828704,Very Weak,Negative,True,Small
+has_timeframe,rationale_length_words,-0.15979471096495262,0.00553685961339789,0.15979471096495262,Very Weak,Negative,True,Small
+has_timeframe,rationale_length_sentences,-0.07052924748156157,0.22321639111808197,0.07052924748156157,Very Weak,Negative,False,Negligible
+has_timeframe,avg_sentence_length,-0.034678277822396755,0.5496278458790935,0.034678277822396755,Very Weak,Negative,False,Negligible
+has_timeframe,avg_word_length,-0.10780050444134115,0.062209105791110636,0.10780050444134115,Very Weak,Negative,False,Small
+has_timeframe,unique_words_ratio,0.11177190398659374,0.05312195819677485,0.11177190398659374,Very Weak,Positive,False,Small
+has_timeframe,named_entities_count,-0.09498677495372988,0.1005763990898018,0.09498677495372988,Very Weak,Negative,False,Negligible
+has_timeframe,named_entities_density,0.3837410812889939,5.8117110606359435e-12,0.3837410812889939,Weak,Positive,True,Medium
+has_timeframe,numbers_count,0.06324739513812314,0.2748342457723613,0.06324739513812314,Very Weak,Positive,False,Negligible
+has_timeframe,dates_count,0.04124169447374267,0.47668286457595077,0.04124169447374267,Very Weak,Positive,False,Negligible
+has_timeframe,modality_present,-0.2520816345981443,9.89148632884081e-06,0.2520816345981443,Very Weak,Negative,True,Small
+has_timeframe,conditions_present,-0.10198021057120249,0.07780344644263097,0.10198021057120249,Very Weak,Negative,False,Small
+has_timeframe,temporal_present,-0.055934860315855955,0.3342785141276836,0.055934860315855955,Very Weak,Negative,False,Negligible
+has_timeframe,causal_present,-0.02740076628559897,0.6364253133640474,0.02740076628559897,Very Weak,Negative,False,Negligible
+has_timeframe,uncertainty_present,-0.04854213955792485,0.40216632590784973,0.04854213955792485,Very Weak,Negative,False,Negligible
+has_timeframe,confidence_present,-0.056309344705626665,0.3310474183189081,0.056309344705626665,Very Weak,Negative,False,Negligible
+has_timeframe,modality_frequency,-0.0833691979080353,0.14973237455636898,0.0833691979080353,Very Weak,Negative,False,Negligible
+has_timeframe,condition_frequency,-0.058894810322935066,0.3092903227985974,0.058894810322935066,Very Weak,Negative,False,Negligible
+has_timeframe,causal_frequency,-0.02646756410153994,0.6479601203689834,0.02646756410153994,Very Weak,Negative,False,Negligible
+has_timeframe,uncertainty_frequency,-0.03836063034990631,0.5080381849591574,0.03836063034990631,Very Weak,Negative,False,Negligible
+has_timeframe,confidence_frequency,-0.029530994043443504,0.6104244755880387,0.029530994043443504,Very Weak,Negative,False,Negligible
+has_timeframe,prediction_length_words,0.2994035283396992,1.2507306889107075e-07,0.2994035283396992,Very Weak,Positive,True,Small
+has_timeframe,prediction_has_qualifier,-0.031904321117623535,0.5820229151464928,0.031904321117623535,Very Weak,Negative,False,Negligible
+has_timeframe,prediction_categorical,-0.09273670016027798,0.10893524306062574,0.09273670016027798,Very Weak,Negative,False,Negligible
+has_timeframe,question_length_words,-0.01007471172903578,0.8620422464240616,0.01007471172903578,Very Weak,Negative,False,Negligible
+has_timeframe,question_has_date,0.013267454452533703,0.8189856677875533,0.013267454452533703,Very Weak,Positive,False,Negligible
+has_timeframe,question_type_binary,0.024294086445850176,0.6751495264108184,0.024294086445850176,Very Weak,Positive,False,Negligible
+has_timeframe,question_complexity,0.0418608840476841,0.47008447193370007,0.0418608840476841,Very Weak,Positive,False,Negligible
+has_timeframe,usefulness_score,-0.19310337530389451,0.000772716256632155,0.19310337530389451,Very Weak,Negative,True,Small
+has_timeframe,correctness,0.07881104062391003,0.17336610961090412,0.07881104062391003,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,rationale_length_chars,-0.1594299330828704,0.005647015288266037,0.1594299330828704,Very Weak,Negative,True,Small
+uncertainty_sources_count,rationale_length_words,-0.15979471096495262,0.00553685961339789,0.15979471096495262,Very Weak,Negative,True,Small
+uncertainty_sources_count,rationale_length_sentences,-0.07052924748156157,0.22321639111808197,0.07052924748156157,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,avg_sentence_length,-0.034678277822396755,0.5496278458790935,0.034678277822396755,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,avg_word_length,-0.10780050444134115,0.062209105791110636,0.10780050444134115,Very Weak,Negative,False,Small
+uncertainty_sources_count,unique_words_ratio,0.11177190398659374,0.05312195819677485,0.11177190398659374,Very Weak,Positive,False,Small
+uncertainty_sources_count,named_entities_count,-0.09498677495372988,0.1005763990898018,0.09498677495372988,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,named_entities_density,0.3837410812889939,5.8117110606359435e-12,0.3837410812889939,Weak,Positive,True,Medium
+uncertainty_sources_count,numbers_count,0.06324739513812314,0.2748342457723613,0.06324739513812314,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,dates_count,0.04124169447374267,0.47668286457595077,0.04124169447374267,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,modality_present,-0.2520816345981443,9.89148632884081e-06,0.2520816345981443,Very Weak,Negative,True,Small
+uncertainty_sources_count,conditions_present,-0.10198021057120249,0.07780344644263097,0.10198021057120249,Very Weak,Negative,False,Small
+uncertainty_sources_count,temporal_present,-0.055934860315855955,0.3342785141276836,0.055934860315855955,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,causal_present,-0.02740076628559897,0.6364253133640474,0.02740076628559897,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,uncertainty_present,-0.04854213955792485,0.40216632590784973,0.04854213955792485,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,confidence_present,-0.056309344705626665,0.3310474183189081,0.056309344705626665,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,modality_frequency,-0.0833691979080353,0.14973237455636898,0.0833691979080353,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,condition_frequency,-0.058894810322935066,0.3092903227985974,0.058894810322935066,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,causal_frequency,-0.02646756410153994,0.6479601203689834,0.02646756410153994,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,uncertainty_frequency,-0.03836063034990631,0.5080381849591574,0.03836063034990631,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,confidence_frequency,-0.029530994043443504,0.6104244755880387,0.029530994043443504,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,prediction_length_words,0.2994035283396992,1.2507306889107075e-07,0.2994035283396992,Very Weak,Positive,True,Small
+uncertainty_sources_count,prediction_has_qualifier,-0.031904321117623535,0.5820229151464928,0.031904321117623535,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,prediction_categorical,-0.09273670016027798,0.10893524306062574,0.09273670016027798,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,question_length_words,-0.01007471172903578,0.8620422464240616,0.01007471172903578,Very Weak,Negative,False,Negligible
+uncertainty_sources_count,question_has_date,0.013267454452533703,0.8189856677875533,0.013267454452533703,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,question_type_binary,0.024294086445850176,0.6751495264108184,0.024294086445850176,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,question_complexity,0.0418608840476841,0.47008447193370007,0.0418608840476841,Very Weak,Positive,False,Negligible
+uncertainty_sources_count,usefulness_score,-0.19310337530389451,0.000772716256632155,0.19310337530389451,Very Weak,Negative,True,Small
+uncertainty_sources_count,correctness,0.07881104062391003,0.17336610961090412,0.07881104062391003,Very Weak,Positive,False,Negligible
+rationale_length_chars,rationale_length_words,0.9832740602940078,1.8490935329514464e-222,0.9832740602940078,Very Strong,Positive,True,Large
+rationale_length_chars,rationale_length_sentences,0.6396633746672141,6.374592723593323e-36,0.6396633746672141,Moderate,Positive,True,Large
+rationale_length_chars,avg_sentence_length,-0.26182394010198845,4.298054950361548e-06,0.26182394010198845,Very Weak,Negative,True,Small
+rationale_length_chars,avg_word_length,0.18000028295297102,0.0017463535847357234,0.18000028295297102,Very Weak,Positive,True,Small
+rationale_length_chars,unique_words_ratio,-0.5844599401534165,7.089175723175877e-29,0.5844599401534165,Moderate,Negative,True,Large
+rationale_length_chars,named_entities_count,0.5992238216894018,1.2565880173547075e-30,0.5992238216894018,Moderate,Positive,True,Large
+rationale_length_chars,named_entities_density,-0.3070496554841617,5.7075624187101604e-08,0.3070496554841617,Weak,Negative,True,Medium
+rationale_length_chars,numbers_count,-0.09798758792702691,0.09022939934130049,0.09798758792702691,Very Weak,Negative,False,Negligible
+rationale_length_chars,dates_count,-0.043707379205891364,0.4507086342800657,0.043707379205891364,Very Weak,Negative,False,Negligible
+rationale_length_chars,modality_present,0.24918028532357664,1.2597137210077313e-05,0.24918028532357664,Very Weak,Positive,True,Small
+rationale_length_chars,conditions_present,0.2063100979888642,0.00032159518870907055,0.2063100979888642,Very Weak,Positive,True,Small
+rationale_length_chars,temporal_present,0.019927556735159016,0.7310353330162089,0.019927556735159016,Very Weak,Positive,False,Negligible
+rationale_length_chars,causal_present,0.055395973527712375,0.3389634671113608,0.055395973527712375,Very Weak,Positive,False,Negligible
+rationale_length_chars,uncertainty_present,0.2923889577537786,2.5187592880465065e-07,0.2923889577537786,Very Weak,Positive,True,Small
+rationale_length_chars,confidence_present,0.263141921348573,3.829841432374427e-06,0.263141921348573,Very Weak,Positive,True,Small
+rationale_length_chars,modality_frequency,0.491759957013059,1.1316019538399338e-19,0.491759957013059,Weak,Positive,True,Medium
+rationale_length_chars,condition_frequency,0.2479757151937688,1.391541379612254e-05,0.2479757151937688,Very Weak,Positive,True,Small
+rationale_length_chars,causal_frequency,0.06637572015260167,0.2517429832922556,0.06637572015260167,Very Weak,Positive,False,Negligible
+rationale_length_chars,uncertainty_frequency,0.35858099129930787,1.5647437717388292e-10,0.35858099129930787,Weak,Positive,True,Medium
+rationale_length_chars,confidence_frequency,0.2750669014995484,1.3111594339146194e-06,0.2750669014995484,Very Weak,Positive,True,Small
+rationale_length_chars,prediction_length_words,-0.0007958076212163384,0.9890483796895356,0.0007958076212163384,Very Weak,Negative,False,Negligible
+rationale_length_chars,prediction_has_qualifier,-0.3429049879600471,1.057739725652433e-09,0.3429049879600471,Weak,Negative,True,Medium
+rationale_length_chars,prediction_categorical,0.4454745147689508,4.964111576854448e-16,0.4454745147689508,Weak,Positive,True,Medium
+rationale_length_chars,question_length_words,0.009116760210907763,0.8750470546209342,0.009116760210907763,Very Weak,Positive,False,Negligible
+rationale_length_chars,question_has_date,0.12490388687339599,0.03055318122991164,0.12490388687339599,Very Weak,Positive,True,Small
+rationale_length_chars,question_type_binary,-0.13714185082508046,0.017468746004020097,0.13714185082508046,Very Weak,Negative,True,Small
+rationale_length_chars,question_complexity,-0.017054386961060264,0.7686212152476063,0.017054386961060264,Very Weak,Negative,False,Negligible
+rationale_length_chars,usefulness_score,0.2348623128865013,3.9812470182060045e-05,0.2348623128865013,Very Weak,Positive,True,Small
+rationale_length_chars,correctness,-0.257613459249002,6.187303541147354e-06,0.257613459249002,Very Weak,Negative,True,Small
+rationale_length_words,rationale_length_sentences,0.5688276308675334,4.075751836185481e-27,0.5688276308675334,Moderate,Positive,True,Large
+rationale_length_words,avg_sentence_length,-0.2094597382529895,0.00025877852224089184,0.2094597382529895,Very Weak,Negative,True,Small
+rationale_length_words,avg_word_length,0.00845019987001335,0.884116108368952,0.00845019987001335,Very Weak,Positive,False,Negligible
+rationale_length_words,unique_words_ratio,-0.6740743322250837,4.27701041699251e-41,0.6740743322250837,Moderate,Negative,True,Large
+rationale_length_words,named_entities_count,0.5977161042981749,1.915193324271318e-30,0.5977161042981749,Moderate,Positive,True,Large
+rationale_length_words,named_entities_density,-0.32157555199268545,1.2074143883739016e-08,0.32157555199268545,Weak,Negative,True,Medium
+rationale_length_words,numbers_count,-0.099859176254985,0.08421984631338901,0.099859176254985,Very Weak,Negative,False,Negligible
+rationale_length_words,dates_count,-0.04996257069797822,0.3885207404577391,0.04996257069797822,Very Weak,Negative,False,Negligible
+rationale_length_words,modality_present,0.25118054344052765,1.0666247742323237e-05,0.25118054344052765,Very Weak,Positive,True,Small
+rationale_length_words,conditions_present,0.21042125703120365,0.00024201245758007545,0.21042125703120365,Very Weak,Positive,True,Small
+rationale_length_words,temporal_present,0.000642986055908226,0.991151359518862,0.000642986055908226,Very Weak,Positive,False,Negligible
+rationale_length_words,causal_present,0.07147306207429258,0.217068450701851,0.07147306207429258,Very Weak,Positive,False,Negligible
+rationale_length_words,uncertainty_present,0.24131369914377362,2.391228711178325e-05,0.24131369914377362,Very Weak,Positive,True,Small
+rationale_length_words,confidence_present,0.22857929596302048,6.45290197754986e-05,0.22857929596302048,Very Weak,Positive,True,Small
+rationale_length_words,modality_frequency,0.5212088183254261,2.7012743091026876e-22,0.5212088183254261,Moderate,Positive,True,Large
+rationale_length_words,condition_frequency,0.2641782961833652,3.496258476025661e-06,0.2641782961833652,Very Weak,Positive,True,Small
+rationale_length_words,causal_frequency,0.08330698250242563,0.15003759611833853,0.08330698250242563,Very Weak,Positive,False,Negligible
+rationale_length_words,uncertainty_frequency,0.3137759042430003,2.8091372797164554e-08,0.3137759042430003,Weak,Positive,True,Medium
+rationale_length_words,confidence_frequency,0.259151231220486,5.42035934504743e-06,0.259151231220486,Very Weak,Positive,True,Small
+rationale_length_words,prediction_length_words,0.005203845807145175,0.9284798554336924,0.005203845807145175,Very Weak,Positive,False,Negligible
+rationale_length_words,prediction_has_qualifier,-0.33016744213632276,4.630453233359527e-09,0.33016744213632276,Weak,Negative,True,Medium
+rationale_length_words,prediction_categorical,0.43758021095187694,1.835297000869194e-15,0.43758021095187694,Weak,Positive,True,Medium
+rationale_length_words,question_length_words,-0.001008942019820085,0.986115563672448,0.001008942019820085,Very Weak,Negative,False,Negligible
+rationale_length_words,question_has_date,0.10613409219782072,0.06638568966842866,0.10613409219782072,Very Weak,Positive,False,Small
+rationale_length_words,question_type_binary,-0.15451236397740106,0.007336297835377753,0.15451236397740106,Very Weak,Negative,True,Small
+rationale_length_words,question_complexity,0.0025298278777312324,0.9651953138076482,0.0025298278777312324,Very Weak,Positive,False,Negligible
+rationale_length_words,usefulness_score,0.23159233795207537,5.127384979515e-05,0.23159233795207537,Very Weak,Positive,True,Small
+rationale_length_words,correctness,-0.2289688575680811,6.264963936455964e-05,0.2289688575680811,Very Weak,Negative,True,Small
+rationale_length_sentences,avg_sentence_length,-0.6561908068414498,2.536844900042097e-38,0.6561908068414498,Moderate,Negative,True,Large
+rationale_length_sentences,avg_word_length,0.42397077712500764,1.616782464884215e-14,0.42397077712500764,Weak,Positive,True,Medium
+rationale_length_sentences,unique_words_ratio,-0.028121601345824195,0.6275749238913177,0.028121601345824195,Very Weak,Negative,False,Negligible
+rationale_length_sentences,named_entities_count,0.5109446351316201,2.3684714239204194e-21,0.5109446351316201,Moderate,Positive,True,Large
+rationale_length_sentences,named_entities_density,-0.046889812283457684,0.4183943139284746,0.046889812283457684,Very Weak,Negative,False,Negligible
+rationale_length_sentences,numbers_count,0.14472308357365726,0.012092359766169136,0.14472308357365726,Very Weak,Positive,True,Small
+rationale_length_sentences,dates_count,0.15873614057299892,0.00586196910748441,0.15873614057299892,Very Weak,Positive,True,Small
+rationale_length_sentences,modality_present,0.18558284177217368,0.0012419543083117509,0.18558284177217368,Very Weak,Positive,True,Small
+rationale_length_sentences,conditions_present,0.0468433544341446,0.4188560649411797,0.0468433544341446,Very Weak,Positive,False,Negligible
+rationale_length_sentences,temporal_present,0.21939718997065422,0.0001276310245266822,0.21939718997065422,Very Weak,Positive,True,Small
+rationale_length_sentences,causal_present,-0.02467335571434246,0.670373253282406,0.02467335571434246,Very Weak,Negative,False,Negligible
+rationale_length_sentences,uncertainty_present,0.28760449378858083,4.0171877689728655e-07,0.28760449378858083,Very Weak,Positive,True,Small
+rationale_length_sentences,confidence_present,0.19068125508287734,0.0009020582301120757,0.19068125508287734,Very Weak,Positive,True,Small
+rationale_length_sentences,modality_frequency,0.22554201477910762,8.111124903293562e-05,0.22554201477910762,Very Weak,Positive,True,Small
+rationale_length_sentences,condition_frequency,0.06883850620984235,0.23453766575804133,0.06883850620984235,Very Weak,Positive,False,Negligible
+rationale_length_sentences,causal_frequency,0.0032489731539785457,0.9553106681300036,0.0032489731539785457,Very Weak,Positive,False,Negligible
+rationale_length_sentences,uncertainty_frequency,0.29306515754820167,2.356307431392882e-07,0.29306515754820167,Very Weak,Positive,True,Small
+rationale_length_sentences,confidence_frequency,0.12001075236432829,0.037756950162584284,0.12001075236432829,Very Weak,Positive,True,Small
+rationale_length_sentences,prediction_length_words,0.016749440763528294,0.7726441416594937,0.016749440763528294,Very Weak,Positive,False,Negligible
+rationale_length_sentences,prediction_has_qualifier,-0.4203824800904744,2.8235519792068963e-14,0.4203824800904744,Weak,Negative,True,Medium
+rationale_length_sentences,prediction_categorical,0.47816770776349954,1.5173206345410201e-18,0.47816770776349954,Weak,Positive,True,Medium
+rationale_length_sentences,question_length_words,-0.1396813912451684,0.015472194023547372,0.1396813912451684,Very Weak,Negative,True,Small
+rationale_length_sentences,question_has_date,0.17851750515648201,0.001908735500030886,0.17851750515648201,Very Weak,Positive,True,Small
+rationale_length_sentences,question_type_binary,-0.04973698031538498,0.3906689702797267,0.04973698031538498,Very Weak,Negative,False,Negligible
+rationale_length_sentences,question_complexity,-0.05364802785212334,0.3544465159475041,0.05364802785212334,Very Weak,Negative,False,Negligible
+rationale_length_sentences,usefulness_score,0.23389904935125277,4.290910161862856e-05,0.23389904935125277,Very Weak,Positive,True,Small
+rationale_length_sentences,correctness,-0.0888889456343797,0.12448523260104953,0.0888889456343797,Very Weak,Negative,False,Negligible
+avg_sentence_length,avg_word_length,-0.3382462112690527,1.8293886092548367e-09,0.3382462112690527,Weak,Negative,True,Medium
+avg_sentence_length,unique_words_ratio,-0.1219836191357336,0.034695822324896756,0.1219836191357336,Very Weak,Negative,True,Small
+avg_sentence_length,named_entities_count,-0.22977237454163765,5.8934825695340465e-05,0.22977237454163765,Very Weak,Negative,True,Small
+avg_sentence_length,named_entities_density,-0.08786506275602832,0.12890039478506266,0.08786506275602832,Very Weak,Negative,False,Negligible
+avg_sentence_length,numbers_count,-0.206785441030327,0.0003112825061829091,0.206785441030327,Very Weak,Negative,True,Small
+avg_sentence_length,dates_count,-0.1858925487400212,0.0012183453145873577,0.1858925487400212,Very Weak,Negative,True,Small
+avg_sentence_length,modality_present,-0.04553672641775842,0.43196455554137714,0.04553672641775842,Very Weak,Negative,False,Negligible
+avg_sentence_length,conditions_present,0.040144899246407385,0.48849371260540564,0.040144899246407385,Very Weak,Positive,False,Negligible
+avg_sentence_length,temporal_present,-0.2546063221079288,7.995495412211612e-06,0.2546063221079288,Very Weak,Negative,True,Small
+avg_sentence_length,causal_present,0.03713818635055033,0.5216604397081402,0.03713818635055033,Very Weak,Positive,False,Negligible
+avg_sentence_length,uncertainty_present,-0.18706286313221415,0.0011328076491657966,0.18706286313221415,Very Weak,Negative,True,Small
+avg_sentence_length,confidence_present,-0.0865327140879262,0.13482579135590947,0.0865327140879262,Very Weak,Negative,False,Negligible
+avg_sentence_length,modality_frequency,0.030433653298862374,0.5995502429843818,0.030433653298862374,Very Weak,Positive,False,Negligible
+avg_sentence_length,condition_frequency,-0.036344596883614744,0.530602787686944,0.036344596883614744,Very Weak,Negative,False,Negligible
+avg_sentence_length,causal_frequency,0.016537603225281253,0.7754423452629565,0.016537603225281253,Very Weak,Positive,False,Negligible
+avg_sentence_length,uncertainty_frequency,-0.1888249347084918,0.0010143926953643096,0.1888249347084918,Very Weak,Negative,True,Small
+avg_sentence_length,confidence_frequency,-0.09095828789503144,0.11592103282097106,0.09095828789503144,Very Weak,Negative,False,Negligible
+avg_sentence_length,prediction_length_words,-0.035886609337125105,0.535798500019347,0.035886609337125105,Very Weak,Negative,False,Negligible
+avg_sentence_length,prediction_has_qualifier,0.44551299190002397,4.932163755406809e-16,0.44551299190002397,Weak,Positive,True,Medium
+avg_sentence_length,prediction_categorical,-0.43218038970105305,4.40271256627474e-15,0.43218038970105305,Weak,Negative,True,Medium
+avg_sentence_length,question_length_words,0.14108623922143881,0.01445594722672085,0.14108623922143881,Very Weak,Positive,True,Small
+avg_sentence_length,question_has_date,-0.20707887635373334,0.0003050710197362549,0.20707887635373334,Very Weak,Negative,True,Small
+avg_sentence_length,question_type_binary,0.08710234609732814,0.13226731088043767,0.08710234609732814,Very Weak,Positive,False,Negligible
+avg_sentence_length,question_complexity,-0.040741249222874296,0.4820525221933977,0.040741249222874296,Very Weak,Negative,False,Negligible
+avg_sentence_length,usefulness_score,-0.15481924303090114,0.007218971336918024,0.15481924303090114,Very Weak,Negative,True,Small
+avg_sentence_length,correctness,-0.048241047533197835,0.4050951233147307,0.048241047533197835,Very Weak,Negative,False,Negligible
+avg_word_length,unique_words_ratio,0.42733820471847106,9.523143538937351e-15,0.42733820471847106,Weak,Positive,True,Medium
+avg_word_length,named_entities_count,0.07054864907770239,0.22308877539112665,0.07054864907770239,Very Weak,Positive,False,Negligible
+avg_word_length,named_entities_density,0.0237312184959169,0.6822619316369362,0.0237312184959169,Very Weak,Positive,False,Negligible
+avg_word_length,numbers_count,0.024520541029150293,0.6722961223394545,0.024520541029150293,Very Weak,Positive,False,Negligible
+avg_word_length,dates_count,0.033525917890882134,0.5629776327587317,0.033525917890882134,Very Weak,Positive,False,Negligible
+avg_word_length,modality_present,0.008744627980380905,0.8801082577004857,0.008744627980380905,Very Weak,Positive,False,Negligible
+avg_word_length,conditions_present,0.03231061500723095,0.5772230578481723,0.03231061500723095,Very Weak,Positive,False,Negligible
+avg_word_length,temporal_present,0.14789035368702486,0.010318714085569938,0.14789035368702486,Very Weak,Positive,True,Small
+avg_word_length,causal_present,-0.05418947084817217,0.34960367495450856,0.05418947084817217,Very Weak,Negative,False,Negligible
+avg_word_length,uncertainty_present,0.3074065774190092,5.4992854716783905e-08,0.3074065774190092,Weak,Positive,True,Medium
+avg_word_length,confidence_present,0.18699540653272625,0.0011375839302932276,0.18699540653272625,Very Weak,Positive,True,Small
+avg_word_length,modality_frequency,-0.09725336023768959,0.09267875552828131,0.09725336023768959,Very Weak,Negative,False,Negligible
+avg_word_length,condition_frequency,-0.046040175765760576,0.4268860187383062,0.046040175765760576,Very Weak,Negative,False,Negligible
+avg_word_length,causal_frequency,-0.05850094095611668,0.31254266308604556,0.05850094095611668,Very Weak,Negative,False,Negligible
+avg_word_length,uncertainty_frequency,0.25952887327243734,5.246363686141645e-06,0.25952887327243734,Very Weak,Positive,True,Small
+avg_word_length,confidence_frequency,0.10036183430417424,0.08266197248798503,0.10036183430417424,Very Weak,Positive,False,Small
+avg_word_length,prediction_length_words,-0.046574776122399277,0.4215313437678606,0.046574776122399277,Very Weak,Negative,False,Negligible
+avg_word_length,prediction_has_qualifier,-0.08534703631344218,0.14027307595123212,0.08534703631344218,Very Weak,Negative,False,Negligible
+avg_word_length,prediction_categorical,0.07497869998611448,0.19529562967298736,0.07497869998611448,Very Weak,Positive,False,Negligible
+avg_word_length,question_length_words,0.07075553345458352,0.2217312042046705,0.07075553345458352,Very Weak,Positive,False,Negligible
+avg_word_length,question_has_date,0.10399918681534015,0.07206944485928142,0.10399918681534015,Very Weak,Positive,False,Small
+avg_word_length,question_type_binary,0.06926140581626372,0.23166867407247574,0.06926140581626372,Very Weak,Positive,False,Negligible
+avg_word_length,question_complexity,-0.0725621482769161,0.2101259743734166,0.0725621482769161,Very Weak,Negative,False,Negligible
+avg_word_length,usefulness_score,0.09742689212695328,0.09209511929489113,0.09742689212695328,Very Weak,Positive,False,Negligible
+avg_word_length,correctness,-0.18337195219949814,0.0014230866253152753,0.18337195219949814,Very Weak,Negative,True,Small
+unique_words_ratio,named_entities_count,-0.2531201145838826,9.06494754524334e-06,0.2531201145838826,Very Weak,Negative,True,Small
+unique_words_ratio,named_entities_density,0.3617924936318839,1.0440659668427561e-10,0.3617924936318839,Weak,Positive,True,Medium
+unique_words_ratio,numbers_count,0.2950386508439695,1.9377519224541658e-07,0.2950386508439695,Very Weak,Positive,True,Small
+unique_words_ratio,dates_count,0.24037483729007728,2.577651116401903e-05,0.24037483729007728,Very Weak,Positive,True,Small
+unique_words_ratio,modality_present,-0.2394303317400908,2.779016050014612e-05,0.2394303317400908,Very Weak,Negative,True,Small
+unique_words_ratio,conditions_present,-0.17920250540724386,0.0018320780732015104,0.17920250540724386,Very Weak,Negative,True,Small
+unique_words_ratio,temporal_present,0.19391029045004146,0.0007335836637126025,0.19391029045004146,Very Weak,Positive,True,Small
+unique_words_ratio,causal_present,-0.09075929439921734,0.11672401371331056,0.09075929439921734,Very Weak,Negative,False,Negligible
+unique_words_ratio,uncertainty_present,-0.038756779771323746,0.5036638901859293,0.038756779771323746,Very Weak,Negative,False,Negligible
+unique_words_ratio,confidence_present,-0.17172931903478736,0.0028430029996647666,0.17172931903478736,Very Weak,Negative,True,Small
+unique_words_ratio,modality_frequency,-0.4213450650633471,2.4328835918868225e-14,0.4213450650633471,Weak,Negative,True,Medium
+unique_words_ratio,condition_frequency,-0.23459745368282514,4.064220440897548e-05,0.23459745368282514,Very Weak,Negative,True,Small
+unique_words_ratio,causal_frequency,-0.09054909533170205,0.1175769252067679,0.09054909533170205,Very Weak,Negative,False,Negligible
+unique_words_ratio,uncertainty_frequency,-0.13249807295936938,0.021705461598858534,0.13249807295936938,Very Weak,Negative,True,Small
+unique_words_ratio,confidence_frequency,-0.2592416089568263,5.378225018242166e-06,0.2592416089568263,Very Weak,Negative,True,Small
+unique_words_ratio,prediction_length_words,0.06015882578675889,0.29900364001200336,0.06015882578675889,Very Weak,Positive,False,Negligible
+unique_words_ratio,prediction_has_qualifier,0.17510346630485152,0.0023363379857650347,0.17510346630485152,Very Weak,Positive,True,Small
+unique_words_ratio,prediction_categorical,-0.29287845681416846,2.4001253546386915e-07,0.29287845681416846,Very Weak,Negative,True,Small
+unique_words_ratio,question_length_words,0.035111213167419004,0.5446528373165157,0.035111213167419004,Very Weak,Positive,False,Negligible
+unique_words_ratio,question_has_date,-0.08950075392128287,0.12190357666012333,0.08950075392128287,Very Weak,Negative,False,Negligible
+unique_words_ratio,question_type_binary,0.1610653635176066,0.005168054307515985,0.1610653635176066,Very Weak,Positive,True,Small
+unique_words_ratio,question_complexity,-0.03294092270837702,0.5698136924695261,0.03294092270837702,Very Weak,Negative,False,Negligible
+unique_words_ratio,usefulness_score,-0.06961272428877852,0.22930422210890938,0.06961272428877852,Very Weak,Negative,False,Negligible
+unique_words_ratio,correctness,0.1014115549933317,0.07948354222192301,0.1014115549933317,Very Weak,Positive,False,Small
+named_entities_count,named_entities_density,0.4546596900666633,1.0382778672911007e-16,0.4546596900666633,Weak,Positive,True,Medium
+named_entities_count,numbers_count,0.03413015638046373,0.5559582980128411,0.03413015638046373,Very Weak,Positive,False,Negligible
+named_entities_count,dates_count,0.08394509008108532,0.14692944831813828,0.08394509008108532,Very Weak,Positive,False,Negligible
+named_entities_count,modality_present,0.0570793555696695,0.32446705235105744,0.0570793555696695,Very Weak,Positive,False,Negligible
+named_entities_count,conditions_present,0.1445076963153844,0.01222220175189775,0.1445076963153844,Very Weak,Positive,True,Small
+named_entities_count,temporal_present,0.0959578945469785,0.09712965509200958,0.0959578945469785,Very Weak,Positive,False,Negligible
+named_entities_count,causal_present,-0.05060220968329896,0.3824686798114337,0.05060220968329896,Very Weak,Negative,False,Negligible
+named_entities_count,uncertainty_present,0.11907030892144808,0.0392947941292449,0.11907030892144808,Very Weak,Positive,True,Small
+named_entities_count,confidence_present,0.12521932448904557,0.030132107073208146,0.12521932448904557,Very Weak,Positive,True,Small
+named_entities_count,modality_frequency,0.30477921163639254,7.221797014142789e-08,0.30477921163639254,Weak,Positive,True,Medium
+named_entities_count,condition_frequency,0.19155795637506226,0.0008530970563712466,0.19155795637506226,Very Weak,Positive,True,Small
+named_entities_count,causal_frequency,-0.05625972148567753,0.33147441434264246,0.05625972148567753,Very Weak,Negative,False,Negligible
+named_entities_count,uncertainty_frequency,0.0752002443429668,0.19397522868078074,0.0752002443429668,Very Weak,Positive,False,Negligible
+named_entities_count,confidence_frequency,0.07188970166602729,0.21439340407129925,0.07188970166602729,Very Weak,Positive,False,Negligible
+named_entities_count,prediction_length_words,-0.005184864414145656,0.92874003768581,0.005184864414145656,Very Weak,Negative,False,Negligible
+named_entities_count,prediction_has_qualifier,-0.20507768803798287,0.0003498332823490348,0.20507768803798287,Very Weak,Negative,True,Small
+named_entities_count,prediction_categorical,0.22015155928426514,0.00012080338916917124,0.22015155928426514,Very Weak,Positive,True,Small
+named_entities_count,question_length_words,-0.09783973743649882,0.09071841015982014,0.09783973743649882,Very Weak,Negative,False,Negligible
+named_entities_count,question_has_date,0.027037589480369738,0.640904127357018,0.027037589480369738,Very Weak,Positive,False,Negligible
+named_entities_count,question_type_binary,-0.1325469227743936,0.021656630614739665,0.1325469227743936,Very Weak,Negative,True,Small
+named_entities_count,question_complexity,0.10717817299708186,0.06374283889052539,0.10717817299708186,Very Weak,Positive,False,Small
+named_entities_count,usefulness_score,0.1799469824854172,0.0017519644875131535,0.1799469824854172,Very Weak,Positive,True,Small
+named_entities_count,correctness,-0.12766284341291523,0.027035234727637823,0.12766284341291523,Very Weak,Negative,True,Small
+named_entities_density,numbers_count,0.1338964251257839,0.020344757597928618,0.1338964251257839,Very Weak,Positive,True,Small
+named_entities_density,dates_count,0.13862033695168557,0.01628069061556369,0.13862033695168557,Very Weak,Positive,True,Small
+named_entities_density,modality_present,-0.2986946588817674,1.343559130367289e-07,0.2986946588817674,Very Weak,Negative,True,Small
+named_entities_density,conditions_present,-0.11891013634941296,0.039561917210240626,0.11891013634941296,Very Weak,Negative,True,Small
+named_entities_density,temporal_present,0.043563151018022106,0.4522056771746842,0.043563151018022106,Very Weak,Positive,False,Negligible
+named_entities_density,causal_present,-0.10024139728927917,0.0830331061059908,0.10024139728927917,Very Weak,Negative,False,Small
+named_entities_density,uncertainty_present,-0.12058879958300672,0.03683722505128581,0.12058879958300672,Very Weak,Negative,True,Small
+named_entities_density,confidence_present,-0.07874331243980694,0.1737370688915356,0.07874331243980694,Very Weak,Negative,False,Negligible
+named_entities_density,modality_frequency,-0.17837277764726292,0.0019253021559815617,0.17837277764726292,Very Weak,Negative,True,Small
+named_entities_density,condition_frequency,-0.07716558724340894,0.18254630448973283,0.07716558724340894,Very Weak,Negative,False,Negligible
+named_entities_density,causal_frequency,-0.11574527181889695,0.045162807849774375,0.11574527181889695,Very Weak,Negative,True,Small
+named_entities_density,uncertainty_frequency,-0.1926713779041144,0.0007944505723172805,0.1926713779041144,Very Weak,Negative,True,Small
+named_entities_density,confidence_frequency,-0.12432856164713689,0.03133413227082007,0.12432856164713689,Very Weak,Negative,True,Small
+named_entities_density,prediction_length_words,0.026820683642687367,0.6435853119925902,0.026820683642687367,Very Weak,Positive,False,Negligible
+named_entities_density,prediction_has_qualifier,0.03910655318454828,0.4998181892457053,0.03910655318454828,Very Weak,Positive,False,Negligible
+named_entities_density,prediction_categorical,-0.20394545722405819,0.0003777934886462961,0.20394545722405819,Very Weak,Negative,True,Small
+named_entities_density,question_length_words,-0.06308407641813937,0.27607805296355586,0.06308407641813937,Very Weak,Negative,False,Negligible
+named_entities_density,question_has_date,-0.07506542558570956,0.1947779675418212,0.07506542558570956,Very Weak,Negative,False,Negligible
+named_entities_density,question_type_binary,0.0034960233217769766,0.9519164666197514,0.0034960233217769766,Very Weak,Positive,False,Negligible
+named_entities_density,question_complexity,0.13756628046845304,0.017120186246348423,0.13756628046845304,Very Weak,Positive,True,Small
+named_entities_density,usefulness_score,-0.14481416659680424,0.012037819116532365,0.14481416659680424,Very Weak,Negative,True,Small
+named_entities_density,correctness,0.06923272108182531,0.2318624866337726,0.06923272108182531,Very Weak,Positive,False,Negligible
+numbers_count,dates_count,0.8065633152502781,5.2779708668543835e-70,0.8065633152502781,Strong,Positive,True,Large
+numbers_count,modality_present,-0.0886366175611473,0.12556226278192797,0.0886366175611473,Very Weak,Negative,False,Negligible
+numbers_count,conditions_present,-0.16896118257940593,0.0033310792483789804,0.16896118257940593,Very Weak,Negative,True,Small
+numbers_count,temporal_present,0.46863484351544143,8.757098661761516e-18,0.46863484351544143,Weak,Positive,True,Medium
+numbers_count,causal_present,0.010929393244363829,0.8504706085671142,0.010929393244363829,Very Weak,Positive,False,Negligible
+numbers_count,uncertainty_present,-0.13233337458192468,0.021870799791538404,0.13233337458192468,Very Weak,Negative,True,Small
+numbers_count,confidence_present,-0.19102488679114954,0.0008825665958982217,0.19102488679114954,Very Weak,Negative,True,Small
+numbers_count,modality_frequency,-0.048162332454709064,0.4058628912000685,0.048162332454709064,Very Weak,Negative,False,Negligible
+numbers_count,condition_frequency,-0.14143272368192755,0.01421449499561913,0.14143272368192755,Very Weak,Negative,True,Small
+numbers_count,causal_frequency,0.023201074150532238,0.6889866326763756,0.023201074150532238,Very Weak,Positive,False,Negligible
+numbers_count,uncertainty_frequency,-0.19476989035690484,0.0006939167325206762,0.19476989035690484,Very Weak,Negative,True,Small
+numbers_count,confidence_frequency,-0.21888016231572419,0.00013251774680547645,0.21888016231572419,Very Weak,Negative,True,Small
+numbers_count,prediction_length_words,0.11267339514989679,0.05122072575039625,0.11267339514989679,Very Weak,Positive,False,Small
+numbers_count,prediction_has_qualifier,-0.032121552361820904,0.5794542897956457,0.032121552361820904,Very Weak,Negative,False,Negligible
+numbers_count,prediction_categorical,0.020951007015559082,0.7177953316936571,0.020951007015559082,Very Weak,Positive,False,Negligible
+numbers_count,question_length_words,0.003987403376979609,0.9451680762251963,0.003987403376979609,Very Weak,Positive,False,Negligible
+numbers_count,question_has_date,0.03306125552051903,0.5684043095937624,0.03306125552051903,Very Weak,Positive,False,Negligible
+numbers_count,question_type_binary,-0.02364595274869414,0.6833418231160328,0.02364595274869414,Very Weak,Negative,False,Negligible
+numbers_count,question_complexity,0.07231542979258476,0.21168451959846907,0.07231542979258476,Very Weak,Positive,False,Negligible
+numbers_count,usefulness_score,0.19615802086871814,0.0006340254549875795,0.19615802086871814,Very Weak,Positive,True,Small
+numbers_count,correctness,0.2279010734529055,6.792827748450177e-05,0.2279010734529055,Very Weak,Positive,True,Small
+dates_count,modality_present,-0.03989599791696755,0.4911956933943919,0.03989599791696755,Very Weak,Negative,False,Negligible
+dates_count,conditions_present,-0.14050684557342114,0.014867750762698763,0.14050684557342114,Very Weak,Negative,True,Small
+dates_count,temporal_present,0.5386785035900045,5.6396328580774685e-24,0.5386785035900045,Moderate,Positive,True,Large
+dates_count,causal_present,-0.038381637520373726,0.5078057262025105,0.038381637520373726,Very Weak,Negative,False,Negligible
+dates_count,uncertainty_present,-0.1022403544342823,0.07704450203693855,0.1022403544342823,Very Weak,Negative,False,Small
+dates_count,confidence_present,-0.13904572479018154,0.015952223715878226,0.13904572479018154,Very Weak,Negative,True,Small
+dates_count,modality_frequency,-0.07216465008531099,0.2126410933410685,0.07216465008531099,Very Weak,Negative,False,Negligible
+dates_count,condition_frequency,-0.15108868248822174,0.008765394096145823,0.15108868248822174,Very Weak,Negative,True,Small
+dates_count,causal_frequency,-0.02811931785971617,0.6276028773495793,0.02811931785971617,Very Weak,Negative,False,Negligible
+dates_count,uncertainty_frequency,-0.15816932402769884,0.006042998536250089,0.15816932402769884,Very Weak,Negative,True,Small
+dates_count,confidence_frequency,-0.18812137264329207,0.0010602352542267658,0.18812137264329207,Very Weak,Negative,True,Small
+dates_count,prediction_length_words,0.03729317922428123,0.5199229923035977,0.03729317922428123,Very Weak,Positive,False,Negligible
+dates_count,prediction_has_qualifier,-0.0719270342286072,0.21415486893442157,0.0719270342286072,Very Weak,Negative,False,Negligible
+dates_count,prediction_categorical,0.06569290640638614,0.2566644928095624,0.06569290640638614,Very Weak,Positive,False,Negligible
+dates_count,question_length_words,-0.011455304978786591,0.843365952390065,0.011455304978786591,Very Weak,Negative,False,Negligible
+dates_count,question_has_date,0.0961833748230759,0.09634296717645385,0.0961833748230759,Very Weak,Positive,False,Negligible
+dates_count,question_type_binary,-0.09570602833514892,0.09801443500020628,0.09570602833514892,Very Weak,Negative,False,Negligible
+dates_count,question_complexity,0.08083725166366933,0.16253880134211932,0.08083725166366933,Very Weak,Positive,False,Negligible
+dates_count,usefulness_score,0.2674062116425605,2.625828970118967e-06,0.2674062116425605,Very Weak,Positive,True,Small
+dates_count,correctness,0.2293581866720658,6.0822977244097515e-05,0.2293581866720658,Very Weak,Positive,True,Small
+modality_present,conditions_present,0.11940531085297686,0.03874102795583579,0.11940531085297686,Very Weak,Positive,True,Small
+modality_present,temporal_present,0.038257215560911814,0.5091833498843304,0.038257215560911814,Very Weak,Positive,False,Negligible
+modality_present,causal_present,0.0691714463866074,0.23227688158061924,0.0691714463866074,Very Weak,Positive,False,Negligible
+modality_present,uncertainty_present,0.06832957185942516,0.23802340802532987,0.06832957185942516,Very Weak,Positive,False,Negligible
+modality_present,confidence_present,0.13157847919841045,0.02264265385863415,0.13157847919841045,Very Weak,Positive,True,Small
+modality_present,modality_frequency,0.3307230137607533,4.347711973368265e-09,0.3307230137607533,Weak,Positive,True,Medium
+modality_present,condition_frequency,0.11382163375924072,0.04888151062076056,0.11382163375924072,Very Weak,Positive,True,Small
+modality_present,causal_frequency,0.06940413767861249,0.23070598741747372,0.06940413767861249,Very Weak,Positive,False,Negligible
+modality_present,uncertainty_frequency,0.07757962938237281,0.18020323253987458,0.07757962938237281,Very Weak,Positive,False,Negligible
+modality_present,confidence_frequency,0.040830270948772285,0.4810949538526988,0.040830270948772285,Very Weak,Positive,False,Negligible
+modality_present,prediction_length_words,-0.06798422948792618,0.24040932246726163,0.06798422948792618,Very Weak,Negative,False,Negligible
+modality_present,prediction_has_qualifier,-0.05424147816551093,0.3491407146629085,0.05424147816551093,Very Weak,Negative,False,Negligible
+modality_present,prediction_categorical,0.1294405272246038,0.02495772434421902,0.1294405272246038,Very Weak,Positive,True,Small
+modality_present,question_length_words,0.010361573163726278,0.8581549809586899,0.010361573163726278,Very Weak,Positive,False,Negligible
+modality_present,question_has_date,0.15789473684210523,0.006132484692722897,0.15789473684210523,Very Weak,Positive,True,Small
+modality_present,question_type_binary,-0.05354104718360302,0.3554083495490457,0.05354104718360302,Very Weak,Negative,False,Negligible
+modality_present,question_complexity,-0.013110065081146477,0.8210966172839828,0.013110065081146477,Very Weak,Negative,False,Negligible
+modality_present,usefulness_score,0.43813814579126487,1.6751540309641096e-15,0.43813814579126487,Weak,Positive,True,Medium
+modality_present,correctness,-0.056115041528452723,0.3327213722986207,0.056115041528452723,Very Weak,Negative,False,Negligible
+conditions_present,temporal_present,-0.011140745442731994,0.8476139199750923,0.011140745442731994,Very Weak,Negative,False,Negligible
+conditions_present,causal_present,-0.05253284376725721,0.3645531534943702,0.05253284376725721,Very Weak,Negative,False,Negligible
+conditions_present,uncertainty_present,0.050060526540526264,0.3875901692629086,0.050060526540526264,Very Weak,Positive,False,Negligible
+conditions_present,confidence_present,0.1169803161155964,0.042902669673843194,0.1169803161155964,Very Weak,Positive,True,Small
+conditions_present,modality_frequency,0.16012111629911424,0.005439931437719633,0.16012111629911424,Very Weak,Positive,True,Small
+conditions_present,condition_frequency,0.5775121466513822,4.408733761440608e-28,0.5775121466513822,Moderate,Positive,True,Large
+conditions_present,causal_frequency,-0.029707774363817347,0.6082879730294796,0.029707774363817347,Very Weak,Negative,False,Negligible
+conditions_present,uncertainty_frequency,-0.0027279760838346055,0.9624711728867946,0.0027279760838346055,Very Weak,Negative,False,Negligible
+conditions_present,confidence_frequency,0.006602703968585972,0.9093281610189018,0.006602703968585972,Very Weak,Positive,False,Negligible
+conditions_present,prediction_length_words,0.02965553853142719,0.6089189311983657,0.02965553853142719,Very Weak,Positive,False,Negligible
+conditions_present,prediction_has_qualifier,0.0006122273167566358,0.9915746388475045,0.0006122273167566358,Very Weak,Positive,False,Negligible
+conditions_present,prediction_categorical,0.02699012996502323,0.6414903802540249,0.02699012996502323,Very Weak,Positive,False,Negligible
+conditions_present,question_length_words,-0.06097365273680005,0.2924943163329193,0.06097365273680005,Very Weak,Negative,False,Negligible
+conditions_present,question_has_date,0.1550486872269997,0.007132347546814333,0.1550486872269997,Very Weak,Positive,True,Small
+conditions_present,question_type_binary,-0.10769009197794743,0.062478978316839906,0.10769009197794743,Very Weak,Negative,False,Small
+conditions_present,question_complexity,0.1333247646445367,0.020891811419897748,0.1333247646445367,Very Weak,Positive,True,Small
+conditions_present,usefulness_score,0.5898939979750677,1.6458938891438444e-29,0.5898939979750677,Moderate,Positive,True,Large
+conditions_present,correctness,-0.08876289189881925,0.1250223772632144,0.08876289189881925,Very Weak,Negative,False,Negligible
+temporal_present,causal_present,-0.11348876312982395,0.04955027282883859,0.11348876312982395,Very Weak,Negative,True,Small
+temporal_present,uncertainty_present,-0.012642734118357993,0.8273721328879513,0.012642734118357993,Very Weak,Negative,False,Negligible
+temporal_present,confidence_present,-0.1410173742083092,0.014504363122670892,0.1410173742083092,Very Weak,Negative,True,Small
+temporal_present,modality_frequency,-0.03469153135478243,0.5494752149034876,0.03469153135478243,Very Weak,Negative,False,Negligible
+temporal_present,condition_frequency,-0.12078709687900156,0.03652612148792272,0.12078709687900156,Very Weak,Negative,True,Small
+temporal_present,causal_frequency,-0.08563389616984862,0.13893997430542254,0.08563389616984862,Very Weak,Negative,False,Negligible
+temporal_present,uncertainty_frequency,-0.1080116633807486,0.06169565882315636,0.1080116633807486,Very Weak,Negative,False,Small
+temporal_present,confidence_frequency,-0.13441534558531507,0.019858982576008606,0.13441534558531507,Very Weak,Negative,True,Small
+temporal_present,prediction_length_words,0.08895034642136426,0.12422423887757451,0.08895034642136426,Very Weak,Positive,False,Negligible
+temporal_present,prediction_has_qualifier,-0.09199733789840692,0.1117982022000452,0.09199733789840692,Very Weak,Negative,False,Negligible
+temporal_present,prediction_categorical,0.08319417375947634,0.15059222652213505,0.08319417375947634,Very Weak,Positive,False,Negligible
+temporal_present,question_length_words,-0.14751360331302116,0.010516863244307869,0.14751360331302116,Very Weak,Negative,True,Small
+temporal_present,question_has_date,0.13007453290710083,0.024250816798987444,0.13007453290710083,Very Weak,Positive,True,Small
+temporal_present,question_type_binary,-0.0046701955542889865,0.9357975179264286,0.0046701955542889865,Very Weak,Negative,False,Negligible
+temporal_present,question_complexity,-0.07178917971803994,0.21503663310384652,0.07178917971803994,Very Weak,Negative,False,Negligible
+temporal_present,usefulness_score,0.6611992716697529,4.4344017115630176e-39,0.6611992716697529,Moderate,Positive,True,Large
+temporal_present,correctness,0.1293603500309468,0.02504837302014309,0.1293603500309468,Very Weak,Positive,True,Small
+causal_present,uncertainty_present,0.12712323325271724,0.027694538194000102,0.12712323325271724,Very Weak,Positive,True,Small
+causal_present,confidence_present,-0.06491981420523431,0.2623164579415701,0.06491981420523431,Very Weak,Negative,False,Negligible
+causal_present,modality_frequency,0.003913707575716978,0.9461799431952711,0.003913707575716978,Very Weak,Positive,False,Negligible
+causal_present,condition_frequency,-0.046460573395424046,0.42267191929322206,0.046460573395424046,Very Weak,Negative,False,Negligible
+causal_present,causal_frequency,0.9659424786032538,5.262660830904186e-177,0.9659424786032538,Very Strong,Positive,True,Large
+causal_present,uncertainty_frequency,0.14789745382071787,0.010315011775287987,0.14789745382071787,Very Weak,Positive,True,Small
+causal_present,confidence_frequency,0.050365856887893266,0.3846982453555462,0.050365856887893266,Very Weak,Positive,False,Negligible
+causal_present,prediction_length_words,-0.024777393388190166,0.6690653732144312,0.024777393388190166,Very Weak,Negative,False,Negligible
+causal_present,prediction_has_qualifier,0.02376242282608788,0.6818668901113544,0.02376242282608788,Very Weak,Positive,False,Negligible
+causal_present,prediction_categorical,-0.011511756628934042,0.8426040772497314,0.011511756628934042,Very Weak,Negative,False,Negligible
+causal_present,question_length_words,0.1008827008727337,0.08107226833471032,0.1008827008727337,Very Weak,Positive,False,Small
+causal_present,question_has_date,-0.16798779836747532,0.0035199827673793875,0.16798779836747532,Very Weak,Negative,True,Small
+causal_present,question_type_binary,-0.04222003309207484,0.4662803270136423,0.04222003309207484,Very Weak,Negative,False,Negligible
+causal_present,question_complexity,0.010666191165700487,0.8540308408475233,0.010666191165700487,Very Weak,Positive,False,Negligible
+causal_present,usefulness_score,0.09287521547887614,0.10840535778334867,0.09287521547887614,Very Weak,Positive,False,Negligible
+causal_present,correctness,-0.02257641218717907,0.6969417152817968,0.02257641218717907,Very Weak,Negative,False,Negligible
+uncertainty_present,confidence_present,0.3203388720364186,1.3826217144740782e-08,0.3203388720364186,Weak,Positive,True,Medium
+uncertainty_present,modality_frequency,0.08985344589180311,0.12043435412418897,0.08985344589180311,Very Weak,Positive,False,Negligible
+uncertainty_present,condition_frequency,-0.06754902315287865,0.2434399028692991,0.06754902315287865,Very Weak,Negative,False,Negligible
+uncertainty_present,causal_frequency,0.13568220379428408,0.018715156458188588,0.13568220379428408,Very Weak,Positive,True,Small
+uncertainty_present,uncertainty_frequency,0.7902542141582155,2.4122313218604177e-65,0.7902542141582155,Strong,Positive,True,Large
+uncertainty_present,confidence_frequency,0.32124791937314007,1.251620129028118e-08,0.32124791937314007,Weak,Positive,True,Medium
+uncertainty_present,prediction_length_words,-0.04389467342609525,0.4487687533441153,0.04389467342609525,Very Weak,Negative,False,Negligible
+uncertainty_present,prediction_has_qualifier,-0.1909866065033931,0.0008847185578273475,0.1909866065033931,Very Weak,Negative,True,Small
+uncertainty_present,prediction_categorical,0.16161525246450978,0.005015413649587711,0.16161525246450978,Very Weak,Positive,True,Small
+uncertainty_present,question_length_words,-0.010285565954295951,0.8591846271225994,0.010285565954295951,Very Weak,Negative,False,Negligible
+uncertainty_present,question_has_date,0.00621177925994766,0.914675496384434,0.00621177925994766,Very Weak,Positive,False,Negligible
+uncertainty_present,question_type_binary,0.06824647615574281,0.23859597725506182,0.06824647615574281,Very Weak,Positive,False,Negligible
+uncertainty_present,question_complexity,-0.06937060666816108,0.23093189012100657,0.06937060666816108,Very Weak,Negative,False,Negligible
+uncertainty_present,usefulness_score,0.07473034744844662,0.1967835886731077,0.07473034744844662,Very Weak,Positive,False,Negligible
+uncertainty_present,correctness,-0.13340434554249966,0.020814899834284802,0.13340434554249966,Very Weak,Negative,True,Small
+confidence_present,modality_frequency,0.1646229100778378,0.004250057350089418,0.1646229100778378,Very Weak,Positive,True,Small
+confidence_present,condition_frequency,0.06132586212637828,0.2897101887060496,0.06132586212637828,Very Weak,Positive,False,Negligible
+confidence_present,causal_frequency,-0.05762964689608091,0.31981664585280806,0.05762964689608091,Very Weak,Negative,False,Negligible
+confidence_present,uncertainty_frequency,0.32344969659058587,9.821278361348793e-09,0.32344969659058587,Weak,Positive,True,Medium
+confidence_present,confidence_frequency,0.5244421542787491,1.3423470237334655e-22,0.5244421542787491,Moderate,Positive,True,Large
+confidence_present,prediction_length_words,-0.08579374631362492,0.13820133882489008,0.08579374631362492,Very Weak,Negative,False,Negligible
+confidence_present,prediction_has_qualifier,-0.016819003153282816,0.7717259175527026,0.016819003153282816,Very Weak,Negative,False,Negligible
+confidence_present,prediction_categorical,0.05763013983937756,0.319812499624856,0.05763013983937756,Very Weak,Positive,False,Negligible
+confidence_present,question_length_words,-0.058283641666658885,0.3143465521157522,0.058283641666658885,Very Weak,Negative,False,Negligible
+confidence_present,question_has_date,0.13157847919841048,0.022642653858634433,0.13157847919841048,Very Weak,Positive,True,Small
+confidence_present,question_type_binary,0.03548638175277599,0.5403597255024772,0.03548638175277599,Very Weak,Positive,False,Negligible
+confidence_present,question_complexity,-0.038364588829137805,0.5079943774230211,0.038364588829137805,Very Weak,Negative,False,Negligible
+confidence_present,usefulness_score,0.01758462670424874,0.7616409581635716,0.01758462670424874,Very Weak,Positive,False,Negligible
+confidence_present,correctness,-0.22511186562510435,8.376061960128484e-05,0.22511186562510435,Very Weak,Negative,True,Small
+modality_frequency,condition_frequency,0.20637013512677554,0.00032027533567454655,0.20637013512677554,Very Weak,Positive,True,Small
+modality_frequency,causal_frequency,0.018756718132808735,0.7462801838262424,0.018756718132808735,Very Weak,Positive,False,Negligible
+modality_frequency,uncertainty_frequency,0.0941361231657379,0.10367462665308133,0.0941361231657379,Very Weak,Positive,False,Negligible
+modality_frequency,confidence_frequency,0.033968734751264246,0.5578293394750874,0.033968734751264246,Very Weak,Positive,False,Negligible
+modality_frequency,prediction_length_words,0.016807906071243835,0.771872377836345,0.016807906071243835,Very Weak,Positive,False,Negligible
+modality_frequency,prediction_has_qualifier,-0.07706022620641317,0.18314611583303517,0.07706022620641317,Very Weak,Negative,False,Negligible
+modality_frequency,prediction_categorical,0.14087088100679526,0.014607829342535582,0.14087088100679526,Very Weak,Positive,True,Small
+modality_frequency,question_length_words,-0.06344688669275227,0.2733201248233446,0.06344688669275227,Very Weak,Negative,False,Negligible
+modality_frequency,question_has_date,0.019600705425143507,0.7352807591277222,0.019600705425143507,Very Weak,Positive,False,Negligible
+modality_frequency,question_type_binary,-0.08564448587887388,0.13889094801412685,0.08564448587887388,Very Weak,Negative,False,Negligible
+modality_frequency,question_complexity,0.03213577119360689,0.579286345610381,0.03213577119360689,Very Weak,Positive,False,Negligible
+modality_frequency,usefulness_score,0.1862610823292732,0.0011907896377583312,0.1862610823292732,Very Weak,Positive,True,Small
+modality_frequency,correctness,-0.2560359621537799,7.080811017272572e-06,0.2560359621537799,Very Weak,Negative,True,Small
+condition_frequency,causal_frequency,-0.04071379898426723,0.48234800045604087,0.04071379898426723,Very Weak,Negative,False,Negligible
+condition_frequency,uncertainty_frequency,-0.10337650983418503,0.07379994637145708,0.10337650983418503,Very Weak,Negative,False,Small
+condition_frequency,confidence_frequency,-0.014864227809159173,0.7976455791261312,0.014864227809159173,Very Weak,Negative,False,Negligible
+condition_frequency,prediction_length_words,0.03077723468636746,0.5954342151132429,0.03077723468636746,Very Weak,Positive,False,Negligible
+condition_frequency,prediction_has_qualifier,-0.0916579812943634,0.11313187966020162,0.0916579812943634,Very Weak,Negative,False,Negligible
+condition_frequency,prediction_categorical,0.1429769962883337,0.013180885529349649,0.1429769962883337,Very Weak,Positive,True,Small
+condition_frequency,question_length_words,-0.014113573860971878,0.8076600063972516,0.014113573860971878,Very Weak,Negative,False,Negligible
+condition_frequency,question_has_date,0.12303796037942212,0.0331481898014252,0.12303796037942212,Very Weak,Positive,True,Small
+condition_frequency,question_type_binary,-0.23598344399887997,3.647418894760437e-05,0.23598344399887997,Very Weak,Negative,True,Small
+condition_frequency,question_complexity,0.26366185640317724,3.658863657648756e-06,0.26366185640317724,Very Weak,Positive,True,Small
+condition_frequency,usefulness_score,0.27627510667868943,1.1728490363517144e-06,0.27627510667868943,Very Weak,Positive,True,Small
+condition_frequency,correctness,-0.018740189267011556,0.7464961221748894,0.018740189267011556,Very Weak,Negative,False,Negligible
+causal_frequency,uncertainty_frequency,0.13529367289373814,0.01905969934892,0.13529367289373814,Very Weak,Positive,True,Small
+causal_frequency,confidence_frequency,0.04499091111122834,0.4375096017980529,0.04499091111122834,Very Weak,Positive,False,Negligible
+causal_frequency,prediction_length_words,-0.02393353678271628,0.6797021610244335,0.02393353678271628,Very Weak,Negative,False,Negligible
+causal_frequency,prediction_has_qualifier,0.004279397790249951,0.9411597802445058,0.004279397790249951,Very Weak,Positive,False,Negligible
+causal_frequency,prediction_categorical,0.008983708172688601,0.8768560625628028,0.008983708172688601,Very Weak,Positive,False,Negligible
+causal_frequency,question_length_words,0.06291255052100833,0.2773884710953777,0.06291255052100833,Very Weak,Positive,False,Negligible
+causal_frequency,question_has_date,-0.14414705517865678,0.01244236043349792,0.14414705517865678,Very Weak,Negative,True,Small
+causal_frequency,question_type_binary,-0.04670688710343832,0.4202141567580093,0.04670688710343832,Very Weak,Negative,False,Negligible
+causal_frequency,question_complexity,-0.0011820829043064467,0.9837332102793213,0.0011820829043064467,Very Weak,Negative,False,Negligible
+causal_frequency,usefulness_score,0.11192075197493315,0.052804055906625506,0.11192075197493315,Very Weak,Positive,False,Small
+causal_frequency,correctness,-0.026834332688871303,0.6434164587571374,0.026834332688871303,Very Weak,Negative,False,Negligible
+uncertainty_frequency,confidence_frequency,0.527705539963719,6.576963844653985e-23,0.527705539963719,Moderate,Positive,True,Large
+uncertainty_frequency,prediction_length_words,-0.03468795065407036,0.5495164490934832,0.03468795065407036,Very Weak,Negative,False,Negligible
+uncertainty_frequency,prediction_has_qualifier,-0.20449425663381332,0.00036399117395747877,0.20449425663381332,Very Weak,Negative,True,Small
+uncertainty_frequency,prediction_categorical,0.19639733167959908,0.0006241971641513831,0.19639733167959908,Very Weak,Positive,True,Small
+uncertainty_frequency,question_length_words,0.03313715737550602,0.5675161724666788,0.03313715737550602,Very Weak,Positive,False,Negligible
+uncertainty_frequency,question_has_date,0.047741310389152386,0.40998409808609704,0.047741310389152386,Very Weak,Positive,False,Negligible
+uncertainty_frequency,question_type_binary,0.005463705970226223,0.9249186699986343,0.005463705970226223,Very Weak,Positive,False,Negligible
+uncertainty_frequency,question_complexity,-0.12375052184291917,0.03213586506683526,0.12375052184291917,Very Weak,Negative,True,Small
+uncertainty_frequency,usefulness_score,-0.010576726077129757,0.855241677961706,0.010576726077129757,Very Weak,Negative,False,Negligible
+uncertainty_frequency,correctness,-0.15270332006127307,0.008063169038598588,0.15270332006127307,Very Weak,Negative,True,Small
+confidence_frequency,prediction_length_words,-0.03540193558161312,0.541324585629041,0.03540193558161312,Very Weak,Negative,False,Negligible
+confidence_frequency,prediction_has_qualifier,-0.07721072695806087,0.1822897718534495,0.07721072695806087,Very Weak,Negative,False,Negligible
+confidence_frequency,prediction_categorical,0.10728242416802082,0.06348376671293857,0.10728242416802082,Very Weak,Positive,False,Small
+confidence_frequency,question_length_words,-0.015309165536895741,0.7917251829803601,0.015309165536895741,Very Weak,Negative,False,Negligible
+confidence_frequency,question_has_date,0.08662122902216174,0.13442575127876513,0.08662122902216174,Very Weak,Positive,False,Negligible
+confidence_frequency,question_type_binary,-0.12088086372596787,0.03637979046604388,0.12088086372596787,Very Weak,Negative,True,Small
+confidence_frequency,question_complexity,-0.07949436405459598,0.1696563193660729,0.07949436405459598,Very Weak,Negative,False,Negligible
+confidence_frequency,usefulness_score,-0.05486303439837091,0.3436377338122513,0.05486303439837091,Very Weak,Negative,False,Negligible
+confidence_frequency,correctness,-0.19336868092757803,0.0007596420102622958,0.19336868092757803,Very Weak,Negative,True,Small
+prediction_length_words,prediction_has_qualifier,0.1360060774884708,0.01843210615053975,0.1360060774884708,Very Weak,Positive,True,Small
+prediction_length_words,prediction_categorical,-0.08385800883975593,0.1473507007237957,0.08385800883975593,Very Weak,Negative,False,Negligible
+prediction_length_words,question_length_words,-0.0428514471213411,0.4596337409561279,0.0428514471213411,Very Weak,Negative,False,Negligible
+prediction_length_words,question_has_date,-0.1479656759443098,0.010279497779270395,0.1479656759443098,Very Weak,Negative,True,Small
+prediction_length_words,question_type_binary,0.021968149744479724,0.7047199502504807,0.021968149744479724,Very Weak,Positive,False,Negligible
+prediction_length_words,question_complexity,-0.08666364668226223,0.1342343701008804,0.08666364668226223,Very Weak,Negative,False,Negligible
+prediction_length_words,usefulness_score,0.057346047288331405,0.3222078483523258,0.057346047288331405,Very Weak,Positive,False,Negligible
+prediction_length_words,correctness,-0.0018273231771152546,0.9748563872390728,0.0018273231771152546,Very Weak,Negative,False,Negligible
+prediction_has_qualifier,prediction_categorical,-0.8846517369293829,9.255015039452383e-101,0.8846517369293829,Strong,Negative,True,Large
+prediction_has_qualifier,question_length_words,0.09458112263503898,0.10204457501848303,0.09458112263503898,Very Weak,Positive,False,Negligible
+prediction_has_qualifier,question_has_date,-0.1265634490528588,0.02839302227408962,0.1265634490528588,Very Weak,Negative,True,Small
+prediction_has_qualifier,question_type_binary,0.09932177752846537,0.08591145093068002,0.09932177752846537,Very Weak,Positive,False,Negligible
+prediction_has_qualifier,question_complexity,-0.07356030739299642,0.20390485785867013,0.07356030739299642,Very Weak,Negative,False,Negligible
+prediction_has_qualifier,usefulness_score,-0.07671323927589227,0.18513175491663672,0.07671323927589227,Very Weak,Negative,False,Negligible
+prediction_has_qualifier,correctness,-0.40482045237636816,2.938744715500209e-13,0.40482045237636816,Weak,Negative,True,Medium
+prediction_categorical,question_length_words,-0.17517127866401158,0.0023270570406682084,0.17517127866401158,Very Weak,Negative,True,Small
+prediction_categorical,question_has_date,0.1294405272246039,0.02495772434421902,0.1294405272246039,Very Weak,Positive,True,Small
+prediction_categorical,question_type_binary,-0.13722155123693863,0.017402824420042838,0.13722155123693863,Very Weak,Negative,True,Small
+prediction_categorical,question_complexity,0.015272763624472278,0.7922091076747708,0.015272763624472278,Very Weak,Positive,False,Negligible
+prediction_categorical,usefulness_score,0.11745044684442975,0.04206769664210059,0.11745044684442975,Very Weak,Positive,True,Small
+prediction_categorical,correctness,0.442039542692415,8.805297772771593e-16,0.442039542692415,Weak,Positive,True,Medium
+question_length_words,question_has_date,0.017762696852102206,0.7593010723267082,0.017762696852102206,Very Weak,Positive,False,Negligible
+question_length_words,question_type_binary,-0.20463860975058187,0.00036043942158527477,0.20463860975058187,Very Weak,Negative,True,Small
+question_length_words,question_complexity,0.43259019279605404,4.122085321517285e-15,0.43259019279605404,Weak,Positive,True,Medium
+question_length_words,usefulness_score,-0.09754503960455643,0.09169943987266815,0.09754503960455643,Very Weak,Negative,False,Negligible
+question_length_words,correctness,-0.13628837479241643,0.018188439795081803,0.13628837479241643,Very Weak,Negative,True,Small
+question_has_date,question_type_binary,-0.09637388493048539,0.09568224895916347,0.09637388493048539,Very Weak,Negative,False,Negligible
+question_has_date,question_complexity,0.161690802667475,0.004994762055222295,0.161690802667475,Very Weak,Positive,True,Small
+question_has_date,usefulness_score,0.2120023286086765,0.00021663034929296827,0.2120023286086765,Very Weak,Positive,True,Small
+question_has_date,correctness,-0.056115041528452814,0.3327213722986207,0.056115041528452814,Very Weak,Negative,False,Negligible
+question_type_binary,question_complexity,-0.5441335104671943,1.6078316210520141e-24,0.5441335104671943,Moderate,Negative,True,Large
+question_type_binary,usefulness_score,-0.09489291103703228,0.10091462204226649,0.09489291103703228,Very Weak,Negative,False,Negligible
+question_type_binary,correctness,-0.06360866976751109,0.2720963822083538,0.06360866976751109,Very Weak,Negative,False,Negligible
+question_complexity,usefulness_score,0.030041840175145478,0.6042596563323318,0.030041840175145478,Very Weak,Positive,False,Negligible
+question_complexity,correctness,0.051917413165116465,0.3702066052355965,0.051917413165116465,Very Weak,Positive,False,Negligible
+usefulness_score,correctness,0.024540820172089514,0.6720408265231913,0.024540820172089514,Very Weak,Positive,False,Negligible

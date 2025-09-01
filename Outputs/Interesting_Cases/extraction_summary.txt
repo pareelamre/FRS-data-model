@@ -1,0 +1,30 @@
+INTERESTING CASES EXTRACTION SUMMARY
+========================================
+
+Generated: 2025-08-14 13:44:25
+Total cases extracted: 81
+Source dataset: combined_with_sureness.csv (300 samples)
+
+CATEGORIES:
+---------------
+Concise Rationales: 5 cases
+Divergent Model Behavior: 15 cases
+High Conditional Usage: 5 cases
+High Hedge Usage: 5 cases
+High Modal Usage: 5 cases
+High Negation Usage: 5 cases
+High Numeric Probability: 3 cases
+Highest Sureness - DeepSeek-R1: 5 cases
+Highest Sureness - LLaMA-3.3-70B: 5 cases
+Highest Sureness - LLaMA-4-Scout-17B: 5 cases
+Low Numeric Probability: 3 cases
+Lowest Sureness - DeepSeek-R1: 5 cases
+Lowest Sureness - LLaMA-3.3-70B: 5 cases
+Lowest Sureness - LLaMA-4-Scout-17B: 5 cases
+Verbose Rationales: 5 cases
+
+OUTPUT FILES:
+---------------
+CSV: Outputs/Interesting_Cases\interesting_cases.csv
+Markdown: Outputs/Interesting_Cases\interesting_cases_report.md
+Summary: Outputs/Interesting_Cases\extraction_summary.txt

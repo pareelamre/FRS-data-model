@@ -1,0 +1,4 @@
+Llama-4-Scout-17B-16E-Instruct - December 2023
+DeepSeek-R1 - December 2023
+Llama-3.3-70B-Instruct - December 2023
+

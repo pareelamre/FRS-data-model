@@ -1,0 +1,35 @@
+{
+  "data_processing": {
+    "output_dir": "datasets",
+    "backup_enabled": true,
+    "validation_enabled": true,
+    "max_file_size_mb": 100
+  },
+  "model_evaluation": {
+    "models_dir": "Models",
+    "timeout_seconds": 300,
+    "max_retries": 3,
+    "batch_size": 10,
+    "supported_models": [
+      "DeepSeek-R1",
+      "Llama-3.3-70B-Instruct", 
+      "Llama-4-Scout-17B-16E-Instruct",
+      "GPT-4"
+    ]
+  },
+  "analysis": {
+    "plots_dir": "Outputs",
+    "correlation_threshold": 0.5,
+    "significance_level": 0.05,
+    "sureness_scoring": {
+      "sentence_weighting": false,
+      "debug_mode": false
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "log_dir": "logs",
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  }
+}

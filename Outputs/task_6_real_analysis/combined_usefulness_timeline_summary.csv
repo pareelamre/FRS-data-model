@@ -1,0 +1,11 @@
+question_id,question,model,temporal_expressions_count,future_score,rationale_length
+0,"Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",DeepSeek-R1,0,0.0,208
+1,"Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, sharehol...",DeepSeek-R1,1,0.0,761
+2,"Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 20...",DeepSeek-R1,0,0.0,913
+3,Will Oppenheimer win the most Oscar awards?,DeepSeek-R1,1,0.0,758
+4,Will Sir Lindsay Hoyle remain speaker of the House of Commons until March 1st 2024?,DeepSeek-R1,0,0.16666666666666666,794
+5,Will President Biden issue an executive order on immigration before the State of the Union on March ...,DeepSeek-R1,1,0.0,987
+6,"Will Nvidia be in the top four companies by market capitalization on March 29, 2024?",DeepSeek-R1,1,0.0,950
+7,"Will India enact a law expanding the Minimum Support Price for crops before April 1, 2024?",DeepSeek-R1,0,0.16666666666666666,1129
+8,Will Israel expand its ground invasion to the city of Rafah on or before the first day of Ramadan (b...,DeepSeek-R1,0,0.0,1185
+9,"Before April 1 2024, will the Supreme Court agree to hear an appeal from Donald Trump on the questio...",DeepSeek-R1,1,0.16666666666666666,1245

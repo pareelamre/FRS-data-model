@@ -1,0 +1,58 @@
+METRIC CORRELATION ANALYSIS REPORT
+==================================================
+
+Analysis Date: 2025-08-13 18:26:41
+Correlation Threshold: 0.3
+
+DATASET SUMMARY
+--------------------
+Total samples: 300
+Models analyzed: DeepSeek-R1, LLaMA-3.3-70B, LLaMA-4-Scout-17B
+Numeric features: 33
+
+STRONG CORRELATIONS
+--------------------
+  • has_timeframe <-> uncertainty_sources_count: r = 1.000 (positive)
+  • rationale_length_chars <-> rationale_length_words: r = 0.983 (positive)
+  • causal_present <-> causal_frequency: r = 0.966 (positive)
+  • prediction_has_qualifier <-> prediction_categorical: r = -0.885 (negative)
+  • numbers_count <-> dates_count: r = 0.807 (positive)
+  • uncertainty_present <-> uncertainty_frequency: r = 0.790 (positive)
+  • rationale_length_words <-> unique_words_ratio: r = -0.674 (negative)
+  • temporal_present <-> usefulness_score: r = 0.661 (positive)
+  • rationale_length_sentences <-> avg_sentence_length: r = -0.656 (negative)
+  • rationale_length_chars <-> rationale_length_sentences: r = 0.640 (positive)
+
+PRINCIPAL COMPONENT ANALYSIS
+------------------------------
+Components needed for 95% variance: 21
+First 3 components explain: 35.7% of variance
+
+PC1 (explains 16.8% variance):
+  • rationale_length_chars: 0.379
+  • rationale_length_words: 0.371
+  • rationale_length_sentences: 0.298
+  • prediction_categorical: 0.272
+  • unique_words_ratio: 0.234
+
+PC2 (explains 10.7% variance):
+  • dates_count: 0.380
+  • numbers_count: 0.370
+  • temporal_present: 0.341
+  • correctness: 0.269
+  • avg_sentence_length: 0.261
+
+PC3 (explains 8.2% variance):
+  • uncertainty_frequency: 0.356
+  • uncertainty_present: 0.326
+  • condition_frequency: 0.277
+  • usefulness_score: 0.276
+  • conditions_present: 0.266
+
+INTERPRETATION GUIDELINES
+-------------------------
+• Strong positive correlations (r > 0.5): Metrics measure similar constructs
+• Strong negative correlations (r < -0.5): Metrics are inversely related
+• Weak correlations (|r| < 0.3): Metrics capture different aspects
+• High-loading PCA features: Core dimensions of evaluation
+• Consider removing highly correlated redundant metrics

@@ -1,0 +1,26 @@
+original_index,template_name,prompt,response,is_valid,validation_errors,extracted_answer,extracted_rationale,cleaned_response,expected_format,component_conditions,component_evidence,component_assumptions,component_uncertainty,component_confidence,requires_json
+0,json_components,,"```json
+{
+  ""answer"": ""yes"",
+  ""rationale"": ""Based on historical data, cherry blossoms in Tokyo typically reach full bloom between March 28-31. Given that 2024 weather patterns are similar to recent years, there is a high probability they will bloom before April 5."",
+  ""components"": {
+    ""conditions"": ""Weather patterns similar to historical average"",
+    ""evidence"": ""Historical bloom dates from 2013-2023 show average of March 28-31"",
+    ""assumptions"": ""Weather remains consistent with recent patterns"",
+    ""uncertainty"": ""Unusual weather events could delay or accelerate blooming"",
+    ""confidence"": ""High confidence based on consistent historical pattern""
+  }
+}
+```",True,,yes,"Based on historical data, cherry blossoms in Tokyo typically reach full bloom between March 28-31. Given that 2024 weather patterns are similar to recent years, there is a high probability they will bloom before April 5.","{
+  ""answer"": ""yes"",
+  ""rationale"": ""Based on historical data, cherry blossoms in Tokyo typically reach full bloom between March 28-31. Given that 2024 weather patterns are similar to recent years, there is a high probability they will bloom before April 5."",
+  ""components"": {
+    ""conditions"": ""Weather patterns similar to historical average"",
+    ""evidence"": ""Historical bloom dates from 2013-2023 show average of March 28-31"",
+    ""assumptions"": ""Weather remains consistent with recent patterns"",
+    ""uncertainty"": ""Unusual weather events could delay or accelerate blooming"",
+    ""confidence"": ""High confidence based on consistent historical pattern""
+  }
+}",json,Weather patterns similar to historical average,Historical bloom dates from 2013-2023 show average of March 28-31,Weather remains consistent with recent patterns,Unusual weather events could delay or accelerate blooming,High confidence based on consistent historical pattern,True
+1,question_only,,"Yes, I predict the cherry blossoms will reach full bloom before April 5, 2024. My reasoning is that historical data shows Tokyo cherry blossoms typically bloom in late March to early April, and weather conditions appear normal for this year.",True,,yes,"is that historical data shows Tokyo cherry blossoms typically bloom in late March to early April, and weather conditions appear normal for this year.","Yes, I predict the cherry blossoms will reach full bloom before April 5, 2024. My reasoning is that historical data shows Tokyo cherry blossoms typically bloom in late March to early April, and weather conditions appear normal for this year.",text,,,,,,False
+2,json_basic,,I think the answer is yes because of the timing and historical patterns.,False,Validation error: No JSON object found in response,yes,of the timing and historical patterns.,I think the answer is yes because of the timing and historical patterns.,json,,,,,,True

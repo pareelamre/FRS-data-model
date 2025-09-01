@@ -1,0 +1,127 @@
+{
+  "dataset_name": "standardized",
+  "analysis_timestamp": "2025-09-01T13:13:49.111816",
+  "total_records": 10,
+  "timeline_data": [
+    {
+      "question_id": 0,
+      "question": "Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 0,
+      "temporal_details": [],
+      "future_score": 0.0,
+      "rationale_length": 208
+    },
+    {
+      "question_id": 1,
+      "question": "Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, shareholder meeting?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 1,
+      "temporal_details": [
+        {
+          "text": "early 2024",
+          "start": 276,
+          "end": 286
+        }
+      ],
+      "future_score": 0.0,
+      "rationale_length": 761
+    },
+    {
+      "question_id": 2,
+      "question": "Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 0,
+      "temporal_details": [],
+      "future_score": 0.0,
+      "rationale_length": 913
+    },
+    {
+      "question_id": 3,
+      "question": "Will Oppenheimer win the most Oscar awards?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 1,
+      "temporal_details": [
+        {
+          "text": "march 10, 2024",
+          "start": 709,
+          "end": 723
+        }
+      ],
+      "future_score": 0.0,
+      "rationale_length": 758
+    },
+    {
+      "question_id": 4,
+      "question": "Will Sir Lindsay Hoyle remain speaker of the House of Commons until March 1st 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 0,
+      "temporal_details": [],
+      "future_score": 0.16666666666666666,
+      "rationale_length": 794
+    },
+    {
+      "question_id": 5,
+      "question": "Will President Biden issue an executive order on immigration before the State of the Union on March 7, 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 1,
+      "temporal_details": [
+        {
+          "text": "early 2024",
+          "start": 975,
+          "end": 985
+        }
+      ],
+      "future_score": 0.0,
+      "rationale_length": 987
+    },
+    {
+      "question_id": 6,
+      "question": "Will Nvidia be in the top four companies by market capitalization on March 29, 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 1,
+      "temporal_details": [
+        {
+          "text": "late 2023",
+          "start": 96,
+          "end": 105
+        }
+      ],
+      "future_score": 0.0,
+      "rationale_length": 950
+    },
+    {
+      "question_id": 7,
+      "question": "Will India enact a law expanding the Minimum Support Price for crops before April 1, 2024?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 0,
+      "temporal_details": [],
+      "future_score": 0.16666666666666666,
+      "rationale_length": 1129
+    },
+    {
+      "question_id": 8,
+      "question": "Will Israel expand its ground invasion to the city of Rafah on or before the first day of Ramadan (before March 12, 2024)?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 0,
+      "temporal_details": [],
+      "future_score": 0.0,
+      "rationale_length": 1185
+    },
+    {
+      "question_id": 9,
+      "question": "Before April 1 2024, will the Supreme Court agree to hear an appeal from Donald Trump on the question of presidential immunity?",
+      "model": "DeepSeek-R1",
+      "temporal_expressions": 1,
+      "temporal_details": [
+        {
+          "text": "after 2023",
+          "start": 1202,
+          "end": 1212
+        }
+      ],
+      "future_score": 0.16666666666666666,
+      "rationale_length": 1245
+    }
+  ]
+}

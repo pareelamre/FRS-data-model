@@ -1,0 +1,150 @@
+template_name,prompt,category
+question_only,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Please provide your prediction (yes/no) and brief reasoning.",base
+question_background,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Please provide your prediction (yes/no) and reasoning based on the background information.",base
+question_background_news,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please provide your prediction (yes/no) and reasoning based on all available information.",base
+full_context,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Resolution Criteria:
+Not provided
+
+Please provide your prediction (yes/no) and comprehensive reasoning considering all provided context.",base
+few_shot,"Here are some examples of similar forecasting questions and answers:
+
+No examples provided
+
+Now, please answer the following question:
+
+Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+Background: {'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+News: Not provided
+
+Please provide your prediction (yes/no) and reasoning following the pattern shown in the examples.",few_shot
+rationale_framework,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+When answering, please consider the following aspects:
+- Conditions: What conditions or scenarios could affect this outcome?
+- Evidence: What evidence supports or contradicts this prediction?
+- Assumptions: What key assumptions are you making?
+- Uncertainty: What are the main sources of uncertainty?
+
+Please provide your prediction (yes/no) and comprehensive rationale addressing these components.",base
+comprehensive_rationale,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please provide a thorough analysis considering:
+1. Conditions: What specific conditions could influence the outcome?
+2. Evidence: What supporting or contradicting evidence exists?
+3. Assumptions: What assumptions underlie your reasoning?
+4. Uncertainty: What are the key uncertainties and unknowns?
+5. Confidence: How confident are you in your prediction?
+6. Timeframe: How does timing affect your prediction?
+7. Context: What broader contextual factors matter?
+8. Alternatives: What alternative scenarios should be considered?
+
+Provide your prediction (yes/no) and detailed rationale addressing each component.",base
+json_basic,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please respond in the following JSON format:
+
+{
+  ""answer"": ""yes/no"",
+  ""rationale"": ""Your detailed reasoning here""
+}
+
+Make sure your response is valid JSON.",json
+json_components,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Please respond in the following JSON format:
+
+{
+  ""answer"": ""yes/no"",
+  ""rationale"": ""Your overall reasoning"",
+  ""components"": {
+    ""conditions"": ""Key conditions affecting the outcome"",
+    ""evidence"": ""Supporting or contradicting evidence"",
+    ""assumptions"": ""Key assumptions made"",
+    ""uncertainty"": ""Main sources of uncertainty"",
+    ""confidence"": ""Your confidence level and reasoning""
+  }
+}
+
+Ensure your response is valid JSON and addresses all components.",json
+json_comprehensive,"Question: Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?
+
+Background Information:
+{'avg_full_bloom_date': 'march 28–31 (2013–2023)', 'earliest_recent_bloom': 'march 14 (2023)', 'latest_recent_bloom': 'april 11 (2014)'} {'training_cutoff': 'december 2023', 'lack_of_2024_weather_data': true}
+
+Recent News/Context:
+Not provided
+
+Resolution Criteria:
+Not provided
+
+Please provide a comprehensive analysis in the following JSON format:
+
+{
+  ""answer"": ""yes/no"",
+  ""rationale"": ""Your comprehensive reasoning"",
+  ""confidence_score"": ""0.0-1.0"",
+  ""components"": {
+    ""conditions"": ""Specific conditions that could influence the outcome"",
+    ""evidence"": ""Evidence supporting or contradicting your prediction"", 
+    ""assumptions"": ""Key assumptions underlying your reasoning"",
+    ""uncertainty"": ""Primary sources of uncertainty and risk factors"",
+    ""confidence"": ""Explanation of your confidence level"",
+    ""timeframe"": ""How timing affects your prediction"",
+    ""context"": ""Relevant contextual factors"",
+    ""alternatives"": ""Alternative scenarios or outcomes to consider""
+  },
+  ""metadata"": {
+    ""reasoning_depth"": ""superficial/moderate/deep"",
+    ""information_completeness"": ""low/medium/high"",
+    ""prediction_difficulty"": ""easy/moderate/hard""
+  }
+}
+
+Ensure your response is valid JSON.",json

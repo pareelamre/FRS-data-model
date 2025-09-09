@@ -1,0 +1,72 @@
+﻿[
+    {
+        "group_id":  59,
+        "size":  2,
+        "event":  "Markets News, May 6, 2025: Stocks Fall for 2nd Straight Day as Investors Await Tariff News, Fed Decision; Palantir Plung…",
+        "rationale":  "as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+        "credibility_mix":  "Medium:2"
+    },
+    {
+        "group_id":  26,
+        "size":  2,
+        "event":  "Taiwan will vote on restarting a nuclear reactor as power demand surges from AI Mitrade",
+        "rationale":  "as power demand surges from AI Mitrade",
+        "credibility_mix":  "Medium:2"
+    },
+    {
+        "group_id":  61,
+        "size":  1,
+        "event":  "Markets News, May 12, 2025: Stocks Surge After US, China Agree to Slash Tariffs; Dow Jumps Nearly 1,200 Points as Amazon…",
+        "rationale":  "as Amazon, Apple, Nike Soar Investopedia",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  62,
+        "size":  1,
+        "event":  "Markets News, May 15, 2024: Stocks Close at Record Highs After Inflation Report; Meme Stocks Slump Investopedia",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  60,
+        "size":  1,
+        "event":  "Markets News, May 8, 2025: Stocks Close Higher After Trump Unveils UK Trade Deal, Says More Are Coming; Bitcoin Jumps Ab…",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  57,
+        "size":  1,
+        "event":  "Machop Community Day Classic (May 2025) PokÃ©mon GO Hub",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  58,
+        "size":  1,
+        "event":  "Ban On Recreational Marijuana Upheld in West Springfield, Mass., As Council Overrides Mayor\u0027s Veto Cannabis Business Tim…",
+        "rationale":  "As Council Overrides Mayor\u0027s Veto Cannabis Business Times",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  66,
+        "size":  1,
+        "event":  "Thailand: Truce does not mean everything will return to the previous state á‰ News from Fakti.bg - World Fakti.bg",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  67,
+        "size":  1,
+        "event":  "Bolsonaro could face conviction by September Valor International",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    },
+    {
+        "group_id":  65,
+        "size":  1,
+        "event":  "A mass recall of â€˜pro-Chinaâ€™ lawmakers could break that CNN",
+        "rationale":  "",
+        "credibility_mix":  "Medium:1"
+    }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "predicted_future_event": "Question Will the first extraterrestrial life-forms we encounter be carbon-based?",
+    "predicted_attribute": null,
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "conditions": null,
+    "rationale": null,
+    "modality": "will",
+    "timestamp": null,
+    "source_url": "https://www.metaculus.com/questions/3158/first-contact-with-carbon-based-aliens/",
+    "source_title": "First Contact With Carbon-Based Aliens",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  }
+]

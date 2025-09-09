@@ -1,0 +1,18 @@
+{
+  "reuters.com": 1.0,
+  "apnews.com": 0.98,
+  "bbc.com": 0.96,
+  "bbc.co.uk": 0.96,
+  "ft.com": 0.95,
+  "bloomberg.com": 0.95,
+  "nytimes.com": 0.94,
+  "washingtonpost.com": 0.93,
+  "theguardian.com": 0.92,
+  "economist.com": 0.92,
+  "wsj.com": 0.92,
+  "cnbc.com": 0.9,
+  "metaculus.com": 0.9,
+  "news.google.com": 0.7,
+  "unknown": 0.6
+}
+

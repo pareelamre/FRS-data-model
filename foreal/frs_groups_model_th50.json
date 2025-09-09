@@ -1,0 +1,1517 @@
+[
+  {
+    "group_id": 32,
+    "size": 3,
+    "event_exemplar": "Markets News, May 22, 2025: S&P 500 Closes Flat, Nasdaq Inches Higher as Stocks Stabilize After Sell-Off; Bond Yields Retreat, Bitcoin Surges Investopedia",
+    "rationale_exemplar": "as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+    "members": [
+      {
+        "i": 31,
+        "predicted_future_event": "Markets News, May 22, 2025: S&P 500 Closes Flat, Nasdaq Inches Higher as Stocks Stabilize After Sell-Off; Bond Yields Retreat, Bitcoin Surges Investopedia",
+        "rationale": "as Stocks Stabilize After Sell-Off; Bond Yields Retreat, Bitcoin Surges Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-27T10:01:21Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRaUVrRGxzTktxV1pJbXlfa2NReDdhMkVYU1RIcHdiTHd6ekhmR3JObXBCMzlQTG1DVl9fVVNyU2dsRXg5cmhoRnFidTdpU0RzSWMxXzJhREx6allEaHdYQ2FOT2Vwc25ZOTliZDNmaw?oc=5",
+        "question_id": 39191
+      },
+      {
+        "i": 58,
+        "predicted_future_event": "Markets News, May 6, 2025: Stocks Fall for 2nd Straight Day as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+        "rationale": "as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T07:38:16Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IQ3VkaWJEMzFma3JjNDItNVNCY3JORkxEaExoczUwWE9LdktjX1RhNVJZZVNQaUlBcmxJd2hDUjZhSmZsRnVzMkZhcl8tYUdPSE80N2RkZ0xEMExuZlVhSHc5SG4tdHE3ZlRsSERSQQ?oc=5",
+        "question_id": 39025
+      },
+      {
+        "i": 62,
+        "predicted_future_event": "Markets News, May 6, 2025: Stocks Fall for 2nd Straight Day as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+        "rationale": "as Investors Await Tariff News, Fed Decision; Palantir Plunges After Earnings Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T05:26:09Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IQ3VkaWJEMzFma3JjNDItNVNCY3JORkxEaExoczUwWE9LdktjX1RhNVJZZVNQaUlBcmxJd2hDUjZhSmZsRnVzMkZhcl8tYUdPSE80N2RkZ0xEMExuZlVhSHc5SG4tdHE3ZlRsSERSQQ?oc=5",
+        "question_id": 39015
+      }
+    ]
+  },
+  {
+    "group_id": 26,
+    "size": 2,
+    "event_exemplar": "Taiwan will vote on restarting a nuclear reactor as power demand surges from AI Mitrade",
+    "rationale_exemplar": "as power demand surges from AI Mitrade",
+    "members": [
+      {
+        "i": 25,
+        "predicted_future_event": "Taiwan will vote on restarting a nuclear reactor as power demand surges from AI Mitrade",
+        "rationale": "as power demand surges from AI Mitrade",
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T00:08:07Z",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJSmlLd0tnOXVpR2hWcmdGQUxxRVRZaDUxNnNJbENwbEliaVpUY19pM3dpUUlWVDgxNGtwaGNXWE5KWmlYcWVzREs5azhaUDJyaUd2dE9USDBHRWpiNFAtZ1Q5ckZyYUp5T1lfVFBJTlp1WktNeFg4XzlsYXJpaDA?oc=5",
+        "question_id": 39204
+      },
+      {
+        "i": 71,
+        "predicted_future_event": "Taiwan will vote on restarting a nuclear reactor as power demand surges from AI Mitrade",
+        "rationale": "as power demand surges from AI Mitrade",
+        "credibility": "Medium",
+        "timestamp": "2025-07-25T17:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJSmlLd0tnOXVpR2hWcmdGQUxxRVRZaDUxNnNJbENwbEliaVpUY19pM3dpUUlWVDgxNGtwaGNXWE5KWmlYcWVzREs5azhaUDJyaUd2dE9USDBHRWpiNFAtZ1Q5ckZyYUp5T1lfVFBJTlp1WktNeFg4XzlsYXJpaDA?oc=5",
+        "question_id": 38896
+      }
+    ]
+  },
+  {
+    "group_id": 35,
+    "size": 2,
+    "event_exemplar": "Markets News, May 2, 2025: Stocks Erase April's Losses on Strong Jobs Report, Hope for China Tariff Talks; S&P 500 Has Longest Winning Streak Since 2004 Investopedia",
+    "rationale_exemplar": "as Longest Winning Streak Since 2004 Investopedia",
+    "members": [
+      {
+        "i": 34,
+        "predicted_future_event": "Markets News, May 2, 2025: Stocks Erase April's Losses on Strong Jobs Report, Hope for China Tariff Talks; S&P 500 Has Longest Winning Streak Since 2004 Investopedia",
+        "rationale": "as Longest Winning Streak Since 2004 Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T18:52:28Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tR1pOOFRmcG84dHF3TnRkNV90al9PZ0lzZ0lBd0VDcGRqV1dZSmNaYzBOUndwQjl2N3NXNW1LQVBkRTY5RGYtU1lWNVR0SWNRWkhKQnFtaDJWdG1oWjBSV1B4QWV4NEp2dVNOUTJWMA?oc=5",
+        "question_id": 39187
+      },
+      {
+        "i": 60,
+        "predicted_future_event": "Markets News, May 12, 2025: Stocks Surge After US, China Agree to Slash Tariffs; Dow Jumps Nearly 1,200 Points as Amazon, Apple, Nike Soar Investopedia",
+        "rationale": "as Amazon, Apple, Nike Soar Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T09:15:51Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BdFdLeUxJZGVxSEE5elJXSkFLWUhCNlg5X29uLTd1eXFPSlNKVzdfUW40SDlQYm1oN2kxaG1KaERnc0lzMHlvMTJQNTFWRWdidkxlQ25TTzQ3SnJWWVBRSXYtWFFWWkxjMmp1Y3huYw?oc=5",
+        "question_id": 39021
+      }
+    ]
+  },
+  {
+    "group_id": 1,
+    "size": 1,
+    "event_exemplar": "Trump says Fed rate cuts will make a solid US economy even better.",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 0,
+        "predicted_future_event": "Trump says Fed rate cuts will make a solid US economy even better.",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T21:27:42Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZyd3drTTViSGJ3dG4ybTd2b2lTc282ZmtIcUljSnFGdVFTbUdhR0o1SHdtaFVmN05UOWNYR2lNZFBmSGg1WEg3OUppRW1MVG9kYzdLWGlXSTIzNC1RbEJ6Q2tjOWg4anNjNGZZdW8tZGc1NXY1LWhfeXRmenpXRWlON2VoanZ4RE9tV2NTUmdvU1Eyb0JxTFFvX3N2MWpOcjRjTW1ES2w3RUk?oc=5",
+        "question_id": 39697
+      }
+    ]
+  },
+  {
+    "group_id": 2,
+    "size": 1,
+    "event_exemplar": "Could cuts help Democrats win some of them back?",
+    "rationale_exemplar": "as rely on Medicaid",
+    "members": [
+      {
+        "i": 1,
+        "predicted_future_event": "Could cuts help Democrats win some of them back?",
+        "rationale": "as rely on Medicaid",
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T13:26:21Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjFGQWNKWkI0MXktNWVna0NhTHh0NW1iU0pyWDlKMTlMdEhuckZFUTZOOWU1TTR0TmpVVEVFcGlYN3RiNnp3aW9fbTdZczRjOEstZDVyZ2Z3UnlUZEljXzRVd1RHX2hFbGxPaFoyZXJCVVVnT1lmUllCNFMxLVhsTE1raldORFg5a2JqUHNmU3NidXczNVVMN3E1SdIBoAFBVV95cUxQYm5YMnBlSDJaZUpGN3l1VUJWZ1h2VzQ4WGNUN3IybzFwUVg4czZNNExpODlVcEZBQUxYMG5OdkNLWVJFd3ZYVWg4NTZNTDcyRWFKaDExZS1FSTBRNVlnMjBGOHZxWXNhVjhNYmdaNGs2cUp4Ry1NWnd0azRNdjc2eXpUZXlKZVBvclRYeHFiZ1ZSd2oyLXFzWGVIT21uNTZo?oc=5",
+        "question_id": 39695
+      }
+    ]
+  },
+  {
+    "group_id": 3,
+    "size": 1,
+    "event_exemplar": "When will mortgage rates go down?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 2,
+        "predicted_future_event": "When will mortgage rates go down?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T11:16:15Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTElsU3BNZmZmWUhlUDhxMVo0UWl0SkpVQ2JZR0xoeFRoVGpRRmtPWUw4MjZ1ekJJWEpCdkQ4RDN3akFtUVhhVE55UVlsdDBwVG80LWJIMkwyV1lqZGNjb3dwN2RPMDItejR4dk5EUU1FdWlmNFBicmtxWW1wQl9Ud1E1dDRGdGIwQWE0Z2hCdUhMd1gyLVNHQkNlamlxcG9fNmFFRFhOT3FsemNzeVFGWHBoYmVZWFdQd1hDZkFTNVVOb01VRnVYVE1pT0RKNEpkT3dYT2VzX3FvQlRmalZjUkd3bkZWNmtj?oc=5",
+        "question_id": 39690
+      }
+    ]
+  },
+  {
+    "group_id": 4,
+    "size": 1,
+    "event_exemplar": "What it could mean for the Fed to lose its independence WUSA9",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 3,
+        "predicted_future_event": "What it could mean for the Fed to lose its independence WUSA9",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T05:24:03Z",
+        "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMDNfcXRLZGc1SG9KSGU1ZF9uWDRnOVcxV0thc3N4UXJjaDFfUHZ5aE8zT2tTT3E4RHpoSmMtT19ZWnB2S2QweHlTVF8wR1YxcjNpV1VEMEZDQzBkQnQ0LXptWU5NN29wSmFMRy1JWHNQNFlxWTZzUVpYQmNYMmpHYzFsXzMyLWtORUVldGdaQ3JXV0hCdWtxenV0TVI2R0JGZUg2Xzd5Zk84bHJGb2VwNkJPd1RMNlAtQVdpaV9TS05GMS1KcnFSQWl0Vjc?oc=5",
+        "question_id": 39689
+      }
+    ]
+  },
+  {
+    "group_id": 5,
+    "size": 1,
+    "event_exemplar": "Experts' picks: Who will win the US Open?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 4,
+        "predicted_future_event": "Experts' picks: Who will win the US Open?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T07:06:12Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzVhc2NfSWZDWGtPSy1mYjVHU2hRcHppWjh3dWZvem54Nk5BdXo5QWpRa29LMmkxajNyckN5OTVOYjhkZElhSU9qckVvS29zdXZKUFl2ZlhTb1Vib08ybHZfQkVvSEJLNVM2aXB3eE9fSmp3TkZ3TnBEdEhmY1BNT2VGVE1GLXc3bWFaUnNzaWxySnNRUUh0TkZKUzNUTXVjS1ZHd1M0emU0SW8?oc=5",
+        "question_id": 39686
+      }
+    ]
+  },
+  {
+    "group_id": 6,
+    "size": 1,
+    "event_exemplar": "US Open 2025 live updates: Day 9 scores, results with Sinner on court after Venus Williams wins and Gauff out The New York Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 5,
+        "predicted_future_event": "US Open 2025 live updates: Day 9 scores, results with Sinner on court after Venus Williams wins and Gauff out The New York Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T18:08:17Z",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOak81aHQtT29oUXA4MUstOENKYWxFN3JsdWp5SUtsYjkwY2libWRMVmJOaDlBbnROXzhtVXJLVmZDUDZBNFpZTjRSS2JwOHVUMWpTdnkwUVpESjg1N3U0azM4SDJIWW13ZWRVcEt4dzd6d0RlazI0dmJsRmVGVnF3V3BmMEFhSk5CU2E3Yk5DNFl0T191TDEyaldfSjlNZXU4Sk5WRU1YZw?oc=5",
+        "question_id": 39683
+      }
+    ]
+  },
+  {
+    "group_id": 7,
+    "size": 1,
+    "event_exemplar": "Ahead of Market: 10 things that will decide stock market action on Friday The Economic Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 6,
+        "predicted_future_event": "Ahead of Market: 10 things that will decide stock market action on Friday The Economic Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T11:49:41Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNajk5SktQcVRBc0Fzamp3TkZFWmdYQmdrbWFKWW9Pc19jNW8zLXpfbnNxQ0JocndHaDFTVGNTazlnLW5WZlVfcTNlVk02bWF1WWtaeWdOYXhsSGZyS2RfTVN3VHAza1JqOWtCQXNIYXg3cTNnQlhSV0pIM3dPd1RsM2R0WUVENGJyRXdJNEdzTGp3QnZZQU82TVZtQ25mTzZYOXlXU0JEdUUzd2xUcVlKNWNsQjlEbGhINi14RFFPdjktbm5pSVBVeGJpTnBVNWpJUllyeUdjUDBsdzJIeEtJ0gHkAUFVX3lxTE5qc1AyTzl1Y0NjS1VwV0FBYmxRcnQwLUpwT2JhdWx3ZTBMTzBzajZ1bVE4bnRvTkVPeGNueThLYjhJNzhKNlNUNndHUkpQWlJpQkN3ZmRIMmNqR3pSZXJkV1c3WWhsSXhISkI5QVZTMkdMTlhudmQ0VlFadXNxS1dkREVUOFNGVFV0azloQ3ZiUFNfbWVWQll4SnE0VkZoUUh2Z1RoV2daU25WLWU1RlFPT2hsU3EwbnQ3UTc4bVN2NnRlcWxRaVZ2djJKT2JQanNHc2QtcXktUHVMYkhsbVAtUXZmTw?oc=5",
+        "question_id": 39657
+      }
+    ]
+  },
+  {
+    "group_id": 8,
+    "size": 1,
+    "event_exemplar": "Indian Sports Wrap, May 18: World Athletics website confirms Bronze Level Continental Tour meet in Bhubaneswar on August 10 Sportstar",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 7,
+        "predicted_future_event": "Indian Sports Wrap, May 18: World Athletics website confirms Bronze Level Continental Tour meet in Bhubaneswar on August 10 Sportstar",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T22:40:08Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd3dPZW50SkJtMjVyYTdUUmwyZEhOTDRlMnlWZVUxQVF0MGVDMVNkV1l1ZTlpb0NRelhwZWFreG9hUTJxam9xV0UtWlZzZ1ZlQ2Z4dVRKOFBfZS1mU2dWM2sydkgwSV9RdzhoSEM3YzdMNU5GLUxfTUM0Mm1hQnlTQ0kxUzBOOFpkeDBLTWYtQzMwVDBmNldsVVVWUkRuQVhEZVJvYjc4OTRSU3B2UWZXN1VwWkxWM3ZXeU51VHNINnfSAccBQVVfeXFMTjdtX1p6aENWeXJzbkh1ZFIzaENhNUhDbVVtVU13X3Bud0NOX1RYenJWRWhLbnZ1QWJMR3UwOU1PM2lWTlhBSTQ4TUwzdnNPZHJYNVdLdHNlVHI3ZldrajBMaGpnZjRZdjloSFVFclFXYnBHbkxyWEdORUllVFptU2R2ODhCTzd6WTN5dEkzZ1B0dDdrN1NSbG9PNENpZDJ3d19qcVJZWW54MHZwZ1ZlTW1MLXpOZ05HS1N4NVI3OVR3N3laWlV3VQ?oc=5",
+        "question_id": 39365
+      }
+    ]
+  },
+  {
+    "group_id": 9,
+    "size": 1,
+    "event_exemplar": "How Trump Plans to Seize the Power of the Purse From Congress ProPublica",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 8,
+        "predicted_future_event": "How Trump Plans to Seize the Power of the Purse From Congress ProPublica",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T18:01:58Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWHk4RnIxeGRFVVFFNnBOWHJhLUpDTmlJMExWeEt3ZVVOUFpWdHZVSmVqb29hZXZ5NlFMQXBDQWsxM1JnN3QxN3JHZWYtcEdsM2hBTkZ0VEMyQl9LM2NRcWhEc1ZGejZSTlBBajREdTRWNlFDcjBabWV5VkgwTWoxUXpRX0haRVQySm9V?oc=5",
+        "question_id": 39355
+      }
+    ]
+  },
+  {
+    "group_id": 10,
+    "size": 1,
+    "event_exemplar": "Cameroon’s Paul Biya, 92, says he will seek eighth presidential term Al Jazeera",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 9,
+        "predicted_future_event": "Cameroon’s Paul Biya, 92, says he will seek eighth presidential term Al Jazeera",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-09-01T15:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHRTckZzNHBLVGNpWWloTDVOWVhQTVB1WEwtRWZqbDZYVjRhaHN3bTRHWlprQ2hZalZkdUJxUnViSTdBQ2dQNkFPaF94STg3S2o4Q1JtQWxtWEVpUFdNMXJpbVdUWDJzOW5Kb25tSndubHJkV3J5dGZJUkFuREE2OXEtOHprenFaeUxmaWlRc2lESUp1b3ZBZ2pUODJCMUdXWWJya2gxcEpFUdIBrwFBVV95cUxOZWFFdVU2YzNkVkVpVGNJS0ZCX083dDFGdURJR0dmV3Z6LW5pOEl5NEJYdWxNa1ZzdGFuYzZubEZlR25EOHVrc2VpbE9uckNWOHZXUUNPNDdOYUhWaTYwR09sb1hndGFOUEk0QkdpcjZTazZibE9hUnlQMUhfOWZDWVhzbWdaMnRlY2lYcGEyTzUxd3BpZ0JtNE81TGh3U0QxX1RqUnpPUlhRMTNNa3pr?oc=5",
+        "question_id": 39331
+      }
+    ]
+  },
+  {
+    "group_id": 11,
+    "size": 1,
+    "event_exemplar": "Indian Sports Wrap, May 18: World Athletics website confirms Bronze Level Continental Tour meet in Bhubaneswar on August 10 Sportstar",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 10,
+        "predicted_future_event": "Indian Sports Wrap, May 18: World Athletics website confirms Bronze Level Continental Tour meet in Bhubaneswar on August 10 Sportstar",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-28T13:37:57Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd3dPZW50SkJtMjVyYTdUUmwyZEhOTDRlMnlWZVUxQVF0MGVDMVNkV1l1ZTlpb0NRelhwZWFreG9hUTJxam9xV0UtWlZzZ1ZlQ2Z4dVRKOFBfZS1mU2dWM2sydkgwSV9RdzhoSEM3YzdMNU5GLUxfTUM0Mm1hQnlTQ0kxUzBOOFpkeDBLTWYtQzMwVDBmNldsVVVWUkRuQVhEZVJvYjc4OTRSU3B2UWZXN1VwWkxWM3ZXeU51VHNINnfSAccBQVVfeXFMTjdtX1p6aENWeXJzbkh1ZFIzaENhNUhDbVVtVU13X3Bud0NOX1RYenJWRWhLbnZ1QWJMR3UwOU1PM2lWTlhBSTQ4TUwzdnNPZHJYNVdLdHNlVHI3ZldrajBMaGpnZjRZdjloSFVFclFXYnBHbkxyWEdORUllVFptU2R2ODhCTzd6WTN5dEkzZ1B0dDdrN1NSbG9PNENpZDJ3d19qcVJZWW54MHZwZ1ZlTW1MLXpOZ05HS1N4NVI3OVR3N3laWlV3VQ?oc=5",
+        "question_id": 39326
+      }
+    ]
+  },
+  {
+    "group_id": 12,
+    "size": 1,
+    "event_exemplar": "Namibia may elect its first female president this week VOA - Voice of America English News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 11,
+        "predicted_future_event": "Namibia may elect its first female president this week VOA - Voice of America English News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-21T15:16:22Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFdVVFVvN2JzdmpJeFlaMXdXVGF0bGsxRDVWZkZERHlTRHJUSE0ycVJqb1NrMjkyWFRtMTFxdVBkRDd2bGNDU3VVejFDNnhwODJSbEREcU4wTjVJY1d5VjJLV256M3lqVUo0eXVRbHZyeE1tT2xVaHRNd0dTM3MwLW8yZ3FieVp4R040Z3cxalI3YjRxYXlObtIBmwFBVV95cUxQc2hNcmxubXpoUVpiYzVHWDNfT3BxN1BlakM2Y1kybHpTM0EyS0RQcmFjc3JtYVdWNElmNnlzTlN2NENTaWJoalVJZlZnM0tCMnVnWW4yalV3ZXdtSTlNYmc5RXh6Y19wVzQwYjJVQ3o0S0hIajFXV1hGdk1lMF9ITmZIR1d3ZG44QXVRMHkyYXNHdDZfRHA2MUl6aw?oc=5",
+        "question_id": 39293
+      }
+    ]
+  },
+  {
+    "group_id": 13,
+    "size": 1,
+    "event_exemplar": "North Korea's Kim Jong-un's daughter sports tailored suits, heels and pencil skirts in 'crucial clue' she will succeed her father, says expert Daily Mail",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 12,
+        "predicted_future_event": "North Korea's Kim Jong-un's daughter sports tailored suits, heels and pencil skirts in 'crucial clue' she will succeed her father, says expert Daily Mail",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-21T15:16:21Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZDh5NHNaYmh2bnJ5ZEtWN09CRlVLWkdQLUNpcEtkLVh5OEVjV3lEeXc2cGJ1MllNdmUtU3ZHaHNaNjR6ZUx3QklaMk1SYkQ5Q092Y2lmVDRVaVZ1OVdZVTY4dkg0LUJSckJGa0tVWk5sZTJuTDhxWUxfbzFLNVFTRGk4RW1RUzhjaUpyZWdSWW53YkZPd1lWLThuZlUzTDJiX1VoZWZ5bDBUN0lMN1dmQjlJakVfcjZEYUw0TkFKeEZZTnI0V3RLMzJRQmZzcE80UW9aN09aYWRnc1FJTWZrOFNhZ01lOEl1emd3WWNoNEkzNkgyT2kxTlg4WEFGTjJIUFp0VTJtZVJKa1hpME1LMEpaV29UWVY5NVEzaENUWVBsc1YwdlNVdjFFekJDdlVwOHdka1A4VlZRQdIBvwJBVV95cUxPSDNVLW5BdjBQcTZJSlhZUWs4bnhKU3RpaWZNUEI3cVBzY2tjbzRKZXlBZVBPdTRfMTROcjNjVHBzSTF1a2YyRVhabzctUlRwSk8tTFRScUw1bzZacWlSc3VHQ1ZrQndRdkJzS2xxU0IzcVhsX3AzZHN6c3dPdVZxZS1VR3BLYU1CRGk2cDhadWpoVjZmQ2Y3dmRKT1RLcTJEbHZRUDRmS2FzaktUMW1tVm0tbWFxRUVORV85SlE5cVJlUUM0aGJ3VXhjeHZvN012b1g2dnFIVl9XeWJVOVpWQWZPMC1vUEphVFdTU2MtUGNfbWkwRWhjbHFjMXZrQkhXVGFzRU5tcF9VME41UmtlXzAzblp2elg1UUlpdVJReHN3aldHMDdOczFlYVhBNFNqcHhmWHRvNTdMb3M2T3dz?oc=5",
+        "question_id": 39291
+      }
+    ]
+  },
+  {
+    "group_id": 14,
+    "size": 1,
+    "event_exemplar": "The dilemmas of post-jihadism: Syria’s interim president may lose support if Islamists deem his policies too soft theins.ru",
+    "rationale_exemplar": "as of post-jihadism: Syria’s interim president may lose support if Islamists deem his policies too soft theins",
+    "members": [
+      {
+        "i": 13,
+        "predicted_future_event": "The dilemmas of post-jihadism: Syria’s interim president may lose support if Islamists deem his policies too soft theins.ru",
+        "rationale": "as of post-jihadism: Syria’s interim president may lose support if Islamists deem his policies too soft theins",
+        "credibility": "Medium",
+        "timestamp": "2025-08-21T15:17:08Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZTjA0ZER3UEdWeXB4UU04RDh1eDEwd1lJM3JaY3lWVjFvUDlvZkRVdmM2MU0tSkFwQUo2bGtXc0pfUjNJOGRPX1BqSDI?oc=5",
+        "question_id": 39289
+      }
+    ]
+  },
+  {
+    "group_id": 15,
+    "size": 1,
+    "event_exemplar": "‘We will need a lot of prayer’: Community mourns loss of fallen KCK Officer Hunter Simoncic KCTV",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 14,
+        "predicted_future_event": "‘We will need a lot of prayer’: Community mourns loss of fallen KCK Officer Hunter Simoncic KCTV",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T20:30:46Z",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXRXeHJ5Q1dvMkIzSlFkNklPb3FJRmFMU21ad2RUdkRWTGtrcnJrWlJIQW0ybWNMeFhOcWFBLW4zSEdHblI1b0VTZXpER2FFMU9QZmZzUUpaZkVPeUtjQzVGc2owQkc5OGNyTjRSNWVkVUkwMGVHUGc1aE1wWWgtR0Vzbjh4SVVnQW5NN2hIb1R2cmxWWnoxczg2MUZ2NzZBTDFlakRzRk5ZcTdTeWRIb1dzQ1M?oc=5",
+        "question_id": 39232
+      }
+    ]
+  },
+  {
+    "group_id": 16,
+    "size": 1,
+    "event_exemplar": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 15,
+        "predicted_future_event": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-28T22:10:48Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUdDNUlybmc2eEtnZFdyQXBnODJ2RV9KSDRkRHNZbWFCOVZPUl9MSUxWdDJTMElyUDJPbGd5ZTF3QkljdVhnRTZzQk5zcDhHbWoxaG9lMVpzdWlEMlJDc2pGNUsteVlLWnBDQ3EzUld3SGdhb1BDYkpZbWdBNVg1dGMzeDdRemZldkI5ZjNqMzhpalh4TTZHWTNLNldFNjVVRVVOVDYtbGdUQXZObl9wUktWMHQwcVlNQ2hWYVJoSWliMzRPWk9lWXV0eTN4MVhkaUVnWE1memNQY09UOTRCVnhJaUhuN1hYZFJPTlh3?oc=5",
+        "question_id": 39231
+      }
+    ]
+  },
+  {
+    "group_id": 17,
+    "size": 1,
+    "event_exemplar": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 16,
+        "predicted_future_event": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-28T20:05:21Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUdDNUlybmc2eEtnZFdyQXBnODJ2RV9KSDRkRHNZbWFCOVZPUl9MSUxWdDJTMElyUDJPbGd5ZTF3QkljdVhnRTZzQk5zcDhHbWoxaG9lMVpzdWlEMlJDc2pGNUsteVlLWnBDQ3EzUld3SGdhb1BDYkpZbWdBNVg1dGMzeDdRemZldkI5ZjNqMzhpalh4TTZHWTNLNldFNjVVRVVOVDYtbGdUQXZObl9wUktWMHQwcVlNQ2hWYVJoSWliMzRPWk9lWXV0eTN4MVhkaUVnWE1memNQY09UOTRCVnhJaUhuN1hYZFJPTlh3?oc=5",
+        "question_id": 39225
+      }
+    ]
+  },
+  {
+    "group_id": 18,
+    "size": 1,
+    "event_exemplar": "Aries Monthly Predictions for May 2025: Month of empowered leadership and purposeful progress in public l The Times of India",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 17,
+        "predicted_future_event": "Aries Monthly Predictions for May 2025: Month of empowered leadership and purposeful progress in public l The Times of India",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T19:20:42Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN0ZBakFZV241VGlxRkN2ZWl5WE5YeGVHWjVVbWJQeWh2cWE2U29WVS1JLTktdmpSOVN2QVpTemctMkYxRl9aWVVMQ1pSMElrSElMbXN4SDZ1eXpaSnFfdUFPamZyLTVTMnF3SjFRVUwzbTUtYWdWRXRVLWY0eVJ4dnk3RmdSeTBzdHNTWXhvelV0WDFFZHRsS2RIM1Vha0RzR1NGQjBVcHFNWDE1RFlJSlIydzc3V041OHNjQ3IyQlVpa3Q1cl9aMjlNOTNCRDNnRlpvR3JKb2lYbms4VTVUdHoyZklHS3piWUJhbUEwZURpNXpFOWRIUUs1bkFCdWJEbVY1THpwd2s1LXlGT1lBVGNhZTlUMlpS0gGeAkFVX3lxTE00eV9DQ2JXXy1BYVozbE91WDNVWUlCWnNiS3lkckNGRnNLMC1EZ2ZTbER5M0czYWplSm4tS1RRdi0zMWVEbVU3bXlQMHp4dDhVQW9FMHMwS2thSVNWc2x6bTNudW5XYy15bDRBdk5ZbjdTakpLNjJnSzRIakQ3WHhXUGVsNUZrclBQeDhBUHFCZUlOT2dqWnIyVVZiRFB1bWVwQ1BtSktZcU1hY0FGMmVnc19TeTVncVR1THdIZF95bEhFUklxVEdlcXpLdWZadEh1bWFoUVk3V3RqZXZtbnFjSmFwQmZYVGljbFF5ajU4VEJZT3FGMGtKQUY4UXdBZUt3RkJ1cGdzT0hUbXVVa2xqeWZfa0RncDVUTFZsZFE?oc=5",
+        "question_id": 39223
+      }
+    ]
+  },
+  {
+    "group_id": 19,
+    "size": 1,
+    "event_exemplar": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 18,
+        "predicted_future_event": "Daily Slop - 29 Aug 25 - Washington Post bold prediction: Washington will break the franchise record for points scored Hogs Haven",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-22T05:17:16Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUdDNUlybmc2eEtnZFdyQXBnODJ2RV9KSDRkRHNZbWFCOVZPUl9MSUxWdDJTMElyUDJPbGd5ZTF3QkljdVhnRTZzQk5zcDhHbWoxaG9lMVpzdWlEMlJDc2pGNUsteVlLWnBDQ3EzUld3SGdhb1BDYkpZbWdBNVg1dGMzeDdRemZldkI5ZjNqMzhpalh4TTZHWTNLNldFNjVVRVVOVDYtbGdUQXZObl9wUktWMHQwcVlNQ2hWYVJoSWliMzRPWk9lWXV0eTN4MVhkaUVnWE1memNQY09UOTRCVnhJaUhuN1hYZFJPTlh3?oc=5",
+        "question_id": 39221
+      }
+    ]
+  },
+  {
+    "group_id": 20,
+    "size": 1,
+    "event_exemplar": "Ethereum price prediction: ETH could hit $5,000 by October, but traders target Remittix for higher ROI Latest news from Azerbaijan",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 19,
+        "predicted_future_event": "Ethereum price prediction: ETH could hit $5,000 by October, but traders target Remittix for higher ROI Latest news from Azerbaijan",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-21T06:01:52Z",
+        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUpPY2ZnV1pLbE5wcFl6aHkzUklOMm9aSVNuRzlDTENkclJiemRoTjljTVN2QnA4Z1h2YlNuOTh5eFM1c0xhYnYtaFhjQ2FvcGlLWVcxaWxDSjVwM2ZjTDlzZjdGM3ZLYU81YUVxX1VBWDBRb203YXNyaFBMTnNvU0pJUFZTajNqTjJ0TC00ajdlS3loRF9mYkpfbUc1WFpYa3owdW54eHF5dkdUZnV3OVpUejgxN2RiVUxSUQ?oc=5",
+        "question_id": 39219
+      }
+    ]
+  },
+  {
+    "group_id": 21,
+    "size": 1,
+    "event_exemplar": "Major FDA Milestone: Novel Wet AMD Drug Gets Review Date, Could Be First-of-its-Kind Approval Stock Titan",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 20,
+        "predicted_future_event": "Major FDA Milestone: Novel Wet AMD Drug Gets Review Date, Could Be First-of-its-Kind Approval Stock Titan",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-19T04:13:30Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXNqeEJYem1MYlE1U0pvTWsyMndhVWdnekM0VjlmRm9nNjdudHJLZk5HRi1LU0s1YWctdHNaa2RYdWxMSlZIdkVVVXRmby1OUlJMcGI2MjBuY2xuSl9JOWNEX1ByMzhrNzdoRk10VFllRlpXWUFRcHZVN3R5cjg2S3JhQUc3MTZ3eHJfNlFPUjJrajhwdjVrckpBSjVSUWFybzRDME5UT1BOQTFDb0F3aG1kM3pBWTZi?oc=5",
+        "question_id": 39217
+      }
+    ]
+  },
+  {
+    "group_id": 22,
+    "size": 1,
+    "event_exemplar": "Champions Liverpool armed with new weapons but repeat act will be tough The Straits Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 21,
+        "predicted_future_event": "Champions Liverpool armed with new weapons but repeat act will be tough The Straits Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-23T10:47:26Z",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcElOd3VLLTNVLWZRN3U5dUxXRF9iLXFCalFuMzJ1emZTYkcwSTR1cTBSOElHaDZFdHRUYkJNVkJXLWpXU3U2czNHa3cxMmlzVkVDenpKRV84Q0tINUNrNTl6RGtiY2ZYMk5TUm0tOGVSdXloaWlIcWtkN3JJU3pMRU1sZ3VMbGNkZi02dmJ2RG1rNTEzQjJ3MVhKc2hZYjFwNVdvZG41ZmZreFBXLVZWZ2hUR0tmUQ?oc=5",
+        "question_id": 39214
+      }
+    ]
+  },
+  {
+    "group_id": 23,
+    "size": 1,
+    "event_exemplar": "FDA approves diazoxide choline extended-release tablets for hyperphagia in Prader-Willi syndrome Contemporary Pediatrics",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 22,
+        "predicted_future_event": "FDA approves diazoxide choline extended-release tablets for hyperphagia in Prader-Willi syndrome Contemporary Pediatrics",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-21T02:47:50Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNmppVUdXVEtncEs5c0xvR2pJaHJUR0hPUm9IaE1ya0FWTUVpaGNCVmQxZXltYWRQemZpdFBSTEFRRzhibmlGbzVwMjJNczVxYmZYdWU2eDRuZ1BYQlJrZnZOdWxkeTRtYUozR0drTlJBcnFkNjl5V3RSeUdqOEVuNmZHRjNJcDFuSlE0QTg1bmE1WmxuaUNxa1hwb1NRQ0ZKNEcyTm1OMnlnZGtqTHA5YXFNY180UnJYLTFZc2h5TUJRdWRGZ21qSlBnQkV6YXNDZGp4TGthbw?oc=5",
+        "question_id": 39212
+      }
+    ]
+  },
+  {
+    "group_id": 24,
+    "size": 1,
+    "event_exemplar": "Redistricting bill heads to Texas House floor on Monday, could add 5 Republican seats KFOX",
+    "rationale_exemplar": "as House floor on Monday, could add 5 Republican seats KFOX",
+    "members": [
+      {
+        "i": 23,
+        "predicted_future_event": "Redistricting bill heads to Texas House floor on Monday, could add 5 Republican seats KFOX",
+        "rationale": "as House floor on Monday, could add 5 Republican seats KFOX",
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T05:40:52Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFRZLTVLMWxnbDRtR3FOM0xPeFRNNFR2N29WbGpFeDJZTmtKZHhYTFZfeUJQVVduSlI3M3lHU0hlZjhrZlZ0YThNeVZLVVVVTnFPLW1KT2pqYURBNjNqcEFMSlNvQVh5SkJ0ejdfdE5Dc3NJWXV6eFFwLWt6NjZjTWpsYnNMSDVDdnpDLTc1MmFNazJxSUJVeXhIa3JsZmdMRHNpclRxbUw3d0VxUXZNLV96RQ?oc=5",
+        "question_id": 39207
+      }
+    ]
+  },
+  {
+    "group_id": 25,
+    "size": 1,
+    "event_exemplar": "Celtic will be seeking first Glasgow Derby win in 2025 OneFootball",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 24,
+        "predicted_future_event": "Celtic will be seeking first Glasgow Derby win in 2025 OneFootball",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-25T18:26:47Z",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3Z5Sk8yRFlVWHltbVdHbndGOGd5MzE2aVA2M3hZVWIxcUU1TFJBUU1JdTB2NzNHWEREMzE1WkdlS1JSSUVyN05Nc1BoNnllNmtjc1V5TGstMXd6RW83T1JjbWZDYVBLeklEeGFZSmJpeDRjNHk5NTNUdkRmMnVNcGdHRnB5TUhXUVNmaEV1TWY4bmo0V1dYYWFZMm1OdEotQUlNcw?oc=5",
+        "question_id": 39206
+      }
+    ]
+  },
+  {
+    "group_id": 27,
+    "size": 1,
+    "event_exemplar": "How Trump's Tariffs on India Could Impact American Consumers Time Magazine",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 26,
+        "predicted_future_event": "How Trump's Tariffs on India Could Impact American Consumers Time Magazine",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T07:46:39Z",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UQlZ0M2c4Rm1vTV9zUjFXMmlJb0YwS2lpNjdxV0ptU0JIUFE5MHBjS1NMNm5oUFR3MXE0UFpQZUQtd1VnOGM3bENvdjdiUXBUVkhyNFFzT1lId3MwbGhMaFdtVUFYa0JsVzY4dkpfZEQwdw?oc=5",
+        "question_id": 39203
+      }
+    ]
+  },
+  {
+    "group_id": 28,
+    "size": 1,
+    "event_exemplar": "Prep Kickoff 2024: NEW PLAYOFF FORMULA COULD BRING PARITY TO CIF FOOTBALL Chula Vista Star-News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 27,
+        "predicted_future_event": "Prep Kickoff 2024: NEW PLAYOFF FORMULA COULD BRING PARITY TO CIF FOOTBALL Chula Vista Star-News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-22T22:07:35Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcTVJak9Rc2xaWTFQMmNZV2djV2xRaGExTFp5R2RFLTllanhSMW9CNVRnSTRMY1FaMHF1cWVXMmgzWmE5OTlCdDFDSmpGYVpRRmc1ak8yTnA1MThJOUlZbmNiRklVRDNiOXc1LXZqazVWNm40ZHhhcmx0OTZPMjdyWkhTM3FfV20tM0piMUdZcHI2MTRDWlFGYzZ3S3RkODhwX0dB?oc=5",
+        "question_id": 39199
+      }
+    ]
+  },
+  {
+    "group_id": 29,
+    "size": 1,
+    "event_exemplar": "World News in Brief: Conflict in DR Congo, Europe’s ‘cradle to cane’ crisis, millions may go hungry in Chad UN News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 28,
+        "predicted_future_event": "World News in Brief: Conflict in DR Congo, Europe’s ‘cradle to cane’ crisis, millions may go hungry in Chad UN News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-22T17:49:55Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vVkhTSnpmN3VVWkZULVpoTk9DdzdQNksxbDI4YWJlQ0N5TDA5VW1DdmlPNi1CUlBXRGoyUC13c2NSMXNtaEtVcGtaNGlBWTJERXRrS1BnVQ?oc=5",
+        "question_id": 39198
+      }
+    ]
+  },
+  {
+    "group_id": 30,
+    "size": 1,
+    "event_exemplar": "Markets News, May 1, 2024: S&P 500, Nasdaq Fall Back to Earth After Post-Fed Rally Investopedia",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 29,
+        "predicted_future_event": "Markets News, May 1, 2024: S&P 500, Nasdaq Fall Back to Earth After Post-Fed Rally Investopedia",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T07:37:47Z",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5POXU5U3ZyVUhZRWc1OFRHRDdIZFg3MEx6S3k2cmVKYVBZSlVBTE42VTh1dDJySy0xbG52YnVNc0FxeVc3ZEFiNTQ0VF9KYnVwWDJqT1dnZm11Y25wZElUb0VRbi1Ub1F2VjdaVnZn?oc=5",
+        "question_id": 39196
+      }
+    ]
+  },
+  {
+    "group_id": 31,
+    "size": 1,
+    "event_exemplar": "MicroStrategy Shares Fall to April Lows as Bitcoin Dip and Equity Guidance Changes May Pressure Stock Bitget",
+    "rationale_exemplar": "as Bitcoin Dip and Equity Guidance Changes May Pressure Stock Bitget",
+    "members": [
+      {
+        "i": 30,
+        "predicted_future_event": "MicroStrategy Shares Fall to April Lows as Bitcoin Dip and Equity Guidance Changes May Pressure Stock Bitget",
+        "rationale": "as Bitcoin Dip and Equity Guidance Changes May Pressure Stock Bitget",
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T21:33:45Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uRE81UGtLX0dRUUtyc3ZnRFI2a0twMUQ2Y2NOVjdodUtTdG1reVN4VWFCUDVLMXVHM2hTWGtTSk8wdkk2Tml2YW9yQ09JWEh3VEgtWEtvZElMaUU5M0E?oc=5",
+        "question_id": 39194
+      }
+    ]
+  },
+  {
+    "group_id": 33,
+    "size": 1,
+    "event_exemplar": "3 Big Things Today, May 28, 2025 Successful Farming",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 32,
+        "predicted_future_event": "3 Big Things Today, May 28, 2025 Successful Farming",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T18:38:03Z",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoeENBaEtNaVd4Y3RtVVBQbTV0NXNNU3FvRExlS2NmWGxqMGxhUk1vYk9kOWg4eG45dkQ5c29vc3pjcC1ZZDdscUVDbHluNVIwN2xjOHh5cnR1NW1xU2l3RDZHY0k5dWp5WU01c3BlcEpMdFpGenc?oc=5",
+        "question_id": 39190
+      }
+    ]
+  },
+  {
+    "group_id": 34,
+    "size": 1,
+    "event_exemplar": "Markets News, May 20, 2025: S&P 500 Falls for the First Time in Seven Days as Major Stock Indexes Close Slightly Lower Investopedia",
+    "rationale_exemplar": "as Major Stock Indexes Close Slightly Lower Investopedia",
+    "members": [
+      {
+        "i": 33,
+        "predicted_future_event": "Markets News, May 20, 2025: S&P 500 Falls for the First Time in Seven Days as Major Stock Indexes Close Slightly Lower Investopedia",
+        "rationale": "as Major Stock Indexes Close Slightly Lower Investopedia",
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T18:53:52Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UUC0wNmNoUFNnQ1JiSTJMM1FwaFJfWVhabUtKekhfS1BDd0YtcEFHdUVNWGl6aUF5czZ0VFhtR2l1QnpsLWNucXhXOTg0Q1RmYkxsQWRtRzZua29nSE53Ujl6RE54R2lWaG1PSEstNA?oc=5",
+        "question_id": 39189
+      }
+    ]
+  },
+  {
+    "group_id": 36,
+    "size": 1,
+    "event_exemplar": "Markets News, July 16, 2025: Stocks Close Higher After Trump Denies He Plans to Fire Fed Chair Powell; Nasdaq Composite Hits Record for 3rd Straight Day Investopedia",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 35,
+        "predicted_future_event": "Markets News, July 16, 2025: Stocks Close Higher After Trump Denies He Plans to Fire Fed Chair Powell; Nasdaq Composite Hits Record for 3rd Straight Day Investopedia",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-18T15:43:42Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybWYxcndSSkhfeDhOZDF3ZUl2c0U3Sm5mXy1Ma3Uyd3FFRl9saHFtelBKQzVyWkY4TWZoaExGQnlMRHpjQUw2N2htbEE5dFVSTHZzbGllaExRYVBfdXVuV01wcnhhVkkydzhnTThsYw?oc=5",
+        "question_id": 39185
+      }
+    ]
+  },
+  {
+    "group_id": 37,
+    "size": 1,
+    "event_exemplar": "Stock market today: S&P 500 marks best May in 30 years as Wall Street bets on tariff relief Yahoo Finance",
+    "rationale_exemplar": "as Wall Street bets on tariff relief Yahoo Finance",
+    "members": [
+      {
+        "i": 36,
+        "predicted_future_event": "Stock market today: S&P 500 marks best May in 30 years as Wall Street bets on tariff relief Yahoo Finance",
+        "rationale": "as Wall Street bets on tariff relief Yahoo Finance",
+        "credibility": "Medium",
+        "timestamp": "2025-08-20T21:39:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMzZOUHd3YW51a1J4RTgzU1hkaHA3OVBiQ3FBRnY0QlN1X0pFTHBGSGpuaWxFVVM5MXIzdl92bk1qQTRlLWlaZXQtdk41X0lJS2djMmRMak1QOUhxQ0pxckxUbjV2ZTFZTWJoM1NhcjlnZWVnZDB5RTJ6aUN4R2NUQWFxcFZBanhIR1NCRGpLekFjTlhyeFQ1TG5XMEY0ZTl6aVkwb2hLSlF4T3pkZmpPTXVPOWtYcjhvLTFQRmVkSFVmLUxHckM5RmQtT0VzQzdjMm9CRGN5VQ?oc=5",
+        "question_id": 39179
+      }
+    ]
+  },
+  {
+    "group_id": 38,
+    "size": 1,
+    "event_exemplar": "CBO Estimates Fiscal 2025 Deficit of $1.4 Trillion Through May Tax Notes",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 37,
+        "predicted_future_event": "CBO Estimates Fiscal 2025 Deficit of $1.4 Trillion Through May Tax Notes",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-10T23:45:41Z",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM004eUJKRXV6ZEdUTkViOTdaVXRIbUkwZGIzUWpzYjdKYWNqTG1CRzRfTHYtcVN0d21tcGlYdzROZ19ya3JHbnJIZHJPcGFBakhKN2xWWFZhOEJvN05lU256LXNCN0dxTWxMVHhGVkNzMl9TTzAyZ0NVMjQtOWQ4eUVoZnNEcXpGTkp5cU5GWEF2bjBwSmpoblNvQ2JzTGxNMDFISVpIWkNWUE4tYU9iTWZQWFA1RF8ycXd5aHhxVno3a1paRmk4?oc=5",
+        "question_id": 39115
+      }
+    ]
+  },
+  {
+    "group_id": 39,
+    "size": 1,
+    "event_exemplar": "Mayoral Rivals Make a Pivotal Stop at West Indian Day Parade The New York Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 38,
+        "predicted_future_event": "Mayoral Rivals Make a Pivotal Stop at West Indian Day Parade The New York Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-10T20:35:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tVDZnWW54OXM3LTk2WUdNOXNHU1pHRW5wNnlybzV2VGtzb2JQRkxnejlpV1V3LU9udXRSX3VKZEJZRkJvOHJXcjQ1MEVlZ0IwZVpPcEFNcEVUbm14MndMSDlTb0Jva183azNFMHBRZElwWGNuZEd5VWtoU2w5bnc?oc=5",
+        "question_id": 39112
+      }
+    ]
+  },
+  {
+    "group_id": 40,
+    "size": 1,
+    "event_exemplar": "Ethereum price prediction: ETH could hit $5,000 by October, but traders target Remittix for higher ROI Latest news from Azerbaijan",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 39,
+        "predicted_future_event": "Ethereum price prediction: ETH could hit $5,000 by October, but traders target Remittix for higher ROI Latest news from Azerbaijan",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T18:07:49Z",
+        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUpPY2ZnV1pLbE5wcFl6aHkzUklOMm9aSVNuRzlDTENkclJiemRoTjljTVN2QnA4Z1h2YlNuOTh5eFM1c0xhYnYtaFhjQ2FvcGlLWVcxaWxDSjVwM2ZjTDlzZjdGM3ZLYU81YUVxX1VBWDBRb203YXNyaFBMTnNvU0pJUFZTajNqTjJ0TC00ajdlS3loRF9mYkpfbUc1WFpYa3owdW54eHF5dkdUZnV3OVpUejgxN2RiVUxSUQ?oc=5",
+        "question_id": 39108
+      }
+    ]
+  },
+  {
+    "group_id": 41,
+    "size": 1,
+    "event_exemplar": "PEPE Coin Price Prediction: When Will PEPE Reach $1?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 40,
+        "predicted_future_event": "PEPE Coin Price Prediction: When Will PEPE Reach $1?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T04:33:29Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qdWhWYTVJd2JTeHoya1lTSU13RHY4c2gxZ0k5aklWOEdCU3NSRlFnZENKeDdTOTNlWTlpSW1IOTlRREVUNUNQUFVvemQwbTI5ZjNuLV9IQXVfOU5BbUdXV2hhVQ?oc=5",
+        "question_id": 39106
+      }
+    ]
+  },
+  {
+    "group_id": 42,
+    "size": 1,
+    "event_exemplar": "Roundtable: Record prediction, where will they finish in the AFC West, and will they make the playoffs?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 41,
+        "predicted_future_event": "Roundtable: Record prediction, where will they finish in the AFC West, and will they make the playoffs?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T15:45:15Z",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1N2enViVWNROHlNMzJLNjd6RlRwSjNvYXdXa1M0T29JalFzZ05yOW9ITE9lSVJrc3RQLVF5ZjNOYXhLYlRnY3liQk96VjRPWjJpQXRqaUVROWwxNnI3S2dwSGxJdXMtUExkZVBOWFlCYlpVTTF2WTROeXpSN1VUdVlSeGN1VjhXald0M296bk4?oc=5",
+        "question_id": 39099
+      }
+    ]
+  },
+  {
+    "group_id": 43,
+    "size": 1,
+    "event_exemplar": "Aries Monthly Predictions for May 2025: Month of empowered leadership and purposeful progress in public l The Times of India",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 42,
+        "predicted_future_event": "Aries Monthly Predictions for May 2025: Month of empowered leadership and purposeful progress in public l The Times of India",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T13:45:22Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPN0ZBakFZV241VGlxRkN2ZWl5WE5YeGVHWjVVbWJQeWh2cWE2U29WVS1JLTktdmpSOVN2QVpTemctMkYxRl9aWVVMQ1pSMElrSElMbXN4SDZ1eXpaSnFfdUFPamZyLTVTMnF3SjFRVUwzbTUtYWdWRXRVLWY0eVJ4dnk3RmdSeTBzdHNTWXhvelV0WDFFZHRsS2RIM1Vha0RzR1NGQjBVcHFNWDE1RFlJSlIydzc3V041OHNjQ3IyQlVpa3Q1cl9aMjlNOTNCRDNnRlpvR3JKb2lYbms4VTVUdHoyZklHS3piWUJhbUEwZURpNXpFOWRIUUs1bkFCdWJEbVY1THpwd2s1LXlGT1lBVGNhZTlUMlpS0gGeAkFVX3lxTE00eV9DQ2JXXy1BYVozbE91WDNVWUlCWnNiS3lkckNGRnNLMC1EZ2ZTbER5M0czYWplSm4tS1RRdi0zMWVEbVU3bXlQMHp4dDhVQW9FMHMwS2thSVNWc2x6bTNudW5XYy15bDRBdk5ZbjdTakpLNjJnSzRIakQ3WHhXUGVsNUZrclBQeDhBUHFCZUlOT2dqWnIyVVZiRFB1bWVwQ1BtSktZcU1hY0FGMmVnc19TeTVncVR1THdIZF95bEhFUklxVEdlcXpLdWZadEh1bWFoUVk3V3RqZXZtbnFjSmFwQmZYVGljbFF5ajU4VEJZT3FGMGtKQUY4UXdBZUt3RkJ1cGdzT0hUbXVVa2xqeWZfa0RncDVUTFZsZFE?oc=5",
+        "question_id": 39094
+      }
+    ]
+  },
+  {
+    "group_id": 44,
+    "size": 1,
+    "event_exemplar": "Why this week's inflation report could be a hit to the economy no matter what the data says Business Insider",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 43,
+        "predicted_future_event": "Why this week's inflation report could be a hit to the economy no matter what the data says Business Insider",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-11T17:18:10Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGgwSmJYamtYcXdfUTh0NzhIQ0t4cTlGMHZwXzQyWXAyeTJkTXNPQnIybTd4ZW1qRlpGS1hEemVPMTdaLU02ajJlamduZ2h6ekdtc0xVR0t0ekdNcWFhVHlNQk1ZSl9BaUVhY2VvYzFwbGU2UU56bmRPcG9aY25CNWN2YkxiTS1ObGFuZVJDWVRQUUhXNVRxNW5USERfbnpvUjZIQXRybWh5ZEk?oc=5",
+        "question_id": 39093
+      }
+    ]
+  },
+  {
+    "group_id": 45,
+    "size": 1,
+    "event_exemplar": "May Consumer Prices and the Fed The American Action Forum",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 44,
+        "predicted_future_event": "May Consumer Prices and the Fed The American Action Forum",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-12T10:40:02Z",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbUFqTFNaamJzWjBIRjhnSDl4cUl0TWdZeUo4WlAxWGNXWDMwc3A1dDQ1dmJuZDMtNF9oTUt3OGtudTNrWEdXSHJ3cXYxa2xsTlVWSnI2TVFXaTNrdTV3RFRRempqTmdkSHFKU0JzRy1zQTdyOFBVWjc3Xzh5aFJJaUlGWWxIQQ?oc=5",
+        "question_id": 39091
+      }
+    ]
+  },
+  {
+    "group_id": 46,
+    "size": 1,
+    "event_exemplar": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 45,
+        "predicted_future_event": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T08:04:42Z",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHI1bUFXeTkxaGVFdmNrSi1uMjNNdTVTeVNWcjZEcE1JTVdaZHBKV2tXZGVLMDcxVzZmYVFqOGJ0ak42Uk9rYXVyUksydjdTbWNnRC1vNlJkWjI3dk5VYmI4dGhuMWlRZVRUWEwyRjYwbkxRUUFXTGZXWFZWWHJyUjNWVjZhWVhZYWxGbjZNNA?oc=5",
+        "question_id": 39089
+      }
+    ]
+  },
+  {
+    "group_id": 47,
+    "size": 1,
+    "event_exemplar": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 46,
+        "predicted_future_event": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-09T12:06:58Z",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHI1bUFXeTkxaGVFdmNrSi1uMjNNdTVTeVNWcjZEcE1JTVdaZHBKV2tXZGVLMDcxVzZmYVFqOGJ0ak42Uk9rYXVyUksydjdTbWNnRC1vNlJkWjI3dk5VYmI4dGhuMWlRZVRUWEwyRjYwbkxRUUFXTGZXWFZWWHJyUjNWVjZhWVhZYWxGbjZNNA?oc=5",
+        "question_id": 39088
+      }
+    ]
+  },
+  {
+    "group_id": 48,
+    "size": 1,
+    "event_exemplar": "Freaky Friday 2 Is Set To Copy A \"Rotten\" Body Swap Movie From 2023 Screen Rant",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 47,
+        "predicted_future_event": "Freaky Friday 2 Is Set To Copy A \"Rotten\" Body Swap Movie From 2023 Screen Rant",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-08T17:17:51Z",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHVKMnJscHZ3YXF0aTFpd05IVXAyNnB6ZExIbU9yalhCaTlwcFdmYXh4Q3FINlB5ZHhjY3ZIb3cwSHYtRVRHTmxzLUV1anZnelE3aWhQWVZqSi0zZHJhalRsVXdySTlYUHFjSnRYSTdMNFdSYkc2TjRSWmoxZlJQcEgzVVFYeHd1VVd4aVBXYw?oc=5",
+        "question_id": 39085
+      }
+    ]
+  },
+  {
+    "group_id": 49,
+    "size": 1,
+    "event_exemplar": "Why this week's inflation report could be a hit to the economy no matter what the data says Business Insider",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 48,
+        "predicted_future_event": "Why this week's inflation report could be a hit to the economy no matter what the data says Business Insider",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-07T20:36:09Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGgwSmJYamtYcXdfUTh0NzhIQ0t4cTlGMHZwXzQyWXAyeTJkTXNPQnIybTd4ZW1qRlpGS1hEemVPMTdaLU02ajJlamduZ2h6ekdtc0xVR0t0ekdNcWFhVHlNQk1ZSl9BaUVhY2VvYzFwbGU2UU56bmRPcG9aY25CNWN2YkxiTS1ObGFuZVJDWVRQUUhXNVRxNW5USERfbnpvUjZIQXRybWh5ZEk?oc=5",
+        "question_id": 39084
+      }
+    ]
+  },
+  {
+    "group_id": 50,
+    "size": 1,
+    "event_exemplar": "Trump threatens global economy with plan to raise baseline tariffs to 20% Türkiye Today",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 49,
+        "predicted_future_event": "Trump threatens global economy with plan to raise baseline tariffs to 20% Türkiye Today",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-09T12:00:20Z",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0Q3X0lDMWtBdF9OWFBsTGt2a1NkUlFoWVNDOE1OS2tJa2J1enpfR0QwOThWQ3BtX1BFcklHSnNRWDRQYVJUNlEtOHZhRHpBWFBGZm9LcFNhUVBEMnRmVzRQeU92aWhOaEp6NUVxUE9PWkRmV1ZuYzFhLXJYbHhpQmcyRWRpOXJ1QU5QRndwVVNIQ1JkNkJJUWtYVHBuejZpSU41amZONEFoQU84MmlvNE0wWnE?oc=5",
+        "question_id": 39083
+      }
+    ]
+  },
+  {
+    "group_id": 51,
+    "size": 1,
+    "event_exemplar": "‘Dedicated cinephiles will be rocked’ by ‘Weapons,’ the ‘genre-bender’ that just scored a rare 100 percent at Rotten Tomatoes Gold Derby",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 50,
+        "predicted_future_event": "‘Dedicated cinephiles will be rocked’ by ‘Weapons,’ the ‘genre-bender’ that just scored a rare 100 percent at Rotten Tomatoes Gold Derby",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T11:22:55Z",
+        "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXJVc3dCVUkyWkdSU0VrXzJzaDdObW0waUhmNnl6SE9SUGlQeFhCWE1zVUxwcnYySGZZM01hUXVvUzFjcE9jTlRaS1NYa0NnZ09aOTZQU0Jsd0ZXeWxMUUFLWWkyaU15UjRWMDNBZjJMVmNtek1GUW8tTzl2R2dsZzBqSHFaS0k?oc=5",
+        "question_id": 39082
+      }
+    ]
+  },
+  {
+    "group_id": 52,
+    "size": 1,
+    "event_exemplar": "Inflation rate edged higher by 2.4% in May, CPI report shows.",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 51,
+        "predicted_future_event": "Inflation rate edged higher by 2.4% in May, CPI report shows.",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T06:00:32Z",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelQ4T3JEMnhNbUV4Q1NCWC1CQ1ljcWFLcmcteXRsQ2wtcDlBb1h6RDhQalRmRGJaTkZ6N2NuWF9uYU5LcW1obkNGb3dwaUZBam1yYTRtRG5iOU9IdGFrSlNNYzgwX0NFNHhRUUNwTW1CNmpnYkxZN0ZxT0E2WEkxMFVKNGg3UdIBiwFBVV95cUxOYTJ3Nkx2VWVIZlpKRWh4X1E3eWVKMm9iSW91U2NPektlS0dvVnRoSUpudkp1U0xIZ0dUWWJBM1NaVU80T3hrSUMxeEItbjBXeFg0ZTNMWDNuZVlDYXZqZFd5VEJxejhJQnBJazIySkVGZ1ZwSFhXWmNQdHJ2UXQyYTZQLWNYeDJLYl9v?oc=5",
+        "question_id": 39081
+      }
+    ]
+  },
+  {
+    "group_id": 53,
+    "size": 1,
+    "event_exemplar": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 52,
+        "predicted_future_event": "US egg prices hit a record high of $4.95 and are likely to keep climbing AP News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-07T15:03:40Z",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHI1bUFXeTkxaGVFdmNrSi1uMjNNdTVTeVNWcjZEcE1JTVdaZHBKV2tXZGVLMDcxVzZmYVFqOGJ0ak42Uk9rYXVyUksydjdTbWNnRC1vNlJkWjI3dk5VYmI4dGhuMWlRZVRUWEwyRjYwbkxRUUFXTGZXWFZWWHJyUjNWVjZhWVhZYWxGbjZNNA?oc=5",
+        "question_id": 39080
+      }
+    ]
+  },
+  {
+    "group_id": 54,
+    "size": 1,
+    "event_exemplar": "Japan will continue to support the consolidation of democracy in Moldova, Japanese Prime Minister ipn.md",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 53,
+        "predicted_future_event": "Japan will continue to support the consolidation of democracy in Moldova, Japanese Prime Minister ipn.md",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T14:14:35Z",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGx3NjNYLUJ5VGlaZlo5R3Rld2dEVlNJQkJxMHRLbVlQRThGZzN2RVpyS09SRmhpdzBRZ3dVVEVCWWdFZElXYnk0SWNJZDZISVdDRXBGVE9Hd1RSUnBWSzNrTW1LLVd3STJEcmVGTE04LTIzXzM0MGg1NDd0LVpTMlFoclI2Zk0tOHNGUHJMbXFTZk1KS0FzdXd6Q01UaGpzeGM1NVh0NXhmZXk3d3RHUUFUNDloZw?oc=5",
+        "question_id": 39056
+      }
+    ]
+  },
+  {
+    "group_id": 55,
+    "size": 1,
+    "event_exemplar": "Penguins Slapshots: Why Malkin Could Improve; Questions for Hoffman Group Pittsburgh Hockey Now",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 54,
+        "predicted_future_event": "Penguins Slapshots: Why Malkin Could Improve; Questions for Hoffman Group Pittsburgh Hockey Now",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-06T07:15:23Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGVsX2lGSkZMdzZQaDdvblVoTmJxN1RhR2ppc1dFRkhVSmtOdVBGSXpWUjJXMEtZTEN4LThyZWRUVlY0UHN4R2kxQUFYRzdFNFhuVGZ4MXVvM3BGMlpHSm1Ja1FIUzlVelh1Q3JnWjh6SUVBaHRCMVRjcWc0TDhPUjR6LVN6VXJVSE81YmlCOUdMZFkybk9wNFdhVjhkTlJLYmk5OHRvZmE?oc=5",
+        "question_id": 39043
+      }
+    ]
+  },
+  {
+    "group_id": 56,
+    "size": 1,
+    "event_exemplar": "Neenah estimates shoreline work at Doty and Kimberly Point parks will cost $6.6 million The Post-Crescent",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 55,
+        "predicted_future_event": "Neenah estimates shoreline work at Doty and Kimberly Point parks will cost $6.6 million The Post-Crescent",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T05:33:07Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYV91TjJOS3BwWG1YQmFic2ZpN1hxX09XMUU3UnhrM1ZnMzdiWjhoZmdqSmdWRS0xSk1aUHpzSVp5VTFOcVQ0UUZhOE5Qb1pabk8yX216MkpacUhTR1Zocjlfb2ZDUkhYUjdkLThMeHo5cWdPd3dGZHlUZnlpUUZEbnZDa2Jod20zaHNTV3pBR1NiT0hzUzBYWmNNc2FqcnQ2SldRQ0p2Tk5WakZSTU1GUW1taDdfa2ZZelp1WFdHQVluX093VW9LbUs0UUE4S1lQN1E?oc=5",
+        "question_id": 39039
+      }
+    ]
+  },
+  {
+    "group_id": 57,
+    "size": 1,
+    "event_exemplar": "Machop Community Day Classic (May 2025) Pokémon GO Hub",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 56,
+        "predicted_future_event": "Machop Community Day Classic (May 2025) Pokémon GO Hub",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-06T19:52:40Z",
+        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3STBkd09Ka3RrMHIwOEF5YjkxRmhVS0QwazFPZjJiWG9wQmkyRXR3TmFmQXpmV2JURzF6TGhIZm9MU1lsT1IwQkxxYTFFVFlSSFFUODBIWXhya3hSa1VPMFRZZ3hkVk1nOG51c0pBcVkxRUZ2RWV5Mw?oc=5",
+        "question_id": 39037
+      }
+    ]
+  },
+  {
+    "group_id": 58,
+    "size": 1,
+    "event_exemplar": "Ban On Recreational Marijuana Upheld in West Springfield, Mass., As Council Overrides Mayor's Veto Cannabis Business Times",
+    "rationale_exemplar": "As Council Overrides Mayor's Veto Cannabis Business Times",
+    "members": [
+      {
+        "i": 57,
+        "predicted_future_event": "Ban On Recreational Marijuana Upheld in West Springfield, Mass., As Council Overrides Mayor's Veto Cannabis Business Times",
+        "rationale": "As Council Overrides Mayor's Veto Cannabis Business Times",
+        "credibility": "Medium",
+        "timestamp": "2025-08-04T04:42:43Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZzlQMnBJVU9YM3FQVGhUU09rVGNfeW5kU2doZ29xYnN5YlMxOU5saVFwTENkZlBnSE9nS2hoWXJXM0FySEFuOXFra3MwdVF1eUdvdnJfZHJZY05MWE1kV2Nwbzh2T2xZcFlNallodUd5UUQ1UEZyZHJZbE5LVzJ2aXdTMy1nWmt0WFg0aTJNc3VfbGNCekt3VGZVc05yVEs2YjJPS29yWkh5TUhQbGo0bTVfOFZLTUdia21HZEt5WmlqN3lmcVZoMDZJSFJzbUd3aFFhbFFobks1bko0SEdtSFZ0Q2NDMFJPOV9qcUFleG40d2g5ZjkzOWcwb1dTT00?oc=5",
+        "question_id": 39033
+      }
+    ]
+  },
+  {
+    "group_id": 59,
+    "size": 1,
+    "event_exemplar": "Markets News, May 8, 2025: Stocks Close Higher After Trump Unveils UK Trade Deal, Says More Are Coming; Bitcoin Jumps Above $100K for First Time in 3 Months Investopedia",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 59,
+        "predicted_future_event": "Markets News, May 8, 2025: Stocks Close Higher After Trump Unveils UK Trade Deal, Says More Are Coming; Bitcoin Jumps Above $100K for First Time in 3 Months Investopedia",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-06T09:13:10Z",
+        "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tdi00WXdLOGpOZkZkWXhVYVhEUmNQSE9TUjNhaU14T2l4NjF6N0VlTGpuMERCX0lpb1lHalJIQ0d2SFZVUU1PdlJxN2lyVXFmWjFUeHFwREd6Q0RSaHM1akpiRXJFRUNCc1JFWWhXZw?oc=5",
+        "question_id": 39024
+      }
+    ]
+  },
+  {
+    "group_id": 60,
+    "size": 1,
+    "event_exemplar": "Markets News, May 15, 2024: Stocks Close at Record Highs After Inflation Report; Meme Stocks Slump Investopedia",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 61,
+        "predicted_future_event": "Markets News, May 15, 2024: Stocks Close at Record Highs After Inflation Report; Meme Stocks Slump Investopedia",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-05T12:10:08Z",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPS3djanA1WUxvVGZveFhnUktPSW5oRkdsVEpCejFuLXNzYzRGVHZlODRNVE5zblUwMHlPM21LSkFhUS1kempYZ0NOYUJ0VFRCSUUxTC1BNms1clA3bjBQTUJlYVZxSksyRmxwZUtn?oc=5",
+        "question_id": 39016
+      }
+    ]
+  },
+  {
+    "group_id": 61,
+    "size": 1,
+    "event_exemplar": "Will it continue?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 63,
+        "predicted_future_event": "Will it continue?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-31T00:07:39Z",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3ItbDl1dDN4SUtYMlYxbmRsRjlYRGhWTkVqYkRIdFZQckozZFFLRHZPNHJ1a2xXcDVlaDhxVkRVSzFEQ29hR2FGd2NGNmxPSHR4QUxEeVhiT0M5NFg0OTc2azZLWkpadmNxTWpLZGhOY1FLQVpab1FILVZoLUwtLQ?oc=5",
+        "question_id": 39003
+      }
+    ]
+  },
+  {
+    "group_id": 62,
+    "size": 1,
+    "event_exemplar": "19 Florida Beaches That Could Pass For The Caribbean Southern Living",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 64,
+        "predicted_future_event": "19 Florida Beaches That Could Pass For The Caribbean Southern Living",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-28T18:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QWTkzYUNUaHotNzRWYWtUbGJ3VHREOEpta3Q5QmRoZG92SDBTN3dMczJZd1pPcmxUaHBKX3FZV3NLZzU4YWlLUWk0cnZuZlFXTTJDcGxPN3pDZFloZmpjdDNxR1d3ekVLTDFKb3lFWGctR3pmNDk0NGt2XzlXS3c?oc=5",
+        "question_id": 38967
+      }
+    ]
+  },
+  {
+    "group_id": 63,
+    "size": 1,
+    "event_exemplar": "A mass recall of ‘pro-China’ lawmakers could break that CNN",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 65,
+        "predicted_future_event": "A mass recall of ‘pro-China’ lawmakers could break that CNN",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-28T05:55:23Z",
+        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mZFF4Uk52QmJVRkJHT2ZObnYwN2haZHM5bmJuVGJyZ3o2Ymk3alkyMHJUZTJXMm0zR0VZY3hWcVNzYUpMaUpfMk94dVRUYUszRlRiakhoSEgycjktY2lXd3NzcTFvMW81QXVrOFF6ZjlrUkF2X1AtQmhXRXdyQQ?oc=5",
+        "question_id": 38944
+      }
+    ]
+  },
+  {
+    "group_id": 64,
+    "size": 1,
+    "event_exemplar": "Thailand: Truce does not mean everything will return to the previous state ᐉ News from Fakti.bg - World Fakti.bg",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 66,
+        "predicted_future_event": "Thailand: Truce does not mean everything will return to the previous state ᐉ News from Fakti.bg - World Fakti.bg",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-25T17:07:55Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUtpZHBQVVFiQVpIMExnX1YyN0RzbDJiMnhTb1JLbENpUDhDeHItc3FyeVItaGdLME1jcVRlTVh6aG1XbmpFbVVGVnN5cXBCQ1hJZTJ1VG11TENSTGs1VkJRLTlFUFpqRG53dm0tRmUxQU94M0p2bThFcDcwdjRVYWVyQmpvQzNISXY2RFk3OE9iQ0lxc1YwTW5jajRJNndHREVQZzNEYVNuZw?oc=5",
+        "question_id": 38936
+      }
+    ]
+  },
+  {
+    "group_id": 65,
+    "size": 1,
+    "event_exemplar": "Bolsonaro could face conviction by September Valor International",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 67,
+        "predicted_future_event": "Bolsonaro could face conviction by September Valor International",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-25T17:28:20Z",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHY4dUdBQ0RNaXFNdk96b0JxNVF6VGJ1TDdpNUxNSEhCbGJweTRYR3JqaFVUdnN0U1JZZVdQQjE2TG5jMXU2MGVJclBVaXhvU3l0TmI2SnQ1UGRzQzFGeDZULXd5YW5JZHlIOFVOTklNZi1XSmY5QXBjTmw5Rm1ab0Q5NXZhbnBpWE5EdG93ODZzR2k1TzRvQ3QxNC1hUXlpdmdYalBCMFdPLURIRHREb1ZB0gHAAUFVX3lxTE42ai1DVzV3MC1zY01ZZ3UwempqM2l3Y1BFR28xd3I0Wnp3LU5wOHBtUjA5QjBnOHhYUFhNQXBzVUZqZC1XUDdtWFBybnhMZzlGNUM5ZzBPZi04MzJtekprWkEwa21FQ19RTmt4Y2cydG52a2RsZjlMRlZnaHdaMXlucUUzZDRnT25ydlprQmVoSGJrN3RUSlJFLThfT0NLQ0FXbkxsZ1hfbFc1UVBCQXBWOEhLTy1FejhQZkVOSDNoVA?oc=5",
+        "question_id": 38935
+      }
+    ]
+  },
+  {
+    "group_id": 66,
+    "size": 1,
+    "event_exemplar": "Minnesota Democrats revoke endorsement of democratic socialist candidate for Minneapolis mayor CNN",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 68,
+        "predicted_future_event": "Minnesota Democrats revoke endorsement of democratic socialist candidate for Minneapolis mayor CNN",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-24T15:28:31Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFZZZXBGNDQzQTFmYnlDV1J0QWdaRW8tSEt6NDdZYnlGRFY2R1NoazFHV0ZheFJ0VEFzcDRESUVsNzJELXFVcFlCY2hhVnJWSGNhRWd3d3ZiVzJFc1NuT0pmRDE1M0lweHQ2ekd0ZkpNRzZZdkN4OWVxNEZuWjN1eDVHNEYyLVdkdVpkTFRQb0ttMWZtNVpQQU10RQ?oc=5",
+        "question_id": 38922
+      }
+    ]
+  },
+  {
+    "group_id": 67,
+    "size": 1,
+    "event_exemplar": "Japan will continue to support the consolidation of democracy in Moldova, Japanese Prime Minister ipn.md",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 69,
+        "predicted_future_event": "Japan will continue to support the consolidation of democracy in Moldova, Japanese Prime Minister ipn.md",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-08-01T18:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGx3NjNYLUJ5VGlaZlo5R3Rld2dEVlNJQkJxMHRLbVlQRThGZzN2RVpyS09SRmhpdzBRZ3dVVEVCWWdFZElXYnk0SWNJZDZISVdDRXBGVE9Hd1RSUnBWSzNrTW1LLVd3STJEcmVGTE04LTIzXzM0MGg1NDd0LVpTMlFoclI2Zk0tOHNGUHJMbXFTZk1KS0FzdXd6Q01UaGpzeGM1NVh0NXhmZXk3d3RHUUFUNDloZw?oc=5",
+        "question_id": 38913
+      }
+    ]
+  },
+  {
+    "group_id": 68,
+    "size": 1,
+    "event_exemplar": "Musk’s baby boom: Official count at 14 kids by 4 women, but new report hints there could be even more Elon The Economic Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 70,
+        "predicted_future_event": "Musk’s baby boom: Official count at 14 kids by 4 women, but new report hints there could be even more Elon The Economic Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-21T12:29:39Z",
+        "source_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRWFqQVlIdGlrMlJfeGxxODJsTUgzaUZBUl8xVzl2WS1OdEtaSEZobmlSSnY5SVBZVXBrdmtEcnF5NHh1NklsQXp0YkZKQll6TEFsd3JEVzlZcXJIQUh2RGZYaTg3NHpvNGQwcHBreTBhcVZ6dVNVU1lQUWd0Qm9UU3I4QmdSQ1VJOUM1bU1kemNYUFdvNkV3VWUtNkE3REkzS1JCZW1Pek5QMndIdi1yeG5OWEl0aElYeklqUTAxcTZSSmNDU3hKNUlVd3VzSG9CVnE4cGpvTWdrWjlXS2hUdERIV09ja0x6V19YUFJDS3RqTG1KOGl0alVSUnNOTUhVN1hXT2cwSk1yV2lDZXktQ0JEOUlYcFlsemViNXB4YUJJd3VnRnfSAasCQVVfeXFMT2xmaU02dC1fN1E1empIZi1Bdmp1X1RtNTRWWHlXamJUYkdCcnhJMUFnT0N5VlZvZDQydDhjM0Y5YVo5MmNuWTZibXdZbFFpamRYcjg5dG1xT2VqNDBVWWJPZ2tsLXVKcjFUQVgwVHJkOEVKMTM0TVhIUUl3Y2JZZWFHaTI4STlLNFhQM0Z0MncyUVRfOVpoVEdEdVY1MVowcDJIdUp1Zk43QzRtT2ZBQWUwYkFSakRVeGVuZ0c1TkR6MHVxU05hVTNfVU9qc3hFUHp5OW9KLVFTaTcxOTBuTHlNUVpOdGtEdVNyQnFxWU5XNjVFZ1BkSXZrSTZyc1hDQXA4c05OSThNWWFNX3hOaVNqckFkT1FrVFdQMEVyZDBPSUtqREFiOXNVRkU?oc=5",
+        "question_id": 38898
+      }
+    ]
+  },
+  {
+    "group_id": 69,
+    "size": 1,
+    "event_exemplar": "Kim Keon Hee likely to be indicted in late August The Korea Herald",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 72,
+        "predicted_future_event": "Kim Keon Hee likely to be indicted in late August The Korea Herald",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-18T17:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDLXV6T0xBN2hTTGVjd2JYWmJ0VEh4Sl9YMTZvWEpxUGZpVzZaLUc5c214cU9wLS14U0t2eHJhQlRVTFhjNzZjOVZ0WEVIaGZfbXN4OWRFTQ?oc=5",
+        "question_id": 38893
+      }
+    ]
+  },
+  {
+    "group_id": 70,
+    "size": 1,
+    "event_exemplar": "New technology will 'transform' Met Office weather forecasts and it launches this week Daily Record",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 73,
+        "predicted_future_event": "New technology will 'transform' Met Office weather forecasts and it launches this week Daily Record",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-18T17:15:27Z",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXYwcTItaHlRQVVqeXdGeVU5YjRieGNEYXVZWGZGZ2ZraVFzMVdVUU1ZY2VUbVU5Nl8wTDcwRmUtUDU1aHk5VUt5NndVVVpIVEcxOUxqamxNX3k3Y0hHdzYxUHlnZEx6cUVzRm1ULTFzd0g2d2pJWndGTWxqTkxxRGxWV3hGd2FvUDEzZjd4bmRXeGFtaUwyQ9IBngFBVV95cUxNWW9pLU0wM3VjYUw3Y09tcG1XMG03MFBPUE5tQmJoS1EzRW1wRlJ6SDlXVVhBeWZheGQ2SDd6aUpUbTAxU09BU3d5MnkyRzN3YVFWaTItOG1MTzJGdmRoUXNGSnEzTTFybzU3eHlZa0tqWTN2a3BNb2tWbXVnRWN6S3FUYVc4T0JQcjB0dEFPeldjRUNmTGhtak43RkJKQQ?oc=5",
+        "question_id": 38892
+      }
+    ]
+  },
+  {
+    "group_id": 71,
+    "size": 1,
+    "event_exemplar": "Wes Streeting warns doctors ‘the public will not forgive you’ as NHS strike chaos looms The Independent",
+    "rationale_exemplar": "as NHS strike chaos looms The Independent",
+    "members": [
+      {
+        "i": 74,
+        "predicted_future_event": "Wes Streeting warns doctors ‘the public will not forgive you’ as NHS strike chaos looms The Independent",
+        "rationale": "as NHS strike chaos looms The Independent",
+        "credibility": "Medium",
+        "timestamp": "2025-07-17T13:53:08Z",
+        "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm10Z21hdEZEem5QeE1vSnhubGxmQWl1YlVvMC1oeGdPYUhvNUlob1VBcDNSclllT3pxbUZ4MHBFOFRFMkJmTk5Qdjc4RWJRNDZoRi13YUttdVIzUjFhM05tNGN0ZE1XcENVS1B0a2V2MmxXcXNlWFA2c2RyaTFPdmR0VjE?oc=5",
+        "question_id": 38884
+      }
+    ]
+  },
+  {
+    "group_id": 72,
+    "size": 1,
+    "event_exemplar": "Thailand could face more chaos after its prime minister's removal CNBC",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 75,
+        "predicted_future_event": "Thailand could face more chaos after its prime minister's removal CNBC",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-11T14:00:24Z",
+        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjFoT0RfSVZlOUtHbWozUy1uNTg5VE5YeF84cVBpejNZWUl0c2dkNmxIWW1KMUN4ZzJLTnFSbVJiSFhvM205WGJqTmRBNGtHdHkzc1htcU5TU3ZDUkJPclN6STc3WEEwVmJTdmdkY3diRUh4RUVEdlppSkkyT0FxZlRLUU1fNDh1cExaRGhRS2lLY19Xak5Nd0oxMXBReFnSAaQBQVVfeXFMTVVQODdKOEhRMnNUcWMtMTZHUmdjcTJPN3ZFMFEtRktPNmpmbDhCUXg4NXliaF90a1pkYkc1dm9kb2FELTFVZmprTGZlVlgtZUh5R2FXcnRHeGhYRVM4cEFnc0dhY21vekxISmRndVZ2aVZTYk1Ba0pFLXdBdXV2Vm13Z2dHcU5jN1RXY1lwc1ZPa192OXdULW5jcnhVSENtc2hEYWQ?oc=5",
+        "question_id": 38848
+      }
+    ]
+  },
+  {
+    "group_id": 73,
+    "size": 1,
+    "event_exemplar": "UK-EU summit will be step on path to better relations, says Rachel Reeves The Guardian",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 76,
+        "predicted_future_event": "UK-EU summit will be step on path to better relations, says Rachel Reeves The Guardian",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-10T01:32:16Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmdaWW5MTk9JN2w3UGQ3NXB0am10ODJmek5CTmdfb1RUVmxuSEhacnB2bGNQR1d0cWRlMHk1M1NIN09jd1BWQWZQTk5JN1NtMC1LUGd6ZXAzRGVmdUJxYW1SS1kydlZPaGRBYlhnNUZRWFptLWh1TkpMV1ZiVllST1J0elMwYVZCOXFMdS1UVzZJTWRRbW8yaGU2WVVYTU1rSVNqRkxJdGtZMkIzM2F6SEhZTnV4SWh6Q2c?oc=5",
+        "question_id": 38836
+      }
+    ]
+  },
+  {
+    "group_id": 74,
+    "size": 1,
+    "event_exemplar": "Will Tropical Storm Erin become the next peak season hurricane to hit Central Florida?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 77,
+        "predicted_future_event": "Will Tropical Storm Erin become the next peak season hurricane to hit Central Florida?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-04T19:49:32Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmM4V1FYUXdfdjF2QTZFanh6Mi1MYlVZOERuQU5lX0ZQN3BfRjBna2xnWG5nRVlVSDdObXFPd3gwbDNIYUNvQnhvTUFaNjcweWlSUXJHdjNkYkNqankwamFyRkROc0NPdHFjcS1tM2lpZHdLTWwtTnhQaHlJYTl2X09RVGNMMUpheGRHeGpaSzFobGlTNmhsYUtSVmdhRTdfSkVuWHA0ZUd2OC1Lc04xY0Z2ZXY0ZVpKX01ES3hjbzlsUWZMRldmMUJOTFl1LThmUlh6LTdlcFRuY21j?oc=5",
+        "question_id": 38813
+      }
+    ]
+  },
+  {
+    "group_id": 75,
+    "size": 1,
+    "event_exemplar": "If Iran blocks the Strait of Hormuz, these are the ballistic missiles it will use Breaking Defense",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 78,
+        "predicted_future_event": "If Iran blocks the Strait of Hormuz, these are the ballistic missiles it will use Breaking Defense",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-16T23:28:09Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkM0ODAwSW5ocFlTUVR4ZEhUVVRtOFJ6Smd1bk9mN2JFaFI0S2g5T1NmaFNmUzZGZkxLQjFyczA2XzFUdXh2ZzNsc1YxUjRwY2J0RWZsV2hTeG5UaHpsNEtadjRPWUdsZ2l6OWlGWTQwY2xRcWNjR2wybmRRMHRvaGVsREQ3OUt4MjBuWS1fSTlxUUI5WVFRby0wSkdqRVZQSTg1Z0d3Y3cxZ0J5SldKSmNXYjRqTWtN?oc=5",
+        "question_id": 38769
+      }
+    ]
+  },
+  {
+    "group_id": 76,
+    "size": 1,
+    "event_exemplar": "Will Faith Kipyegon Break 4?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 79,
+        "predicted_future_event": "Will Faith Kipyegon Break 4?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-25T00:28:22Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnVtWDdZUm9FcU13Y1BMd1Rrc3ZTZG5PWGRVMnU5cDd3N3RVQndPaXJHWGpiWEdoa3RueW5oa0xWU1NvOGlkNlJBUkQ2ZnJsVTM0VUVLS0ZONVppeTRVb3I5YkR1Z0lUUTVTeDJWZXBkUS1TWVF5dldTeTl1dURTOTRSdFRyMTJoX01n?oc=5",
+        "question_id": 38693
+      }
+    ]
+  },
+  {
+    "group_id": 77,
+    "size": 1,
+    "event_exemplar": "Here’s when temperatures will rise San Francisco Chronicle",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 80,
+        "predicted_future_event": "Here’s when temperatures will rise San Francisco Chronicle",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-24T19:19:52Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVhpdGE1WXpHbnVfZU5tTDVnYXFreGdQZ2M2LVRQUk9ZSGQ0WVZNU0I0bU5jaVZDbjl1MGo5b2IwN1EwWmpic1o0bXpvU1p4aWpqLV9scDhoeHNEa3dKMjRyMWpWMkF4d3ROa2ZaRFc2ZUk4Q0Qta1I1NzY4YkJEb2k0WVEwX0ROWFdnbGZKYWhhSHpXZVgyNTdlYWx2TldrcGc?oc=5",
+        "question_id": 38692
+      }
+    ]
+  },
+  {
+    "group_id": 78,
+    "size": 1,
+    "event_exemplar": "Could Israel be planning a second war on Iran?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 81,
+        "predicted_future_event": "Could Israel be planning a second war on Iran?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-25T13:32:28Z",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDJkSHFkVElSU1V6N25qa0ZsS0FKR0VnU0RxTkRyc1FMWF9TMGF0U1BNaGllYmJUcXROblBQSUlaZC1XNTlmekQ4U3hkdDlyYjQ1cHpUeENjd0huRnBhdzR2YWVrc2hiNjRvN21lRVhzdUQ2cUFwTWh0dmJTQ0ZJaXg4TlNyQmV1RFEyV01wSdIBlAFBVV95cUxNVzVyNllSV1o5WXZHckFlZUt6Z3NKZENsZnBXZm9KRXphZ1BHRGppd1dKMUN2bmdhaEE0LWk1ZTlHaU5Ibk9EcnotY3BDWnlZSXhONTdYZnk0aU54WUotQkYyYVlQSFdiT2UtUEU2c3NkT0RlTlBtY3o2OHRSajY4clZxc0ExdzQxQlg4cDc2c0l1dWpN?oc=5",
+        "question_id": 38691
+      }
+    ]
+  },
+  {
+    "group_id": 79,
+    "size": 1,
+    "event_exemplar": "DHS expects Iran’s cyber forces will target US networks after strikes on nuclear sites Nextgov",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 82,
+        "predicted_future_event": "DHS expects Iran’s cyber forces will target US networks after strikes on nuclear sites Nextgov",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-25T12:02:20Z",
+        "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcnFjZExqVUhXZGUycjN4RUxvSFB4cWEwbFIxMTN6cHNQeDVGMENORkVnUHJaSGpwV2YycHRmU0hCZHVjQVQtcE8zUlFRbmIzSDBRci1VZ2d0MTRleUxUYlBlZmFyQ0U0R09WYVh0a3l3Y1pFS1dyM2pXaTc5Y3dZVngtQk9kMTR4azVJVUlxSXEzV3FrR0pkSEpvVkxVVjNlT0pOMmU0amhsQlYxemV1RFY3eU0xb2o2cXlXaUJzSVZCR2NaR0hpLUtwNXFrRDAyWGc?oc=5",
+        "question_id": 38687
+      }
+    ]
+  },
+  {
+    "group_id": 80,
+    "size": 1,
+    "event_exemplar": "Trump’s short fuse could set off Russian oil sanctions timebomb Reuters",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 83,
+        "predicted_future_event": "Trump’s short fuse could set off Russian oil sanctions timebomb Reuters",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-23T17:34:30Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRkFfeExsM3NtTTJpY2RSc3RCYmd4cTVxc3FCQWx2LU5DQ0JfcVpGTzdLQWhZRVZYUVVtaXE1MUR5QVh5THFCV2djQUM4Ni0yeTRSbThLOFZXcXFmMGZtSW95T1dkQkY0ZVEySVRWZ0ZFYm1QNk1USFFQR2FPbDNvVFRaYTJSZGUwMXJRMXdNQnlyZU9ZMlpNUE5tZ3htMTR5MVdNNWx3QkRKaml3aS00UUQ4M0RFT1Z0Snc?oc=5",
+        "question_id": 38685
+      }
+    ]
+  },
+  {
+    "group_id": 81,
+    "size": 1,
+    "event_exemplar": "Iran could resume uranium enrichment within months: IAEA chief Al Jazeera",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 84,
+        "predicted_future_event": "Iran could resume uranium enrichment within months: IAEA chief Al Jazeera",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-07-11T17:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXE5ck5ackU4N3FuZ3lsb21DX1RWUWI4YU9YODhJYllqdEFFMXZCWjI5T3NZSUlDdW04dVhocFUxazQ1M1JqeXQ1R3ZyWVg5NXRDblNPNXpHMEl6Ni1yRFQydWUwSS0ydXZSZnhfeXFWRm9nWDVTSUZSMWQ2cXFGbF9nUHJuRWxqOXRMLXZQdzZQWGoyOTV2QU9QVDkyeEpCMUZkNFR3OFBDOWfSAbABQVVfeXFMUDMxdlg4Z0Z3aW5QUEhtNXZmUl9pQ1VRVERIdGVraTlXUl8xelFySklXZ1lDZ014dHFnLWhENEdjbXZYc051dGpweWtMYVprb2l5X1RTeGtvZ2RCUlZGWVNkbGlCekNTNnhEZGhJVGo1dzNaNHBQWjhTZnRaeEE2b3dSSHpqTExFUzg5NEJHaHdYV29Xd0VHZjFobkY0TzA2dTJnZ19nMUkwZEs0OVVQNk0?oc=5",
+        "question_id": 38679
+      }
+    ]
+  },
+  {
+    "group_id": 82,
+    "size": 1,
+    "event_exemplar": "Mayoral Rivals Make a Pivotal Stop at West Indian Day Parade The New York Times",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 85,
+        "predicted_future_event": "Mayoral Rivals Make a Pivotal Stop at West Indian Day Parade The New York Times",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-20T20:22:35Z",
+        "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tVDZnWW54OXM3LTk2WUdNOXNHU1pHRW5wNnlybzV2VGtzb2JQRkxnejlpV1V3LU9udXRSX3VKZEJZRkJvOHJXcjQ1MEVlZ0IwZVpPcEFNcEVUbm14MndMSDlTb0Jva183azNFMHBRZElwWGNuZEd5VWtoU2w5bnc?oc=5",
+        "question_id": 38665
+      }
+    ]
+  },
+  {
+    "group_id": 83,
+    "size": 1,
+    "event_exemplar": "World News in Brief: Conflict in DR Congo, Europe’s ‘cradle to cane’ crisis, millions may go hungry in Chad UN News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 86,
+        "predicted_future_event": "World News in Brief: Conflict in DR Congo, Europe’s ‘cradle to cane’ crisis, millions may go hungry in Chad UN News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-20T17:18:48Z",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vVkhTSnpmN3VVWkZULVpoTk9DdzdQNksxbDI4YWJlQ0N5TDA5VW1DdmlPNi1CUlBXRGoyUC13c2NSMXNtaEtVcGtaNGlBWTJERXRrS1BnVQ?oc=5",
+        "question_id": 38662
+      }
+    ]
+  },
+  {
+    "group_id": 84,
+    "size": 1,
+    "event_exemplar": "Gabbard announces plan to reorganize her agency, cut staff by half ABC News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 87,
+        "predicted_future_event": "Gabbard announces plan to reorganize her agency, cut staff by half ABC News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-21T01:22:27Z",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUpFS2t3dFBBYnVOR1V1YW5OVnUteUgwclUtcjhjSU9JdGo0dDF2czlCRGZZT2tqR1pDeS12YjY3WllUSWFUbnMxWjdtNVRKaDJGX0dxMFFkdG9WREgyUTBxM2Y3VVVFY3J3UnZpQy1kYWttT2dpeTlEUnlaOXFBeWoyR294RE9GTVZRWnd0NDNJOHhmcVlDMHdSVjhpeW42OTBhTnJKZ9IBrAFBVV95cUxQTG5xUWM4QzAyVlBQdDF5X3VVSl9qM3Bzd2RzQjBKS29EZmdoZ2dEcFdUVFZ2WVgzWFVLUU1jalFITVpnUVdtamJLYVlpY1A0NTFDa3d1MWNvTFFCbzBiM0wxQWN0YlotSkZmeklxdFN2Znd3NE5sXzRLNHdQelY4dDFfUHY4WUVPc3pMdVdUck1vbUdTVGg5cE9EeUk2Vkd2c3BxMG16R1l2UTJv?oc=5",
+        "question_id": 38661
+      }
+    ]
+  },
+  {
+    "group_id": 85,
+    "size": 1,
+    "event_exemplar": "New poll shows Cuomo beating Mamdani in NYC mayor's race if all other candidates drop out CBS News",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 88,
+        "predicted_future_event": "New poll shows Cuomo beating Mamdani in NYC mayor's race if all other candidates drop out CBS News",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-17T14:30:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qb1RJdm1DY2JBVGNZUHNWRmF6eUpkQmhXYjJkU0RDNzVpQTdyNmtVNndMamlQaWc0YjFjVkRjOFltTTJxbWVRZXBNUktBMUh1Y254QjhLZkxxdWJUTC1xMmZwUWdjSDdUdThBbW8tdmNsbFlNS2RpdjNpNzE?oc=5",
+        "question_id": 38651
+      }
+    ]
+  },
+  {
+    "group_id": 86,
+    "size": 1,
+    "event_exemplar": "Somaliland’s 30-year quest for recognition: could US interests make the difference?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 89,
+        "predicted_future_event": "Somaliland’s 30-year quest for recognition: could US interests make the difference?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-20T17:00:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGR0cWVPa191SGZzSUZGdHY1dzRvdFlubjNkR05VdDc5OUtnRGFCazBmWFJMeTB6TVRvS2oxZzBHaWVWQUZuUThWU3BRVG1ENDVMZUNwLVJoeDFaWGZwV2I1enRiQ1Z4YUFsb1RVWElOcnFKbnlia283dXMtU0sxSHpQZ0dueWVHeVktRXh2LWtnaGlYV1liR1ZUcjVrbldibUc5cm9pOFhLRnVPa0xXQQ?oc=5",
+        "question_id": 38646
+      }
+    ]
+  },
+  {
+    "group_id": 87,
+    "size": 1,
+    "event_exemplar": "Cubs BCB After Dark: Will the Rockies lose 122?",
+    "rationale_exemplar": null,
+    "members": [
+      {
+        "i": 90,
+        "predicted_future_event": "Cubs BCB After Dark: Will the Rockies lose 122?",
+        "rationale": null,
+        "credibility": "Medium",
+        "timestamp": "2025-06-17T13:06:00Z",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnFFcUZYb3Q3aWxZaGNwZ2JjcjFGTDJpdWxCY29NTG51VmFSeGF4ZDVkWkxuRHlfa1I2dmxxYUR4WXN6SzBpcjFoOVZrTGZJcmJaZzlVS1hFVGs2alhmaXQ1ajk3ZWJoY3BiMG1xQ3hkUlFqcm1MbFpJbG1uZXlNeHlUN0c5cDUyV1pSd2hUam5aTk5La2hYX3pjcFlubDVXNWhnZEhSdEw2Skt1UVA3OQ?oc=5",
+        "question_id": 38645
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "best_params": {
+    "clf__C": 0.01,
+    "clf__class_weight": null
+  },
+  "cv_best_score_f1": 0.4,
+  "train_precision": 1.0,
+  "train_recall": 1.0,
+  "train_f1": 1.0,
+  "feature_names": [
+    "se_set",
+    "se_sort",
+    "se_part",
+    "sr_set",
+    "sr_sort",
+    "sr_part",
+    "len_evt_sum",
+    "len_rat_sum"
+  ]
+}

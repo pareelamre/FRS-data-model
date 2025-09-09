@@ -1,0 +1,58 @@
+[
+  {
+    "predicted_future_event": "Will the community prediction be higher than 87.00% on 2025-09-10 for the Metaculus question \"Will a new Federal Open Markets Committee member be appointed before any member's term is over and before January 20, 2029?\"?",
+    "predicted_attribute": {
+      "date": "2025-09-10T16:15:11Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-09-03T13:26:54Z",
+    "source_url": "https://www.metaculus.com/questions/39665/will-community-prediction-rise-for-new-fomc-member-is-appointed-before-any-term-is-up-and-before-jan-20-2029/",
+    "source_title": "Will the community prediction be higher than 87.00% on 2025-09-10 for the Metaculus question \"Will a new Federal Open Markets Committee member be appointed before any member's term is over and before January 20, 2029?\"?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a player outside of the top 10 seeds win the Open section of the FIDE Grand Swiss 2025?",
+    "predicted_attribute": {
+      "date": "2025-09-15T14:30:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-28T13:37:57Z",
+    "source_url": "https://www.metaculus.com/questions/39326/fide-grand-swiss-2025/",
+    "source_title": "Will a player outside of the top 10 seeds win the Open section of the FIDE Grand Swiss 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Colorado Rockies lose 122 or more games in the 2025 MLB season?",
+    "predicted_attribute": {
+      "date": "2025-09-29T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-17T13:06:00Z",
+    "source_url": "https://www.metaculus.com/questions/38645/will-the-colorado-rockies-lose-122-or-more-games-in-the-2025-mlb-season/",
+    "source_title": "Will the Colorado Rockies lose 122 or more games in the 2025 MLB season?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a federal court rule that the Trump administration violated the Impoundment Control Act in attempting to permanently withhold or cancel congressionally allocated funds by September 27, 2025?",
+    "predicted_attribute": {
+      "date": "2025-09-28T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-01-31T20:48:16Z",
+    "source_url": "https://www.metaculus.com/questions/34505/trump-to-violate-impoundment-control-act-by-fy-2025/",
+    "source_title": "Will a federal court rule that the Trump administration violated the Impoundment Control Act in attempting to permanently withhold or cancel congressionally allocated funds by September 27, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  }
+]

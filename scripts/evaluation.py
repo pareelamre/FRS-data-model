@@ -1,4 +1,5 @@
 import json
+import os
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -34,7 +35,7 @@ for entry in raw:
 metrics = [
     Rouge("rougeL", enable_tqdm=True),
     MachineLearningBased("random_forest", enable_tqdm=True),
-    LlmBased("llama-3-70b", together_ai_api_key="sk-992ZHrtsP8xs-Yzf6Vy98A", enable_tqdm=True),
+    LlmBased("llama-3-70b", together_ai_api_key=os.getenv("TOGETHER_API_KEY", ""), enable_tqdm=True),
     Wikipedia(enable_tqdm=True),
     ContextualEmbeddings(enable_tqdm=True),
 ]

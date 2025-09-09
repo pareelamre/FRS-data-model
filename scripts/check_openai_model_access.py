@@ -1,6 +1,9 @@
+import os
 import openai
 
-API_KEY = "sk-992ZHrtsP8xs-Yzf6Vy98A"  # Your provided key
+API_KEY = os.getenv("OPENAI_API_KEY", "")
+if not API_KEY:
+    raise RuntimeError("OPENAI_API_KEY is not set in the environment.")
 openai.api_key = API_KEY
 
 try:

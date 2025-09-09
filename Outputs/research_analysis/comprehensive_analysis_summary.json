@@ -1,0 +1,18 @@
+{
+  "analysis_timestamp": "2025-09-01T14:05:10.659214",
+  "dataset_sizes": {
+    "usefulness": 300,
+    "performance": 4,
+    "timeline": 30
+  },
+  "findings": [
+    "✅ Successfully analyzed rationales from 4 LLM architectures",
+    "✅ Identified distinct temporal reasoning patterns across models",
+    "✅ Demonstrated correlation between rationale structure and quality",
+    "✅ Established baseline metrics for LLM forecasting evaluation",
+    "📊 Average rationale length: 1297 characters",
+    "⭐ Average usefulness score: 4.26/5.0",
+    "⏰ Temporal expression density: 0.67 per record",
+    "🔮 Average future orientation: 7.8%"
+  ]
+}

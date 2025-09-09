@@ -1,0 +1,2802 @@
+[
+  {
+    "predicted_future_event": "Will any of Sudan's seven neighboring countries officially announce a complete border closure with Sudan citing conflict spillover or security concerns before July 1, 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-04T21:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-09-03T09:55:45Z",
+    "source_url": "https://www.metaculus.com/questions/39734/sudan-neighbor-border-closure-by-mid-2026/",
+    "source_title": "Will any of Sudan's seven neighboring countries officially announce a complete border closure with Sudan citing conflict spillover or security concerns before July 1, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the United States attack Venezuela before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-09-01T15:17:57Z",
+    "source_url": "https://www.metaculus.com/questions/39336/us-attacks-venezuela-before-2026/",
+    "source_title": "Will the United States attack Venezuela before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Paul Biya be reelected President of Cameroon in 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-13T02:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-09-01T15:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/39331/paul-biya-reelected-in-2025/",
+    "source_title": "Will Paul Biya be reelected President of Cameroon in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a player outside of the top 10 seeds win the Open section of the FIDE Grand Swiss 2025?",
+    "predicted_attribute": {
+      "date": "2025-09-15T14:30:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-28T13:37:57Z",
+    "source_url": "https://www.metaculus.com/questions/39326/fide-grand-swiss-2025/",
+    "source_title": "Will a player outside of the top 10 seeds win the Open section of the FIDE Grand Swiss 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a civilian be shot by the US national guard on US soil before the end of Trump's second term?",
+    "predicted_attribute": {
+      "date": "2029-12-01T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-28T13:42:47Z",
+    "source_url": "https://www.metaculus.com/questions/39324/will-the-us-national-guard-shoot-a-civilian/",
+    "source_title": "Will a civilian be shot by the US national guard on US soil before the end of Trump's second term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Russia test a nuclear device before January 1, 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-27T16:46:43Z",
+    "source_url": "https://www.metaculus.com/questions/39322/will-russia-test-a-nuclear-device-before-january-1-2026/",
+    "source_title": "Will Russia test a nuclear device before January 1, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will US undergraduate enrollment decline by more than 10% from 2024 to 2030?",
+    "predicted_attribute": {
+      "date": "2030-11-02T02:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-28T02:06:09Z",
+    "source_url": "https://www.metaculus.com/questions/39314/us-undergraduate-enrollment-decline-by-10-from-2024-to-2030/",
+    "source_title": "Will US undergraduate enrollment decline by more than 10% from 2024 to 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the number of UFO sightings reported by the National UFO Reporting Center exceed 350 for September 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-24T15:09:56Z",
+    "source_url": "https://www.metaculus.com/questions/39312/will-the-number-of-ufo-sightings-exceed-350-for-september-2025/",
+    "source_title": "Will the number of UFO sightings reported by the National UFO Reporting Center exceed 350 for September 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Cracker Barrel's revenues decline in its Q1 FY2026 (August-October 2025) compared to the previous year?",
+    "predicted_attribute": {
+      "date": "2025-12-05T21:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-22T00:03:04Z",
+    "source_url": "https://www.metaculus.com/questions/39303/will-cracker-barrel-have-falling-sales-for-its-q1-fy2026-august-october-2025/",
+    "source_title": "Will Cracker Barrel's revenues decline in its Q1 FY2026 (August-October 2025) compared to the previous year?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before December 1, 2025, will Turkish President Recep Tayyip Erdoğan be legally permitted to run for another term?",
+    "predicted_attribute": {
+      "date": "2025-12-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:41:43Z",
+    "source_url": "https://www.metaculus.com/questions/39300/by-dec-1-2025-will-erdogan-be-legally-permitted-to-run-for-another-term/",
+    "source_title": "Before December 1, 2025, will Turkish President Recep Tayyip Erdoğan be legally permitted to run for another term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Samia Suluhu Hassan win the next Tanzanian election with 80% or more of the votes cast?",
+    "predicted_attribute": {
+      "date": "2025-10-31T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:41:16Z",
+    "source_url": "https://www.metaculus.com/questions/39295/will-samia-suluhu-hassan-win-the-next-tanzanian-election-with-80/",
+    "source_title": "Will Samia Suluhu Hassan win the next Tanzanian election with 80% or more of the votes cast?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Paul Biya win the next Cameroon election with 80% or more of the votes cast?",
+    "predicted_attribute": {
+      "date": "2025-12-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:39:19Z",
+    "source_url": "https://www.metaculus.com/questions/39294/will-paul-biya-win-the-next-cameroon-election-with-80-of-the-vote/",
+    "source_title": "Will Paul Biya win the next Cameroon election with 80% or more of the votes cast?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Guinea-Bissau hold elections for the National People's Assembly and the president before November 24, 2025?",
+    "predicted_attribute": {
+      "date": "2025-11-24T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:16:22Z",
+    "source_url": "https://www.metaculus.com/questions/39293/will-guinea-bissau-hold-elections-before-november-24-2025/",
+    "source_title": "Will Guinea-Bissau hold elections for the National People's Assembly and the president before November 24, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be a successful coup in Africa or Latin America before January 1, 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-20T17:43:42Z",
+    "source_url": "https://www.metaculus.com/questions/39292/will-there-be-a-successful-coup-in-africa-or-latin-america-by-january-1-2026/",
+    "source_title": "Will there be a successful coup in Africa or Latin America before January 1, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Kim Ju Ae appear alongside her father, Kim Jong Un, at any official ceremonies before December 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-12-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:16:21Z",
+    "source_url": "https://www.metaculus.com/questions/39291/will-kim-ju-ae-appear-alongside-her-dad-kim-jong-un-before-december-1-2025/",
+    "source_title": "Will Kim Ju Ae appear alongside her father, Kim Jong Un, at any official ceremonies before December 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Ahmed al-Sharaa lose power as President of Syria before December 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-12-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:17:08Z",
+    "source_url": "https://www.metaculus.com/questions/39289/will-ahmed-al-sharaa-lose-power-as-president-of-syria-before-december-1-2025/",
+    "source_title": "Will Ahmed al-Sharaa lose power as President of Syria before December 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any Russian elites die under suspicious circumstances before December 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-12-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-21T15:16:00Z",
+    "source_url": "https://www.metaculus.com/questions/39288/will-any-russian-elites-die-under-suspicious-circumstances-before-dec-1-2025/",
+    "source_title": "Will any Russian elites die under suspicious circumstances before December 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will SAF and RSF delegations both physically attend the same peace negotiation venue before December 31, 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T20:02:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T01:13:32Z",
+    "source_url": "https://www.metaculus.com/questions/39268/saf-rsf-face-to-face-peace-talks-by-end-of-2025/",
+    "source_title": "Will SAF and RSF delegations both physically attend the same peace negotiation venue before December 31, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the share of minority-owned businesses among new business licenses in Pensacola increase by at least 25% in 2028 versus baseline 2024 figures?",
+    "predicted_attribute": {
+      "date": "2029-02-28T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:58:26Z",
+    "source_url": "https://www.metaculus.com/questions/39265/25-increase-in-minority-business-share/",
+    "source_title": "Will the share of minority-owned businesses among new business licenses in Pensacola increase by at least 25% in 2028 versus baseline 2024 figures?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will annual average KSI (killed or seriously injured) traffic incidents on two priority Pensacola corridors fall by at least 30% by December 31, 2028?",
+    "predicted_attribute": {
+      "date": "2029-03-31T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:58:26Z",
+    "source_url": "https://www.metaculus.com/questions/39264/30-traffic-ksi-reduction-by-2028/",
+    "source_title": "Will annual average KSI (killed or seriously injured) traffic incidents on two priority Pensacola corridors fall by at least 30% by December 31, 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Bruce Beach's next phase of redevelopment be completed and open to the public by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:58:26Z",
+    "source_url": "https://www.metaculus.com/questions/39263/bruce-beach-phase-complete-by-2027/",
+    "source_title": "Will Bruce Beach's next phase of redevelopment be completed and open to the public by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will at least three new neighborhood-scale corner stores or cafés open, directly enabled by updated mixed-use or commercial zoning, in Pensacola by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:51:36Z",
+    "source_url": "https://www.metaculus.com/questions/39262/three-zoning-enabled-stores-by-2027/",
+    "source_title": "Will at least three new neighborhood-scale corner stores or cafés open, directly enabled by updated mixed-use or commercial zoning, in Pensacola by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will three resilience hubs (multi-use facilities for emergencies) be operational within Pensacola by August 31, 2027?",
+    "predicted_attribute": {
+      "date": "2027-09-30T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:51:36Z",
+    "source_url": "https://www.metaculus.com/questions/39261/three-resilience-hubs-by-aug-2027/",
+    "source_title": "Will three resilience hubs (multi-use facilities for emergencies) be operational within Pensacola by August 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will construction begin on at least 200 affordable (≤60% AMI) rental units in Pensacola by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:51:36Z",
+    "source_url": "https://www.metaculus.com/questions/39260/200-affordable-units-started-by-2027/",
+    "source_title": "Will construction begin on at least 200 affordable (≤60% AMI) rental units in Pensacola by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Port of Pensacola publish and begin executing an official blue economy plan by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:51:36Z",
+    "source_url": "https://www.metaculus.com/questions/39259/port-blue-economy-plan-by-2027/",
+    "source_title": "Will the Port of Pensacola publish and begin executing an official blue economy plan by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will two new or substantially upgraded youth/teen-oriented facilities (such as community centers, skateparks, or learning spaces) open for regular public use in Pensacola by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-18T02:51:36Z",
+    "source_url": "https://www.metaculus.com/questions/39258/two-youth-facilities-by-2027/",
+    "source_title": "Will two new or substantially upgraded youth/teen-oriented facilities (such as community centers, skateparks, or learning spaces) open for regular public use in Pensacola by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the City of Pensacola stripe or build at least 10 new miles of protected bike lanes or multiuse paths within city limits by December 31, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-17T20:45:04Z",
+    "source_url": "https://www.metaculus.com/questions/39177/10-miles-of-bike-infrastructure-by-2027/",
+    "source_title": "Will the City of Pensacola stripe or build at least 10 new miles of protected bike lanes or multiuse paths within city limits by December 31, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the former Baptist Hospital site receive final approval for a mixed-use redevelopment plan from Pensacola City Council by June 30, 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-15T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-17T20:34:39Z",
+    "source_url": "https://www.metaculus.com/questions/39176/baptist-hospital-redevelopment-approval/",
+    "source_title": "Will the former Baptist Hospital site receive final approval for a mixed-use redevelopment plan from Pensacola City Council by June 30, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Pensacola adopt a citywide resilience plan by December 31, 2026?",
+    "predicted_attribute": {
+      "date": "2027-01-15T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-17T20:29:12Z",
+    "source_url": "https://www.metaculus.com/questions/39175/pensacola-resilience-plan-by-2026/",
+    "source_title": "Will Pensacola adopt a citywide resilience plan by December 31, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Phase 1 of the Hollice T. Williams Greenway in Pensacola, Florida, open for regular public access by July 1, 2027?",
+    "predicted_attribute": {
+      "date": "2027-07-18T04:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-17T20:10:03Z",
+    "source_url": "https://www.metaculus.com/questions/39174/will-phase-1-of-the-hollice-t-williams-greenway-open-for-regular-public-access/",
+    "source_title": "Will Phase 1 of the Hollice T. Williams Greenway in Pensacola, Florida, open for regular public access by July 1, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2035, will the major science funding agencies NIH and NSF require formal reporting of AI involvement in research outputs as a condition of funding?",
+    "predicted_attribute": {
+      "date": "2035-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:42:00Z",
+    "source_url": "https://www.metaculus.com/questions/39173/by-2035-will-nih-erc-nsf-or-horizon-require-ai-use-reporting-in-grants/",
+    "source_title": "Before 2035, will the major science funding agencies NIH and NSF require formal reporting of AI involvement in research outputs as a condition of funding?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2030, will traditional banks offer regulated DeFi yield products, with consumer protections?",
+    "predicted_attribute": {
+      "date": "2030-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:41:59Z",
+    "source_url": "https://www.metaculus.com/questions/39171/by-2030-will-banks-offer-10b-regulated-defi-yields-with-protections/",
+    "source_title": "Before 2030, will traditional banks offer regulated DeFi yield products, with consumer protections?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before January 1, 2031, will a unified digital identity protocol enable interaction with at least three different governance frameworks (financial, legal, and civic)?",
+    "predicted_attribute": {
+      "date": "2031-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:41:57Z",
+    "source_url": "https://www.metaculus.com/questions/39170/before-jan-1-2031-will-one-digital-id-work-for-finance-legal-and-civic-use/",
+    "source_title": "Before January 1, 2031, will a unified digital identity protocol enable interaction with at least three different governance frameworks (financial, legal, and civic)?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a city with a population of over 1 million successfully use a quadratic funding mechanism to allocate public funds for infrastructure projects before 2031?",
+    "predicted_attribute": {
+      "date": "2031-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:41:57Z",
+    "source_url": "https://www.metaculus.com/questions/39169/will-city-with-a-pop-1-mil-use-quadratic-funding-for-infrastructure-by-2031/",
+    "source_title": "Will a city with a population of over 1 million successfully use a quadratic funding mechanism to allocate public funds for infrastructure projects before 2031?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a top-5 US insurer publicly announce before 2028 that they will exclude coverage for AI systems lacking human override capabilities?",
+    "predicted_attribute": {
+      "date": "2028-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:40:02Z",
+    "source_url": "https://www.metaculus.com/questions/39166/before-2028-will-a-top-5-us-insurer-exclude-ai-lacking-human-override/",
+    "source_title": "Will a top-5 US insurer publicly announce before 2028 that they will exclude coverage for AI systems lacking human override capabilities?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the U.S. \"Microgrid as a Service\" (MaaS) market exceed $1.5 billion before 2030?",
+    "predicted_attribute": {
+      "date": "2030-07-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:40:02Z",
+    "source_url": "https://www.metaculus.com/questions/39165/will-us-microgrid-as-a-service-maas-market-exceed-15-billion-by-2030/",
+    "source_title": "Will the U.S. \"Microgrid as a Service\" (MaaS) market exceed $1.5 billion before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2031, will a G7 country have an active, publicly-funded UBI pilot program covering at least 25,000 people?",
+    "predicted_attribute": {
+      "date": "2031-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:40:01Z",
+    "source_url": "https://www.metaculus.com/questions/39164/by-2031-will-a-g7-country-have-ubi-pilot-program-covering-at-least-25k-ppl/",
+    "source_title": "Before 2031, will a G7 country have an active, publicly-funded UBI pilot program covering at least 25,000 people?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2029, will a new international organization focused on AI safety be established with participation from at least three G7 countries?",
+    "predicted_attribute": {
+      "date": "2029-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:40:00Z",
+    "source_url": "https://www.metaculus.com/questions/39163/before-2029-will-a-new-ai-safety-org-form-with-3-g7-members/",
+    "source_title": "Before 2029, will a new international organization focused on AI safety be established with participation from at least three G7 countries?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By the start of the 2028–2029 school year, will a majority of the 20 largest US public school districts be actively using an AI-powered tutoring system for a core subject?",
+    "predicted_attribute": {
+      "date": "2028-09-16T16:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:39:59Z",
+    "source_url": "https://www.metaculus.com/questions/39162/by-202829-will-most-of-the-20-largest-us-school-districts-adopt-ai-tutoring/",
+    "source_title": "By the start of the 2028–2029 school year, will a majority of the 20 largest US public school districts be actively using an AI-powered tutoring system for a core subject?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the next U.S. President have a beard or mustache when elected?",
+    "predicted_attribute": {
+      "date": "2028-11-09T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-17T19:29:45Z",
+    "source_url": "https://www.metaculus.com/questions/39160/will-the-next-us-president-have-a-beard-or-mustache/",
+    "source_title": "Will the next U.S. President have a beard or mustache when elected?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the CEO of OpenAI, Meta, or Alphabet (Google) publicly commit to specific limitations on their company’s AI system autonomy before January 1, 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:39:08Z",
+    "source_url": "https://www.metaculus.com/questions/39159/will-openai-meta-or-alphabet-ceo-pledge-ai-autonomy-limits-before-2027/",
+    "source_title": "Will the CEO of OpenAI, Meta, or Alphabet (Google) publicly commit to specific limitations on their company’s AI system autonomy before January 1, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2030, will Escambia County Public Schools have substantially more Black teachers than today?",
+    "predicted_attribute": {
+      "date": "2030-12-31T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-15T00:08:31Z",
+    "source_url": "https://www.metaculus.com/questions/39157/more-black-teachers-in-escambia-by-2030/",
+    "source_title": "By 2030, will Escambia County Public Schools have substantially more Black teachers than today?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Escambia County athletes be more likely than non-athletes to have cross-race friendships in 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-31T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-15T00:01:16Z",
+    "source_url": "https://www.metaculus.com/questions/39156/athletes-cross-race-friendships-in-escambia-schools/",
+    "source_title": "Will Escambia County athletes be more likely than non-athletes to have cross-race friendships in 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2029, will majority-Black and majority-White schools in Escambia County receive roughly equal funding per student?",
+    "predicted_attribute": {
+      "date": "2030-03-31T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T23:56:14Z",
+    "source_url": "https://www.metaculus.com/questions/39155/equal-school-funding-in-escambia-by-2029/",
+    "source_title": "By 2029, will majority-Black and majority-White schools in Escambia County receive roughly equal funding per student?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2026, will a significant portion of Escambia County high school students report having close friends of different races?",
+    "predicted_attribute": {
+      "date": "2027-03-31T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T23:40:32Z",
+    "source_url": "https://www.metaculus.com/questions/39153/cross-racial-friendships-in-escambia-schools-by-2026/",
+    "source_title": "By 2026, will a significant portion of Escambia County high school students report having close friends of different races?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2027, will at least 30% of Escambia County schools achieve racial balance reflecting the district's overall demographics?",
+    "predicted_attribute": {
+      "date": "2028-03-31T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T23:35:35Z",
+    "source_url": "https://www.metaculus.com/questions/39152/escambia-schools-integration-progress-by-2027/",
+    "source_title": "By 2027, will at least 30% of Escambia County schools achieve racial balance reflecting the district's overall demographics?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2028, will Escambia County schools significantly reduce the gap in suspension rates between Black and White students?",
+    "predicted_attribute": {
+      "date": "2029-06-30T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T23:32:23Z",
+    "source_url": "https://www.metaculus.com/questions/39150/escambia-school-discipline-gap-reduced-by-2028/",
+    "source_title": "By 2028, will Escambia County schools significantly reduce the gap in suspension rates between Black and White students?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the United States and China sign a formal, verifiable bilateral treaty or accord specifically limiting Artificial General Intelligence (AGI) development by December 31, 2030?",
+    "predicted_attribute": {
+      "date": "2031-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:39:06Z",
+    "source_url": "https://www.metaculus.com/questions/39149/us-china-agi-limiting-treaty-signed-before-2030/",
+    "source_title": "Will the United States and China sign a formal, verifiable bilateral treaty or accord specifically limiting Artificial General Intelligence (AGI) development by December 31, 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the U.S. Supreme Court grant certiorari in Kim Davis v. David Ermold et al before January 15, 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-15T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T20:46:00Z",
+    "source_url": "https://www.metaculus.com/questions/39147/will-scotus-grant-cert-in-davis-v-ermold-before-january-15-2026/",
+    "source_title": "Will the U.S. Supreme Court grant certiorari in Kim Davis v. David Ermold et al before January 15, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before July 1, 2026, will the U.S. Supreme Court agree to hear a case that could end the constitutional right to same-sex marriage?",
+    "predicted_attribute": {
+      "date": "2026-07-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-14T19:10:43Z",
+    "source_url": "https://www.metaculus.com/questions/39142/will-scotus-grant-cert-on-a-case-that-would-overturn-obergell/",
+    "source_title": "Before July 1, 2026, will the U.S. Supreme Court agree to hear a case that could end the constitutional right to same-sex marriage?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a cyberattack targeting AI systems cause a significant power blackout in the United States before 2028?",
+    "predicted_attribute": {
+      "date": "2028-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:37:40Z",
+    "source_url": "https://www.metaculus.com/questions/39136/will-cyberattack-targeting-ai-cause-power-blackout-in-the-us-before-2028/",
+    "source_title": "Will a cyberattack targeting AI systems cause a significant power blackout in the United States before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2032, will a G7 central bank or finance ministry credit an AI forecasting system as a key reason for a major preemptive policy action to avert a potential economic crisis or instability?",
+    "predicted_attribute": {
+      "date": "2032-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:49:44Z",
+    "source_url": "https://www.metaculus.com/questions/39135/before-2032-will-central-bank-or-finance-ministry-credit-an-ai-forecast/",
+    "source_title": "Before 2032, will a G7 central bank or finance ministry credit an AI forecasting system as a key reason for a major preemptive policy action to avert a potential economic crisis or instability?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be a major AI-related healthcare class action lawsuit before 2028?",
+    "predicted_attribute": {
+      "date": "2028-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T02:37:40Z",
+    "source_url": "https://www.metaculus.com/questions/39134/will-there-be-a-major-ai-related-healthcare-class-action-lawsuit-before-2028/",
+    "source_title": "Will there be a major AI-related healthcare class action lawsuit before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Before 2030, will a commercially available, general-purpose robot capable of learning new tasks via video be priced under $20,000 USD?",
+    "predicted_attribute": {
+      "date": "2030-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-19T20:30:58Z",
+    "source_url": "https://www.metaculus.com/questions/39129/by-2030-will-general-purpose-robot-learning-new-tasks-be-20k/",
+    "source_title": "Before 2030, will a commercially available, general-purpose robot capable of learning new tasks via video be priced under $20,000 USD?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will international enrolled graduate students in the US see a greater percentage decrease (or smaller increase) in Trump's first year compared to undergraduates?",
+    "predicted_attribute": {
+      "date": "2026-11-18T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-13T18:12:51Z",
+    "source_url": "https://www.metaculus.com/questions/39128/will-intl-graduate-students-decrease-more-or-increase-less-than-undergrads/",
+    "source_title": "Will international enrolled graduate students in the US see a greater percentage decrease (or smaller increase) in Trump's first year compared to undergraduates?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will computer science and engineering see a greater percentage decrease (or smaller increase) in the number of enrolled international students in Trump's first year compared to other fields?",
+    "predicted_attribute": {
+      "date": "2026-11-18T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-13T18:12:50Z",
+    "source_url": "https://www.metaculus.com/questions/39127/will-cs-engineering-intl-student-numbers-decline-more-than-other-fields/",
+    "source_title": "Will computer science and engineering see a greater percentage decrease (or smaller increase) in the number of enrolled international students in Trump's first year compared to other fields?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US national debt be under $38 trillion on September 30, 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-01T21:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-10T23:45:41Z",
+    "source_url": "https://www.metaculus.com/questions/39115/will-the-us-national-debt-be-under-38-trillion-on-september-30-2025/",
+    "source_title": "Will the US national debt be under $38 trillion on September 30, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Andrew Cuomo, Eric Adams or Curtis Sliwa announce that they are dropping out of the 2025 NYC mayoral race before October 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-10T20:35:00Z",
+    "source_url": "https://www.metaculus.com/questions/39112/will-cuomo-adams-or-sliwa-drop-out-of-the-2025-mayoral-race/",
+    "source_title": "Will Andrew Cuomo, Eric Adams or Curtis Sliwa announce that they are dropping out of the 2025 NYC mayoral race before October 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Coalition win the next Australian federal election? (2028)",
+    "predicted_attribute": {
+      "date": "2028-05-21T08:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-08T17:29:58Z",
+    "source_url": "https://www.metaculus.com/questions/39075/coalition-wins-next-australian-federal-election-2028/",
+    "source_title": "Will the Coalition win the next Australian federal election? (2028)",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any U.S. state experience a permanent population decline of at least 10% between 2025 and 2035?",
+    "predicted_attribute": {
+      "date": "2035-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-06T23:17:49Z",
+    "source_url": "https://www.metaculus.com/questions/39045/will-any-us-state-experience-10-permanent-population-loss-2025-to-2035/",
+    "source_title": "Will any U.S. state experience a permanent population decline of at least 10% between 2025 and 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will North Korea test another nuclear device before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-31T18:46:00Z",
+    "source_url": "https://www.metaculus.com/questions/39006/will-north-korea-conduct-a-nuclear-test-before-2026/",
+    "source_title": "Will North Korea test another nuclear device before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a developed country experience >20% yearly GDP growth before 2031?",
+    "predicted_attribute": {
+      "date": "2031-05-02T00:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-12T05:47:21Z",
+    "source_url": "https://www.metaculus.com/questions/39005/developed-country-20-gdp-growth-before-2031/",
+    "source_title": "Will a developed country experience >20% yearly GDP growth before 2031?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be another deadly clash between Thailand and Cambodia, resulting in three or more fatalities, before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-30T20:28:00Z",
+    "source_url": "https://www.metaculus.com/questions/39002/will-there-be-a-deadly-clash-between-thailand-and-cambodia-before-2026/",
+    "source_title": "Will there be another deadly clash between Thailand and Cambodia, resulting in three or more fatalities, before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any part of California's Prop 12 or Related Measures be nullified before January 20th, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-12T05:26:03Z",
+    "source_url": "https://www.metaculus.com/questions/38995/prop-12-nullified-by-jan-20th-2029/",
+    "source_title": "Will any part of California's Prop 12 or Related Measures be nullified before January 20th, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will SpaceX launch the Starship three or more times in the second half of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-29T15:34:34Z",
+    "source_url": "https://www.metaculus.com/questions/38985/will-spacex-launch-the-starship-three-or-more-times-in-the-second-half-of-2025/",
+    "source_title": "Will SpaceX launch the Starship three or more times in the second half of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#33 - Will the Florida Department of Environmental Protection deem the Tiger Point WWTF expansion on-schedule in its 2025 compliance review?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38981/33-fdep-deems-tiger-point-expansion-on-schedule/",
+    "source_title": "#33 - Will the Florida Department of Environmental Protection deem the Tiger Point WWTF expansion on-schedule in its 2025 compliance review?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#32 - Will Gulf Breeze publish quarterly dashboard data on its website for Tiger Point WWTF and Septic-to-Sewer programs throughout 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38980/32-quarterly-dashboards-for-tiger-point-wwtf-and-septic-to-sewer-programs/",
+    "source_title": "#32 - Will Gulf Breeze publish quarterly dashboard data on its website for Tiger Point WWTF and Septic-to-Sewer programs throughout 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#29 - Will Gulf Breeze win at least $1 million in new natural resource grants during calendar year 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38977/29-gulf-breeze-wins-at-least-1-million-in-new-natural-resource-grants/",
+    "source_title": "#29 - Will Gulf Breeze win at least $1 million in new natural resource grants during calendar year 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#28 - Will Gulf Breeze police traffic stops stay within 10% of the 2024 baseline in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38976/28-traffic-stops-total-similar-to-2024/",
+    "source_title": "#28 - Will Gulf Breeze police traffic stops stay within 10% of the 2024 baseline in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#26 - Will total arrests and warrants in Gulf Breeze stay under 450 in 2025?",
+    "predicted_attribute": {
+      "date": "2025-12-31T17:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38974/26-will-total-arrests-and-warrants-in-gulf-breeze-stay-under-450-in-2025/",
+    "source_title": "#26 - Will total arrests and warrants in Gulf Breeze stay under 450 in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#23 - Will the new recreation software system be up and running before the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38971/23-new-recreation-software-system-running-by-2026/",
+    "source_title": "#23 - Will the new recreation software system be up and running before the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#22 - Will the golf cart parking project be finished on budget by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38970/22-will-the-golf-cart-parking-project-be-finished-by-the-end-of-2025/",
+    "source_title": "#22 - Will the golf cart parking project be finished on budget by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#21 - Will the park maintenance building expansion be completed by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38969/21-park-maintenance-building-expansion-completed/",
+    "source_title": "#21 - Will the park maintenance building expansion be completed by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#20 - Will the upgraded boat dock and ramp at Shoreline Park be completed and open by February 28, 2026?",
+    "predicted_attribute": {
+      "date": "2026-03-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38968/20-upgraded-boat-dock-and-ramp-at-shoreline-park/",
+    "source_title": "#20 - Will the upgraded boat dock and ramp at Shoreline Park be completed and open by February 28, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#19 - Will Gulf Breeze earn at least $3,000 from scrap metal recycling",
+    "predicted_attribute": {
+      "date": "2025-09-30T17:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38967/19-city-earns-at-least-3000-from-scrap-metal-recycling/",
+    "source_title": "#19 - Will Gulf Breeze earn at least $3,000 from scrap metal recycling",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#18 - Will Gulf Breeze cut water loss from leaks by at least 30 gallons per minute in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38966/18-cut-water-loss-from-leaks-by-at-least-30-gallons-per-minute/",
+    "source_title": "#18 - Will Gulf Breeze cut water loss from leaks by at least 30 gallons per minute in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#17 - Will the new natural gas regulator station on Hoffman Drive be completed by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38965/17-will-the-new-natural-gas-regulator-station-on-hoffman-drive-be-completed/",
+    "source_title": "#17 - Will the new natural gas regulator station on Hoffman Drive be completed by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#16 - Will more than 230 new natural gas connections be installed in Gulf Breeze during 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38964/16-more-than-230-new-natural-gas-connections/",
+    "source_title": "#16 - Will more than 230 new natural gas connections be installed in Gulf Breeze during 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#15 - Will the City greenlight at least 75% of its 2025 street repaving plans by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38963/15-will-the-city-greenlight-at-least-75-of-its-2025-street-repaving-plans/",
+    "source_title": "#15 - Will the City greenlight at least 75% of its 2025 street repaving plans by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#14 - Will the City resurface at least 3 miles of roads as part of its 15-year paving plan in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38962/14-resurfaces-at-least-3-miles-of-roads-as-part-of-its-15-year-paving-plan/",
+    "source_title": "#14 - Will the City resurface at least 3 miles of roads as part of its 15-year paving plan in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#13 - Will the City receive a $250,000+ grant for stormwater or shoreline protection in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38961/13-the-city-receives-a-250000-grant-for-stormwater-or-shoreline-protection/",
+    "source_title": "#13 - Will the City receive a $250,000+ grant for stormwater or shoreline protection in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#12 - Will the City secure funding in 2025 to design the future Poinciana septic-to-sewer project?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38960/12-city-secures-funding-to-design-poinciana-septic-to-sewer-project/",
+    "source_title": "#12 - Will the City secure funding in 2025 to design the future Poinciana septic-to-sewer project?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#11 - Will the Hoffman Bayou septic-to-sewer project reach at least 50% completion by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38959/11-hoffman-bayou-septic-to-sewer-project-reaches-at-least-50-completion/",
+    "source_title": "#11 - Will the Hoffman Bayou septic-to-sewer project reach at least 50% completion by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#10 - Will the Eufaula septic-to-sewer project be completed by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38958/10-eufaula-septic-to-sewer-project-completed/",
+    "source_title": "#10 - Will the Eufaula septic-to-sewer project be completed by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#9 - Will the Bay Cliffs septic-to-sewer project be completed by the end of 2026?",
+    "predicted_attribute": {
+      "date": "2027-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38957/9-bay-cliffs-septic-to-sewer-project-completed/",
+    "source_title": "#9 - Will the Bay Cliffs septic-to-sewer project be completed by the end of 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#8 - Will the city contract at least half of its old clay sewer pipes for relining by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38956/8-contract-at-least-half-of-old-clay-sewer-pipes-for-relining/",
+    "source_title": "#8 - Will the city contract at least half of its old clay sewer pipes for relining by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#7 - Will the Montrose and Florida Avenue septic-to-sewer project finish by the end of 2026?",
+    "predicted_attribute": {
+      "date": "2027-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38955/7-will-the-montrose-and-florida-avenue-septic-to-sewer-project-finish-by-the-end-of-2026/",
+    "source_title": "#7 - Will the Montrose and Florida Avenue septic-to-sewer project finish by the end of 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#6 - Will at least 100 homes switch from septic to sewer in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38954/6-will-at-least-100-homes-switch-from-septic-to-sewer-in-2025/",
+    "source_title": "#6 - Will at least 100 homes switch from septic to sewer in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#5 - Will the Baybridge water and sewer replacement project be substantially complete by November 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-11-01T17:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38952/5-baybridge-water-and-sewer-replacement-project-is-substantially-complete/",
+    "source_title": "#5 - Will the Baybridge water and sewer replacement project be substantially complete by November 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#4 - Will the Tiger Point Wastewater Treatment Facility expansion stay within its $64 million budget through the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38951/4-will-the-tiger-point-wastewater-treatment-facility-expansion-stay-in-budget/",
+    "source_title": "#4 - Will the Tiger Point Wastewater Treatment Facility expansion stay within its $64 million budget through the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#3 - Will the Tiger Point Wastewater Treatment Facility expansion be finished before February 2027?",
+    "predicted_attribute": {
+      "date": "2027-02-02T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38950/3-will-the-tiger-point-wastewater-treatment-facility-expansion-be-finished/",
+    "source_title": "#3 - Will the Tiger Point Wastewater Treatment Facility expansion be finished before February 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#2 - Will storm-hardening upgrades shorten power outages by at least 20% compared to 2023?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38949/2-storm-hardening-upgrades-shorten-power-outages-by-more-than-20/",
+    "source_title": "#2 - Will storm-hardening upgrades shorten power outages by at least 20% compared to 2023?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "#1 - Will construction start in 2025 on Phase II of the project to move neighborhood power lines underground?",
+    "predicted_attribute": {
+      "date": "2026-01-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-28T18:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38948/1-construction-starts-on-phase-ii-moving-power-lines-underground/",
+    "source_title": "#1 - Will construction start in 2025 on Phase II of the project to move neighborhood power lines underground?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will over 2/3 of EU member states recognize Palestinian statehood before July 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-31T22:00:20Z",
+    "source_url": "https://www.metaculus.com/questions/38940/will-over-23-of-the-eu-recognize-palestine-before-july-2026/",
+    "source_title": "Will over 2/3 of EU member states recognize Palestinian statehood before July 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Australia recognize Palestine before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-25T23:53:49Z",
+    "source_url": "https://www.metaculus.com/questions/38939/will-australia-recognize-palestine-before-2026/",
+    "source_title": "Will Australia recognize Palestine before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will conflict between Thailand and Cambodia result in 500 deaths from March 28 to December 31, 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-03T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-25T23:20:28Z",
+    "source_url": "https://www.metaculus.com/questions/38938/will-conflict-bt-thailand-cambodia-result-in-500-deaths-thru-dec-31-2025/",
+    "source_title": "Will conflict between Thailand and Cambodia result in 500 deaths from March 28 to December 31, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the H-1B visa lottery system be replaced with a nonrandom selection process for fiscal year 2027?",
+    "predicted_attribute": {
+      "date": "2026-04-30T11:05:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-06T02:26:02Z",
+    "source_url": "https://www.metaculus.com/questions/38932/will-the-h-1b-lottery-system-be-changed-for-fy2027/",
+    "source_title": "Will the H-1B visa lottery system be replaced with a nonrandom selection process for fiscal year 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Omar Fateh be elected mayor of Minneapolis, Minnesota in 2025?",
+    "predicted_attribute": {
+      "date": "2025-11-05T04:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-24T15:28:31Z",
+    "source_url": "https://www.metaculus.com/questions/38922/will-omar-fateh-be-elected-mayor-of-minneapolis-in-2025/",
+    "source_title": "Will Omar Fateh be elected mayor of Minneapolis, Minnesota in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the EU suspend visa liberalisation for Georgia before March 2026?",
+    "predicted_attribute": {
+      "date": "2026-03-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-24T14:46:53Z",
+    "source_url": "https://www.metaculus.com/questions/38921/will-the-eu-suspend-visa-liberalisation-for-georgia-before-march-2026/",
+    "source_title": "Will the EU suspend visa liberalisation for Georgia before March 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will US imports from Brazil in November 2025 exceed those of November 2024?",
+    "predicted_attribute": {
+      "date": "2026-01-15T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-24T10:52:37Z",
+    "source_url": "https://www.metaculus.com/questions/38918/will-us-imports-from-brazil-in-november-2025-exceed-those-of-november-2024/",
+    "source_title": "Will US imports from Brazil in November 2025 exceed those of November 2024?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Barack Obama be arrested before July 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-23T22:07:32Z",
+    "source_url": "https://www.metaculus.com/questions/38917/will-barack-obama-be-arrested-before-july-2026/",
+    "source_title": "Will Barack Obama be arrested before July 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Ghislaine Maxwell give oral testimony on the Epstein Files or Epstein's relationship with Trump in a hearing at the US Congress before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-24T10:50:43Z",
+    "source_url": "https://www.metaculus.com/questions/38916/will-maxwell-testify-on-the-epstein-files-or-trumpin-congress-before-2026/",
+    "source_title": "Will Ghislaine Maxwell give oral testimony on the Epstein Files or Epstein's relationship with Trump in a hearing at the US Congress before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Donald J. Trump vacate the U.S. Presidency before noon Eastern Time on January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-20T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-08-03T00:54:13Z",
+    "source_url": "https://www.metaculus.com/questions/38908/will-trump-complete-his-term-of-office/",
+    "source_title": "Will Donald J. Trump vacate the U.S. Presidency before noon Eastern Time on January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Appellate Body of the World Trade Organization have any new members before 2035?",
+    "predicted_attribute": {
+      "date": "2034-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T11:53:49Z",
+    "source_url": "https://www.metaculus.com/questions/38890/will-the-wto-appellate-body-have-any-new-members-before-2035/",
+    "source_title": "Will the Appellate Body of the World Trade Organization have any new members before 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the next CEO of X/Twitter last until 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-16T01:10:28Z",
+    "source_url": "https://www.metaculus.com/questions/38886/will-the-next-ceo-of-xtwitter-last-until-2027/",
+    "source_title": "Will the next CEO of X/Twitter last until 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will resident doctors in England receive a further pay increase before 2026?",
+    "predicted_attribute": {
+      "date": "2025-12-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T13:53:08Z",
+    "source_url": "https://www.metaculus.com/questions/38884/will-resident-doctors-in-england-receive-a-further-pay-increase-before-2026/",
+    "source_title": "Will resident doctors in England receive a further pay increase before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Defense Production Act be re-authorized before October 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-02T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T12:14:31Z",
+    "source_url": "https://www.metaculus.com/questions/38877/dpa-re-authorization-before-oct-25/",
+    "source_title": "Will the Defense Production Act be re-authorized before October 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a company with 1 employee achieve a $1 billion valuation before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:31:49Z",
+    "source_url": "https://www.metaculus.com/questions/38873/will-a-company-with-1-employee-achieve-a-1-billion-valuation-before-2030/",
+    "source_title": "Will a company with 1 employee achieve a $1 billion valuation before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the federal US government provide any financial incentives specifically for increasing adoption of AI by private companies before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:32:58Z",
+    "source_url": "https://www.metaculus.com/questions/38868/any-us-gov-financial-incentives-for-company-ai-adoption-before-2030/",
+    "source_title": "Will the federal US government provide any financial incentives specifically for increasing adoption of AI by private companies before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will OpenAI surpass 15 million business users before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:32:57Z",
+    "source_url": "https://www.metaculus.com/questions/38867/will-openai-surpass-15-million-business-users-before-2030/",
+    "source_title": "Will OpenAI surpass 15 million business users before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will global corporate spending on adoption of AI applications, infrastructure, and services reach or exceed $700 billion USD during 2029?",
+    "predicted_attribute": {
+      "date": "2030-01-15T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:29:49Z",
+    "source_url": "https://www.metaculus.com/questions/38852/will-global-corp-spending-on-ai-be-700b-during-the-calendar-year-2029/",
+    "source_title": "Will global corporate spending on adoption of AI applications, infrastructure, and services reach or exceed $700 billion USD during 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Rachel Reeves remain UK Chancellor of the Exchequer until December, 2025?",
+    "predicted_attribute": {
+      "date": "2025-12-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-10T01:32:16Z",
+    "source_url": "https://www.metaculus.com/questions/38836/rachel-reeves-remains-uk-chancellor-until-dec-2025/",
+    "source_title": "Will Rachel Reeves remain UK Chancellor of the Exchequer until December, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Russia attack a European NATO member before 2035?",
+    "predicted_attribute": {
+      "date": "2035-01-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-09T00:20:27Z",
+    "source_url": "https://www.metaculus.com/questions/38825/will-russia-attack-a-european-nato-member-before-2035/",
+    "source_title": "Will Russia attack a European NATO member before 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be an FEC Form 1 filed for Elon Musk's Political Party before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-07T05:46:15Z",
+    "source_url": "https://www.metaculus.com/questions/38822/will-there-be-an-fec-form-1-filed-for-elon-musks-party-before-2026/",
+    "source_title": "Will there be an FEC Form 1 filed for Elon Musk's Political Party before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will An American State Ban Factory Farming by 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-08T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-04T00:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38807/state-bans-factory-farming-by-2030/",
+    "source_title": "Will An American State Ban Factory Farming by 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will employment in US knowledge-intensive sectors (NAICS 52 and 54) decline by more than 1% in any single month before 2030?",
+    "predicted_attribute": {
+      "date": "2030-02-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T12:50:33Z",
+    "source_url": "https://www.metaculus.com/questions/38797/employment-decline-in-naics-5254-1-in-any-month-2025-2029/",
+    "source_title": "Will employment in US knowledge-intensive sectors (NAICS 52 and 54) decline by more than 1% in any single month before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will OpenAI release an open-source model that ranks in the top 35 of the Chatbot Arena leaderboard before October 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-15T03:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T11:20:52Z",
+    "source_url": "https://www.metaculus.com/questions/38796/will-openai-release-a-powerful-open-source-ai-model-before-october-2025/",
+    "source_title": "Will OpenAI release an open-source model that ranks in the top 35 of the Chatbot Arena leaderboard before October 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US government file a denaturalization lawsuit against Elon Musk before July 1, 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-01T17:02:00Z",
+    "source_url": "https://www.metaculus.com/questions/38783/will-donald-trump-attempt-to-deport-elon-musk-before-july-1-2026/",
+    "source_title": "Will the US government file a denaturalization lawsuit against Elon Musk before July 1, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Iranian government lose power before 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-16T20:56:24Z",
+    "source_url": "https://www.metaculus.com/questions/38770/will-the-iranian-government-lose-power-before-2027/",
+    "source_title": "Will the Iranian government lose power before 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Strait of Hormuz be closed before 2026?",
+    "predicted_attribute": {
+      "date": "2025-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-16T23:28:09Z",
+    "source_url": "https://www.metaculus.com/questions/38769/strait-of-hormuz-closed-2025/",
+    "source_title": "Will the Strait of Hormuz be closed before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the United States conduct a ground invasion of Iran before 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-16T23:23:52Z",
+    "source_url": "https://www.metaculus.com/questions/38768/will-the-united-states-conduct-a-ground-invasion-of-iran-before-2027/",
+    "source_title": "Will the United States conduct a ground invasion of Iran before 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the One Big Beautiful Bill Act contain a 5+ year AI moratorium provision and be signed into law before July 2026?",
+    "predicted_attribute": {
+      "date": "2026-06-30T22:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-29T11:16:51Z",
+    "source_url": "https://www.metaculus.com/questions/38766/ai-moratorium-bbb/",
+    "source_title": "Will the One Big Beautiful Bill Act contain a 5+ year AI moratorium provision and be signed into law before July 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the UK economy grow by at least 2% in any year of the 59th parliamentary term?",
+    "predicted_attribute": {
+      "date": "2030-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T23:33:13Z",
+    "source_url": "https://www.metaculus.com/questions/38731/uk-economy-grow-by-at-least-2-in-any-year-of-the-59th-parliament/",
+    "source_title": "Will the UK economy grow by at least 2% in any year of the 59th parliamentary term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Labour reduce small boat crossings in the English Channel by at least 50% during the 59th parliament term?",
+    "predicted_attribute": {
+      "date": "2030-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-17T13:44:30Z",
+    "source_url": "https://www.metaculus.com/questions/38730/will-small-boat-crossings-drop-by-at-least-half-during-the-59th-parliament-term/",
+    "source_title": "Will Labour reduce small boat crossings in the English Channel by at least 50% during the 59th parliament term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any new country attack Israel or Iran between June and December 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T10:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-01T01:35:05Z",
+    "source_url": "https://www.metaculus.com/questions/38712/will-any-new-country-attack-israel-or-iran-between-in-jun-dec-2025/",
+    "source_title": "Will any new country attack Israel or Iran between June and December 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Ali Khamenei cease to be supreme leader of Iran in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-21T00:31:04Z",
+    "source_url": "https://www.metaculus.com/questions/38671/will-ali-khamenei-cease-to-be-supreme-leader-of-iran-in-2025/",
+    "source_title": "Will Ali Khamenei cease to be supreme leader of Iran in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Zohran Mamdani be elected Mayor of New York City in 2025?",
+    "predicted_attribute": {
+      "date": "2025-11-05T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-20T20:22:35Z",
+    "source_url": "https://www.metaculus.com/questions/38665/will-zohran-mamdani-be-elected-mayor-of-new-york-city-in-2025/",
+    "source_title": "Will Zohran Mamdani be elected Mayor of New York City in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will The USDA Release A Gene Drive To Deal With An Agricultural Pest Before Jan 1, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-08T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-19T02:03:16Z",
+    "source_url": "https://www.metaculus.com/questions/38659/usda-releases-gene-drive-by-2029/",
+    "source_title": "Will The USDA Release A Gene Drive To Deal With An Agricultural Pest Before Jan 1, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Andrew Cuomo win the New York City Mayor's race?",
+    "predicted_attribute": {
+      "date": "2025-11-05T15:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-17T14:30:00Z",
+    "source_url": "https://www.metaculus.com/questions/38651/cuomo-to-win/",
+    "source_title": "Will Andrew Cuomo win the New York City Mayor's race?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Colorado Rockies lose 122 or more games in the 2025 MLB season?",
+    "predicted_attribute": {
+      "date": "2025-09-29T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-17T13:06:00Z",
+    "source_url": "https://www.metaculus.com/questions/38645/will-the-colorado-rockies-lose-122-or-more-games-in-the-2025-mlb-season/",
+    "source_title": "Will the Colorado Rockies lose 122 or more games in the 2025 MLB season?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the United States government have formal veto power on the deployment of frontier AI before 2028?",
+    "predicted_attribute": {
+      "date": "2027-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-10T21:51:57Z",
+    "source_url": "https://www.metaculus.com/questions/38597/us-gov-veto-on-frontier-ai-deployment-by-2028/",
+    "source_title": "Will the United States government have formal veto power on the deployment of frontier AI before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US government take control of any US AI company or project before 2029?",
+    "predicted_attribute": {
+      "date": "2028-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-10T22:14:51Z",
+    "source_url": "https://www.metaculus.com/questions/38596/us-government-control-of-any-us-ai-company-or-project-before-2029/",
+    "source_title": "Will the US government take control of any US AI company or project before 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will South Korean President Lee Jae-myung complete his full term?",
+    "predicted_attribute": {
+      "date": "2031-01-01T04:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-11T21:56:34Z",
+    "source_url": "https://www.metaculus.com/questions/38428/will-lee-jae-myung-complete-his-term/",
+    "source_title": "Will South Korean President Lee Jae-myung complete his full term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US and China reach a formal agreement to limit frontier AI training or deployment before 2029?",
+    "predicted_attribute": {
+      "date": "2028-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-10T21:51:35Z",
+    "source_url": "https://www.metaculus.com/questions/38418/us-and-china-reach-an-agreement-to-limit-frontier-ai-development-before-2029/",
+    "source_title": "Will the US and China reach a formal agreement to limit frontier AI training or deployment before 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US government mandate security clearance from the employees that lead the research and development of the top models at OpenAI, Deepmind, or Anthropic before 2028?",
+    "predicted_attribute": {
+      "date": "2027-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-10T21:51:55Z",
+    "source_url": "https://www.metaculus.com/questions/38417/us-government-clearance-for-rd-leads-at-openai-deepmind-or-anthropic-by-2027/",
+    "source_title": "Will the US government mandate security clearance from the employees that lead the research and development of the top models at OpenAI, Deepmind, or Anthropic before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will OpenAI, DeepMind, or Anthropic have revenue of at least $100B in 2027?",
+    "predicted_attribute": {
+      "date": "2028-01-03T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-07T11:30:00Z",
+    "source_url": "https://www.metaculus.com/questions/38405/will-openai-deepmind-or-anthropic-have-revenue-of-at-least-100b-in-2027/",
+    "source_title": "Will OpenAI, DeepMind, or Anthropic have revenue of at least $100B in 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a paper with an AI as an author be published at NeurIPS, ICML, or ICLR before 2028?",
+    "predicted_attribute": {
+      "date": "2028-01-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-10T21:51:40Z",
+    "source_url": "https://www.metaculus.com/questions/38403/ai-authorered-paper-by-2028/",
+    "source_title": "Will a paper with an AI as an author be published at NeurIPS, ICML, or ICLR before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Yellowstone's supervolcano erupt before 2100?",
+    "predicted_attribute": {
+      "date": "2100-01-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-11T22:52:49Z",
+    "source_url": "https://www.metaculus.com/questions/38399/yellowstones-supervolcano-eruption-before-2100/",
+    "source_title": "Will the Yellowstone's supervolcano erupt before 2100?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the DOJ officially remove the requirement for U.S. attorneys to consult with the Public Integrity Section before prosecuting lawmakers before November 4, 2026?",
+    "predicted_attribute": {
+      "date": "2026-11-05T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-30T23:10:49Z",
+    "source_url": "https://www.metaculus.com/questions/38209/will-the-doj-officially-remove-the-requirement-for-us-attorneys-to-consult-with-the-public-integrity-section-before-prosecuting-lawmakers-before-november-4-2026/",
+    "source_title": "Will the DOJ officially remove the requirement for U.S. attorneys to consult with the Public Integrity Section before prosecuting lawmakers before November 4, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Trump administration announce a suspension of habeas corpus before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-30T23:10:47Z",
+    "source_url": "https://www.metaculus.com/questions/38195/will-the-trump-administration-announce-a-suspension-of-habeas-corpus-before-january-20-2029/",
+    "source_title": "Will the Trump administration announce a suspension of habeas corpus before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a US federal court hold any part of the executive branch in contempt for not obeying a Supreme Court ruling, before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-30T23:10:29Z",
+    "source_url": "https://www.metaculus.com/questions/38192/executive-branch-in-contempt-for-not-obeying-the-supreme-court-by-jan-20-2029/",
+    "source_title": "Will a US federal court hold any part of the executive branch in contempt for not obeying a Supreme Court ruling, before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a federal law, regulation, or executive order mandating safety checks for AI models be enacted, issued, or adopted in the United States before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-30T23:10:45Z",
+    "source_url": "https://www.metaculus.com/questions/38190/ai-safety-checks-mandated-before-jan-20-2029/",
+    "source_title": "Will a federal law, regulation, or executive order mandating safety checks for AI models be enacted, issued, or adopted in the United States before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US Senate vote on a rescission proposal from President Trump before October 1, 2025?",
+    "predicted_attribute": {
+      "date": "2025-10-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-28T20:10:46Z",
+    "source_url": "https://www.metaculus.com/questions/38177/will-the-us-senate-vote-on-a-rescission-proposal-from-potus-by-october-1-2025/",
+    "source_title": "Will the US Senate vote on a rescission proposal from President Trump before October 1, 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a second US city ban factory farming within its boundaries by the end of 2025?",
+    "predicted_attribute": {
+      "date": "2026-02-01T05:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-05T07:18:00Z",
+    "source_url": "https://www.metaculus.com/questions/38171/another-us-city-bans-factory-farms-by-end-of-2025/",
+    "source_title": "Will a second US city ban factory farming within its boundaries by the end of 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will presidential impoundment authority be expanded by the Supreme Court or by law before November 3, 2026?",
+    "predicted_attribute": {
+      "date": "2026-11-03T14:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-30T23:10:27Z",
+    "source_url": "https://www.metaculus.com/questions/38166/presidential-impoundment-authority-expanded-before-november-3-2026/",
+    "source_title": "Will presidential impoundment authority be expanded by the Supreme Court or by law before November 3, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US start the process of building a nuclear-powered data center on a military base before 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-02T15:47:34Z",
+    "source_url": "https://www.metaculus.com/questions/38164/us-start-building-a-nuclear-powered-data-center-on-a-military-base-before-2029/",
+    "source_title": "Will the US start the process of building a nuclear-powered data center on a military base before 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be a US government shutdown before the 2028 presidential election?",
+    "predicted_attribute": {
+      "date": "2028-11-08T01:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2024-01-01T07:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/38142/us-government-shutdown-before-2028-election/",
+    "source_title": "Will there be a US government shutdown before the 2028 presidential election?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will 20 million Americans be laid off from private sector jobs in any quarter before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-20T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:31:01Z",
+    "source_url": "https://www.metaculus.com/questions/37919/will-20-million-americans-be-laid-off-in-any-quarter-before-2030/",
+    "source_title": "Will 20 million Americans be laid off from private sector jobs in any quarter before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will legislation pass before 2029 that reduces the federal long-term capital gains tax rate for the highest income bracket?",
+    "predicted_attribute": {
+      "date": "2029-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-06-30T13:29:44Z",
+    "source_url": "https://www.metaculus.com/questions/37905/legislation-before-29-reduces-long-term-capital-gains-rate-for-highest-bracket/",
+    "source_title": "Will legislation pass before 2029 that reduces the federal long-term capital gains tax rate for the highest income bracket?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the unemployment rate for recent college graduates in the United States rise to 20% or more for three months before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-22T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:31:01Z",
+    "source_url": "https://www.metaculus.com/questions/37869/will-unemployment-for-recent-college-graduates-remain-at-20-before-2030/",
+    "source_title": "Will the unemployment rate for recent college graduates in the United States rise to 20% or more for three months before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any regulatory body ban the deployment of AI agents within an OECD country before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-07-14T15:31:00Z",
+    "source_url": "https://www.metaculus.com/questions/37867/will-there-be-a-ban-on-deployment-of-ai-agents-within-an-oecd-country-by-2030/",
+    "source_title": "Will any regulatory body ban the deployment of AI agents within an OECD country before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the UK join or create a youth mobility scheme with the EU before 2030?",
+    "predicted_attribute": {
+      "date": "2029-12-31T22:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-18T00:26:22Z",
+    "source_url": "https://www.metaculus.com/questions/37738/youth-mobility-scheme-before-2030/",
+    "source_title": "Will the UK join or create a youth mobility scheme with the EU before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a federal voter ID bill be signed by Trump before Jan. 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-18T00:30:54Z",
+    "source_url": "https://www.metaculus.com/questions/37737/id-bill-signed-by-2029/",
+    "source_title": "Will a federal voter ID bill be signed by Trump before Jan. 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be at least 1,000 deaths due to direct conflict between India and Pakistan before 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T14:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-20T18:40:49Z",
+    "source_url": "https://www.metaculus.com/questions/37700/war-between-india-and-pakistan-before-2027/",
+    "source_title": "Will there be at least 1,000 deaths due to direct conflict between India and Pakistan before 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US import more shrimp in 2025 than 2024?",
+    "predicted_attribute": {
+      "date": "2026-01-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-10T20:47:31Z",
+    "source_url": "https://www.metaculus.com/questions/37690/2025-us-shrimp-imports-2024/",
+    "source_title": "Will the US import more shrimp in 2025 than 2024?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the National Party win more seats than the Liberal Party in an election for the Australian House of Representatives before 2035?",
+    "predicted_attribute": {
+      "date": "2035-01-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-16T00:10:56Z",
+    "source_url": "https://www.metaculus.com/questions/37689/nationals-win-more-than-liberals-in-election-before-2035/",
+    "source_title": "Will the National Party win more seats than the Liberal Party in an election for the Australian House of Representatives before 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Ghana sign into law \"The Proper Human Sexual Rights and Ghanaian Family Values\" bill before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-28T11:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/37687/ghana-anti-lgbtq-bill-signed-into-law-before-2026/",
+    "source_title": "Will Ghana sign into law \"The Proper Human Sexual Rights and Ghanaian Family Values\" bill before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be a large-scale power outage in the Continental Europe synchronous grid affecting multiple countries before 2028?",
+    "predicted_attribute": {
+      "date": "2027-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-09T18:31:16Z",
+    "source_url": "https://www.metaculus.com/questions/37550/power-outage-in-continental-europe-grid-affecting-multiple-countries-before-28/",
+    "source_title": "Will there be a large-scale power outage in the Continental Europe synchronous grid affecting multiple countries before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Alcatraz Federal Penitentiary house inmates before 2028?",
+    "predicted_attribute": {
+      "date": "2028-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-07T13:31:55Z",
+    "source_url": "https://www.metaculus.com/questions/37524/alcatraz-house-inmates-before-2028/",
+    "source_title": "Will Alcatraz Federal Penitentiary house inmates before 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the ceasefire between the U.S. and Yemen’s Houthis mediated by Oman be broken before June 2026?",
+    "predicted_attribute": {
+      "date": "2026-06-02T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-07T13:44:03Z",
+    "source_url": "https://www.metaculus.com/questions/37523/us-and-houthis-ceasefire-broken-before-june-2026/",
+    "source_title": "Will the ceasefire between the U.S. and Yemen’s Houthis mediated by Oman be broken before June 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Elon Musk be removed as the Chief Executive Officer of Tesla before 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T18:15:04Z",
+    "source_url": "https://www.metaculus.com/questions/37353/musk-removed-as-ceo-of-tesla-before-2027/",
+    "source_title": "Will Elon Musk be removed as the Chief Executive Officer of Tesla before 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the House of Representatives seat a legislator who was not certified as the winner of their election before July 1, 2027?",
+    "predicted_attribute": {
+      "date": "2027-07-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:52:02Z",
+    "source_url": "https://www.metaculus.com/questions/37349/will-the-house-seat-a-legislator-who-was-not-certified-winner-before-july-2027/",
+    "source_title": "Will the House of Representatives seat a legislator who was not certified as the winner of their election before July 1, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Department of Justice file an indictment against either of the former Trump administration officials, Christopher Krebs or Miles Taylor, before January 1, 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:51:29Z",
+    "source_url": "https://www.metaculus.com/questions/37348/will-doj-indict-christopher-krebs-or-miles-taylor-before-january-1-2026/",
+    "source_title": "Will the Department of Justice file an indictment against either of the former Trump administration officials, Christopher Krebs or Miles Taylor, before January 1, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Trump administration impose significant federal price controls before Jan 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T10:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-06T14:40:54Z",
+    "source_url": "https://www.metaculus.com/questions/37345/will-the-trump-administration-impose-price-controls/",
+    "source_title": "Will the Trump administration impose significant federal price controls before Jan 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will  an attempt be made to fire Jerome Powell before the end of his term?",
+    "predicted_attribute": {
+      "date": "2026-05-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:49:42Z",
+    "source_url": "https://www.metaculus.com/questions/37307/will-an-attempt-be-made-to-fire-jerome-powell-before-the-end-of-his-term/",
+    "source_title": "Will  an attempt be made to fire Jerome Powell before the end of his term?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will any HHS study claim to show evidence of a link between vaccines and autism before January 21, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-21T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-02T19:09:25Z",
+    "source_url": "https://www.metaculus.com/questions/37304/hhs-show-link-between-vaccines-and-autism/",
+    "source_title": "Will any HHS study claim to show evidence of a link between vaccines and autism before January 21, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US government order the New York Stock Exchange (NYSE) or NASDAQ to be closed before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-20T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:48:00Z",
+    "source_url": "https://www.metaculus.com/questions/37303/trump-closes-nyse-or-nasdaq-before-january-20-2029/",
+    "source_title": "Will the US government order the New York Stock Exchange (NYSE) or NASDAQ to be closed before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US Dollar Index (DXY) drop below an average of 88 for any 90-day period before the 2029 presidential inauguration?",
+    "predicted_attribute": {
+      "date": "2029-01-20T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:16:12Z",
+    "source_url": "https://www.metaculus.com/questions/37157/will-dxys-90-day-average-fall-below-88-before-jan-20-2029/",
+    "source_title": "Will the US Dollar Index (DXY) drop below an average of 88 for any 90-day period before the 2029 presidential inauguration?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will George Santos receive a pardon or commutation?",
+    "predicted_attribute": {
+      "date": "2032-12-31T23:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-26T08:39:24Z",
+    "source_url": "https://www.metaculus.com/questions/37152/santos-pardon-or-commutation/",
+    "source_title": "Will George Santos receive a pardon or commutation?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will federal legislation be passed before the 2026 midterm elections offering immunity to banks providing financial services to legal marijuana businesses?",
+    "predicted_attribute": {
+      "date": "2026-11-04T05:01:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T21:10:09Z",
+    "source_url": "https://www.metaculus.com/questions/37137/will-a-marijuana-banking-bill-pass-before-the-2026-midterm-elections/",
+    "source_title": "Will federal legislation be passed before the 2026 midterm elections offering immunity to banks providing financial services to legal marijuana businesses?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the U.S. Treasury Issue BitBonds by December 31, 2028?",
+    "predicted_attribute": {
+      "date": "2029-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-22T20:31:49Z",
+    "source_url": "https://www.metaculus.com/questions/37121/will-the-us-treasury-issue-bitbonds-by-december-31-2028/",
+    "source_title": "Will the U.S. Treasury Issue BitBonds by December 31, 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "If the U.S. Supreme Court grants certiorari in Monsanto Company v. John L. Durnell, will it rule in favor of Monsanto?",
+    "predicted_attribute": {
+      "date": "2026-07-15T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-24T21:05:56Z",
+    "source_url": "https://www.metaculus.com/questions/37117/if-scotus-hears-monsanto-v-durnell-will-it-rule-for-monsanto/",
+    "source_title": "If the U.S. Supreme Court grants certiorari in Monsanto Company v. John L. Durnell, will it rule in favor of Monsanto?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the U.S. Supreme Court grant certiorari in Monsanto Company v. John L. Durnell before January 15, 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-15T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-24T21:04:00Z",
+    "source_url": "https://www.metaculus.com/questions/37115/will-scotus-agree-to-hear-monsanto-v-durnell-before-january-15-2026/",
+    "source_title": "Will the U.S. Supreme Court grant certiorari in Monsanto Company v. John L. Durnell before January 15, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will China and the EU Reach a Trade or Tariff Agreement in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-18T14:27:56Z",
+    "source_url": "https://www.metaculus.com/questions/37099/will-china-and-the-eu-reach-a-trade-or-tariff-agreement-in-2025/",
+    "source_title": "Will China and the EU Reach a Trade or Tariff Agreement in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will one of the top 5 largest hedge funds in the U.S. experience a financial blow up in 2025?",
+    "predicted_attribute": {
+      "date": "2026-04-01T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-15T21:09:22Z",
+    "source_url": "https://www.metaculus.com/questions/36943/top-5-largest-hedge-funds-in-the-us-experience-a-financial-blow-up-in-2025/",
+    "source_title": "Will one of the top 5 largest hedge funds in the U.S. experience a financial blow up in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a prominent Democratic politician seek asylum abroad before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-20T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-20T23:17:06Z",
+    "source_url": "https://www.metaculus.com/questions/36940/will-a-prominent-dem-seek-asylum-before-jan-20-2029/",
+    "source_title": "Will a prominent Democratic politician seek asylum abroad before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the size of the US Supreme Court increase before 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-01T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:42:00Z",
+    "source_url": "https://www.metaculus.com/questions/36887/will-the-size-of-the-us-supreme-court-increase-during-trumps-second-term/",
+    "source_title": "Will the size of the US Supreme Court increase before 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the yield on 10-year U.S. Treasury notes exceed 5% for at least one month in 2025?",
+    "predicted_attribute": {
+      "date": "2026-01-01T04:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-08T15:53:31Z",
+    "source_url": "https://www.metaculus.com/questions/36872/yield-on-10-year-us-treasury-notes-exceed-5-for-at-least-one-month-in-2025/",
+    "source_title": "Will the yield on 10-year U.S. Treasury notes exceed 5% for at least one month in 2025?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the market capitalization for USDT & USDC stablecoins surpass $300 billion USD by June 30, 2026?",
+    "predicted_attribute": {
+      "date": "2026-07-01T03:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-08T15:53:54Z",
+    "source_url": "https://www.metaculus.com/questions/36871/market-cap-for-usdt-usdc-surpass-300-billion-usd-by-june-30-2026/",
+    "source_title": "Will the market capitalization for USDT & USDC stablecoins surpass $300 billion USD by June 30, 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US Constitution be amended to enable a third presidential term by Nov 2028?",
+    "predicted_attribute": {
+      "date": "2028-08-11T11:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-08T15:12:15Z",
+    "source_url": "https://www.metaculus.com/questions/36494/us-constitution-allows-third-term-by-nov-2028/",
+    "source_title": "Will the US Constitution be amended to enable a third presidential term by Nov 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "In 2025, will IRA's Advanced Manufacturing Production Tax Credits (45Χ) start requiring the use of domestic materials or subcomponents?",
+    "predicted_attribute": {
+      "date": "2026-01-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-10T18:28:29Z",
+    "source_url": "https://www.metaculus.com/questions/36490/will-the-iras-amptc-start-requiring-domestic-materials/",
+    "source_title": "In 2025, will IRA's Advanced Manufacturing Production Tax Credits (45Χ) start requiring the use of domestic materials or subcomponents?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "In 2025, will the domestic content requirements become mandatory for obtaining the IRA's Investment Tax Credits (48Ε)?",
+    "predicted_attribute": {
+      "date": "2026-01-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-10T18:27:58Z",
+    "source_url": "https://www.metaculus.com/questions/36488/will-the-iras-domestic-requirements-become-mandatory-for-itc-in-2025/",
+    "source_title": "In 2025, will the domestic content requirements become mandatory for obtaining the IRA's Investment Tax Credits (48Ε)?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "In 2025, will the domestic content requirements become mandatory for obtaining the IRA's Production Tax Credits (45Y)?",
+    "predicted_attribute": {
+      "date": "2026-01-01T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-10T18:27:15Z",
+    "source_url": "https://www.metaculus.com/questions/36487/will-the-iras-domestic-requirements-become-mandatory-for-ptc-in-2025/",
+    "source_title": "In 2025, will the domestic content requirements become mandatory for obtaining the IRA's Production Tax Credits (45Y)?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a wild animal be infected with the New World screwworm in the contiguous US, before 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T13:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-12T02:32:42Z",
+    "source_url": "https://www.metaculus.com/questions/36478/wild-animal-infected-with-new-world-screwworm-in-the-us-before-2027/",
+    "source_title": "Will a wild animal be infected with the New World screwworm in the contiguous US, before 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will minimum staffing standards for Long-Term Care Facilities of 3.48 hours per resident per day be in effect before May 11, 2027?",
+    "predicted_attribute": {
+      "date": "2027-05-11T05:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-10T18:29:37Z",
+    "source_url": "https://www.metaculus.com/questions/36461/will-the-nursing-home-minimum-staffing-final-rule-be-in-effect/",
+    "source_title": "Will minimum staffing standards for Long-Term Care Facilities of 3.48 hours per resident per day be in effect before May 11, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Recep Tayyip Erdoğan remain President of Turkey until the next Turkish presidential election?",
+    "predicted_attribute": {
+      "date": "2028-05-07T04:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-01T14:10:48Z",
+    "source_url": "https://www.metaculus.com/questions/36427/will-erdogan-remain-president-of-turkey-until-the-next-elections/",
+    "source_title": "Will Recep Tayyip Erdoğan remain President of Turkey until the next Turkish presidential election?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Russia's population be less than 140 million before 2035?",
+    "predicted_attribute": {
+      "date": "2034-12-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-06T02:55:15Z",
+    "source_url": "https://www.metaculus.com/questions/36398/russias-population-less-than-140-million-before-2035/",
+    "source_title": "Will Russia's population be less than 140 million before 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a major streaming platform publicly confirm the use of a GNN-based recommendation system before 2026?",
+    "predicted_attribute": {
+      "date": "2026-01-01T09:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-29T19:07:52Z",
+    "source_url": "https://www.metaculus.com/questions/36391/major-platform-gnn-recommender-by-end-of-2025/",
+    "source_title": "Will a major streaming platform publicly confirm the use of a GNN-based recommendation system before 2026?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Economist stop classifying the United States as a democracy before 2030?",
+    "predicted_attribute": {
+      "date": "2029-12-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-29T16:59:23Z",
+    "source_url": "https://www.metaculus.com/questions/36389/us-no-longer-a-democracy-by-2030/",
+    "source_title": "Will the Economist stop classifying the United States as a democracy before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Banksy's identity be revealed to the public before 2031?",
+    "predicted_attribute": {
+      "date": "2030-12-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-08T15:23:45Z",
+    "source_url": "https://www.metaculus.com/questions/36386/banksys-identity-revealed-before-2031/",
+    "source_title": "Will Banksy's identity be revealed to the public before 2031?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the Indian government ban Youtube before July 2030?",
+    "predicted_attribute": {
+      "date": "2030-06-30T18:31:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-29T16:50:37Z",
+    "source_url": "https://www.metaculus.com/questions/36372/will-the-indian-government-ban-youtube-before-july-2030/",
+    "source_title": "Will the Indian government ban Youtube before July 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will gene editing of human embryos for therapeutic purposes be officially approved by any country before 2035?",
+    "predicted_attribute": {
+      "date": "2034-12-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-04-02T18:01:56Z",
+    "source_url": "https://www.metaculus.com/questions/36363/gene-editing-of-human-embryos-approved-by-2035/",
+    "source_title": "Will gene editing of human embryos for therapeutic purposes be officially approved by any country before 2035?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will an iron oxide nanoparticle-based therapy for cancer be approved by the FDA before 2050?",
+    "predicted_attribute": {
+      "date": "2050-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-07T10:51:47Z",
+    "source_url": "https://www.metaculus.com/questions/36358/magnetite-np-for-cancer-treatment-by-2050/",
+    "source_title": "Will an iron oxide nanoparticle-based therapy for cancer be approved by the FDA before 2050?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a federal judge be impeached by Republican Representatives in a partisan vote before January 3, 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-03T12:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T17:02:18Z",
+    "source_url": "https://www.metaculus.com/questions/36348/federal-judge-impeached-by-republicans-before-jan-3-2027/",
+    "source_title": "Will a federal judge be impeached by Republican Representatives in a partisan vote before January 3, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US establish a government program rewarding information leading to deportations before January 3, 2027?",
+    "predicted_attribute": {
+      "date": "2027-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T17:02:15Z",
+    "source_url": "https://www.metaculus.com/questions/36331/will-a-government-program-reward-deportation-tips-before-2027/",
+    "source_title": "Will the US establish a government program rewarding information leading to deportations before January 3, 2027?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a new Federal Open Markets Committee member be appointed before any member's term is over and before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-20T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T17:02:15Z",
+    "source_url": "https://www.metaculus.com/questions/36329/new-fomc-member-is-appointed-before-any-term-is-up-and-before-jan-20-2029/",
+    "source_title": "Will a new Federal Open Markets Committee member be appointed before any member's term is over and before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will a court change the winner of a 2026 election for U.S. House, Senate, or a top statewide office?",
+    "predicted_attribute": {
+      "date": "2028-01-01T16:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-05-01T15:14:00Z",
+    "source_url": "https://www.metaculus.com/questions/36327/will-court-change-winner-of-26-election-for-house-senate-or-statewide-office/",
+    "source_title": "Will a court change the winner of a 2026 election for U.S. House, Senate, or a top statewide office?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the United States recognize Taiwan before January 20, 2029?",
+    "predicted_attribute": {
+      "date": "2029-01-20T17:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T17:02:12Z",
+    "source_url": "https://www.metaculus.com/questions/36294/will-the-us-recognize-taiwan-before-january-20-2029/",
+    "source_title": "Will the United States recognize Taiwan before January 20, 2029?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Lucy Letby's murder convictions be overturned within twenty years of her trial?",
+    "predicted_attribute": {
+      "date": "2043-08-20T00:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T12:00:30Z",
+    "source_url": "https://www.metaculus.com/questions/36290/lucy-letby-exonerated-by-aug-2043/",
+    "source_title": "Will Lucy Letby's murder convictions be overturned within twenty years of her trial?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will the US dollar continuously remain >50% of global foreign currency exchange reserves through Q3 2028?",
+    "predicted_attribute": {
+      "date": "2029-01-01T06:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2025-03-28T17:02:11Z",
+    "source_url": "https://www.metaculus.com/questions/36281/usd-worlds-reserve-currency-through-q3-2028/",
+    "source_title": "Will the US dollar continuously remain >50% of global foreign currency exchange reserves through Q3 2028?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  }
+]

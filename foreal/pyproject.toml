@@ -1,0 +1,32 @@
+[project]
+name = "foreal"
+version = "0.1.0"
+description = "Forecasting pipeline for Metaculus and related data."
+authors = ["pareelamre <pareelamre@gmail.com>"]
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+requests = "*"
+tqdm = "*"
+pydantic = "*"
+python-dateutil = "*"
+beautifulsoup4 = "*"
+newspaper3k = "*"
+pandas = "*"
+numpy = "*"
+rapidfuzz = "*"
+dateparser = "*"
+tenacity = "*"
+pyyaml = "*"
+typer = "*"
+rich = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+ruff = "*"
+black = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

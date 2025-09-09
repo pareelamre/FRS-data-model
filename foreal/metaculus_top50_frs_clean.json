@@ -1,0 +1,142 @@
+[
+  {
+    "predicted_future_event": "When will the first general AI system be devised, tested, and publicly announced?",
+    "predicted_attribute": {
+      "date": "2199-12-24T08:01:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2020-08-23T05:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
+    "source_title": "When will the first general AI system be devised, tested, and publicly announced?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "When will the first weakly general AI system be devised, tested, and publicly announced?",
+    "predicted_attribute": {
+      "date": "2200-01-01T08:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2020-01-18T08:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/3479/date-weakly-general-ai-is-publicly-known/",
+    "source_title": "When will the first weakly general AI system be devised, tested, and publicly announced?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Ragnarök Question Series: If a global catastrophe occurs, will it be due to an artificial intelligence failure-mode?",
+    "predicted_attribute": {
+      "date": "2100-01-31T23:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2018-10-13T07:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/1495/gc-to-be-caused-by-ai-if-it-occurs/",
+    "source_title": "Ragnarök Question Series: If a global catastrophe occurs, will it be due to an artificial intelligence failure-mode?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "After a (weak) AGI is created, how many months will it be before the first superintelligent AI is created?",
+    "predicted_attribute": {
+      "date": "2200-01-01T08:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2021-12-30T23:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/9062/time-from-weak-agi-to-superintelligence/",
+    "source_title": "After a (weak) AGI is created, how many months will it be before the first superintelligent AI is created?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will humans go extinct before 2100?",
+    "predicted_attribute": {
+      "date": "2100-01-02T00:01:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2017-11-12T08:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/578/human-extinction-by-2100/",
+    "source_title": "Will humans go extinct before 2100?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will there be a positive transition to a world with radically smarter-than-human artificial intelligence?",
+    "predicted_attribute": {
+      "date": "2300-01-01T08:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2020-04-23T22:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/4118/agi-transition-beneficial-for-humanity/",
+    "source_title": "Will there be a positive transition to a world with radically smarter-than-human artificial intelligence?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "By 2050, will genetic engineering techniques be available which can raise IQ by 10 points?",
+    "predicted_attribute": {
+      "date": "2060-01-01T18:57:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2022-01-19T21:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/8515/by-2050-genetic-engineering-to-raise-iq/",
+    "source_title": "By 2050, will genetic engineering techniques be available which can raise IQ by 10 points?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Ragnarök Question Series: if an artificial intelligence catastrophe occurs, will it reduce the human population by 95% or more?",
+    "predicted_attribute": {
+      "date": "2101-06-15T22:59:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2019-01-13T23:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/2513/ai-catastrophe-to-cause-near-extinction/",
+    "source_title": "Ragnarök Question Series: if an artificial intelligence catastrophe occurs, will it reduce the human population by 95% or more?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "If China invades Taiwan before 2035, will the US respond with military force?",
+    "predicted_attribute": {
+      "date": "2035-01-01T08:00:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2022-05-29T07:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/11112/us-military-response-to-invasion-of-taiwan/",
+    "source_title": "If China invades Taiwan before 2035, will the US respond with military force?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  },
+  {
+    "predicted_future_event": "Will Iran possess a nuclear weapon before 2030?",
+    "predicted_attribute": {
+      "date": "2030-01-01T17:01:00Z"
+    },
+    "genre": "Forecasting hub",
+    "credibility": "Medium",
+    "modality": "will",
+    "timestamp": "2020-09-20T22:00:00Z",
+    "source_url": "https://www.metaculus.com/questions/5253/iran-obtains-nuclear-weapon-by-2030/",
+    "source_title": "Will Iran possess a nuclear weapon before 2030?",
+    "source_domain": "www.metaculus.com",
+    "source_type": "forecasting_hub"
+  }
+]

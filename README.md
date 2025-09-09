@@ -171,3 +171,21 @@ The complete Task 3 implementation is available in `src/model_evaluation/task_3_
 - **Task 3.4**: Pearson/Spearman correlation analysis
 
 Results demonstrate successful completion of all requirements with comprehensive evaluation framework.
+
+## API keys and secrets
+
+Do not hardcode API keys in source files. Use environment variables instead.
+
+Together AI
+- Variable: TOGETHER_API_KEY
+- Windows cmd.exe: set TOGETHER_API_KEY=your_actual_key_here
+- Windows PowerShell: $env:TOGETHER_API_KEY="your_actual_key_here"
+
+OpenAI
+- Variable: OPENAI_API_KEY
+- Windows cmd.exe: set OPENAI_API_KEY=your_actual_key_here
+- Windows PowerShell: $env:OPENAI_API_KEY="your_actual_key_here"
+
+Notes
+- Some older scripts previously contained hardcoded keys; these have been removed.
+- If a script errors that a key is missing, set the corresponding environment variable and rerun.

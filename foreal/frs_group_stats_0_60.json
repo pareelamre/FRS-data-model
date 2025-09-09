@@ -1,0 +1,7 @@
+﻿{
+    "threshold":  0.6,
+    "total_frs":  91,
+    "groups_ge2":  2,
+    "members_in_ge2":  4,
+    "coverage_pct":  4.4
+}

@@ -1,0 +1,36 @@
+{
+  "tableA": [
+    {
+      "variant": "baseline",
+      "accuracy": 0.3317757009345794,
+      "precision": 0.3317757009345794,
+      "recall": 1.0,
+      "f1": 0.4982456140350877,
+      "TP": 71,
+      "FP": 143,
+      "FN": 0,
+      "TN": 0,
+      "n": 214,
+      "brier": 0.49025700934579436
+    },
+    {
+      "variant": "resolution_alignment",
+      "accuracy": 0.3317757009345794,
+      "precision": 0.3317757009345794,
+      "recall": 1.0,
+      "f1": 0.4982456140350877,
+      "TP": 71,
+      "FP": 143,
+      "FN": 0,
+      "TN": 0,
+      "n": 214,
+      "brier": 0.49025700934579436
+    }
+  ],
+  "tableB": [
+    {
+      "comparison": "resolution_alignment vs baseline",
+      "mcnemar_p": 1.0
+    }
+  ]
+}

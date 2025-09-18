@@ -1,0 +1,170 @@
+[
+  {
+    "index": 5,
+    "question_id": 21493,
+    "question": "Will Oppenheimer win the most Oscar awards?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 23 column 1 (char 2130)"
+  },
+  {
+    "index": 15,
+    "question_id": 21185,
+    "question": "Will the National Assembly of Hungary approve Sweden's NATO accession before March 1, 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 20 column 1 (char 2015)"
+  },
+  {
+    "index": 16,
+    "question_id": 21182,
+    "question": "Will a new or extended state of emergency be declared in Ecuador before April 1, 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 21 column 1 (char 1920)"
+  },
+  {
+    "index": 33,
+    "question_id": 20218,
+    "question": "Will there be a white Christmas in at least 4 of these 9 large European cities in 2023?",
+    "error_type": "Response Error",
+    "error_message": "No JSON found in response"
+  },
+  {
+    "index": 45,
+    "question_id": 19333,
+    "question": "Will Yahya Sinwar cease to act as Hamas Chief in the Gaza Strip before 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 2574)"
+  },
+  {
+    "index": 51,
+    "question_id": 18192,
+    "question": "Will the Israeli High Court uphold the \"reasonableness\" law?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 2120)"
+  },
+  {
+    "index": 64,
+    "question_id": 15651,
+    "question": "Will the total number of people staying in NYC homeless shelters exceed 100,000 for any day of 2023?",
+    "error_type": "API Error",
+    "error_message": "'NoneType' object has no attribute 'find'"
+  },
+  {
+    "index": 66,
+    "question_id": 15106,
+    "question": "Will at least one mink farm worker die from any strain of bird flu in 2023?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 21 column 1 (char 1928)"
+  },
+  {
+    "index": 68,
+    "question_id": 15076,
+    "question": "Will Ukraine be confirmed to have used chemical weapons against Russian forces by January 1, 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 21 column 1 (char 1849)"
+  },
+  {
+    "index": 81,
+    "question_id": 14251,
+    "question": "On January 1, 2024, will Ukraine control the city of Zaporizhzhia?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 1995)"
+  },
+  {
+    "index": 88,
+    "question_id": 14228,
+    "question": "On January 1, 2024, will prediction markets say Ron DeSantis is the most likely Republican nominee for President in 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 23 column 1 (char 2179)"
+  },
+  {
+    "index": 96,
+    "question_id": 13514,
+    "question": "Will Coinbase file for bankruptcy protection before 2024?",
+    "error_type": "Response Error",
+    "error_message": "No JSON found in response"
+  },
+  {
+    "index": 98,
+    "question_id": 13403,
+    "question": "Will a radiological \"dirty bomb\" be detonated in Ukraine or Russia before 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 2200)"
+  },
+  {
+    "index": 106,
+    "question_id": 10735,
+    "question": "Will Ukraine have a security guarantee from another country before 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 20 column 1 (char 2035)"
+  },
+  {
+    "index": 117,
+    "question_id": 9969,
+    "question": "Will China get involved in the Russo-Ukrainian conflict by 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 24 column 1 (char 2281)"
+  },
+  {
+    "index": 118,
+    "question_id": 9783,
+    "question": "Will Peter Daszak be the president of EcoHealth Alliance on January 1, 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 20 column 1 (char 2028)"
+  },
+  {
+    "index": 143,
+    "question_id": 13809,
+    "question": "Will Sadiq Khan win re-election in the 2024 London Mayoral Elections?",
+    "error_type": "API Error",
+    "error_message": "'NoneType' object has no attribute 'find'"
+  },
+  {
+    "index": 153,
+    "question_id": 18548,
+    "question": "Will Ursula von der Leyen be re-appointed as President of the European Commission following the 2024 European elections?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 21 column 1 (char 1979)"
+  },
+  {
+    "index": 175,
+    "question_id": 22403,
+    "question": "Will Israel carry out a deadly attack within Iran before May 1, 2024?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 2191)"
+  },
+  {
+    "index": 176,
+    "question_id": 22415,
+    "question": "Will Donald Trump testify at the hush money trial?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 20 column 1 (char 1734)"
+  },
+  {
+    "index": 178,
+    "question_id": 23018,
+    "question": "Before July 1, 2024, will the International Criminal Court issue arrest warrants for any of the listed Israeli leaders?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 2080)"
+  },
+  {
+    "index": 180,
+    "question_id": 23384,
+    "question": "Will the Pandemic Agreement be approved at the May 2024 World Health Assembly?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 20 column 1 (char 1793)"
+  },
+  {
+    "index": 181,
+    "question_id": 23461,
+    "question": "Drake vs Kendrick Lamar: will either artist release another diss track in May?",
+    "error_type": "API Error",
+    "error_message": "'NoneType' object has no attribute 'find'"
+  },
+  {
+    "index": 194,
+    "question_id": 25874,
+    "question": "Will the time gap between the first and second place finishers in the 2024 Tour de France be more than 3 minutes?",
+    "error_type": "Response Error",
+    "error_message": "JSON decode error: Extra data: line 22 column 1 (char 1966)"
+  }
+]

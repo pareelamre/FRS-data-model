@@ -1,0 +1,32 @@
+[
+    {
+        "question_id": 22050,
+        "question": "Will the cherry blossoms reach full bloom in Tokyo before April 5, 2024?",
+        "resolution_criteria_text": "This question will resolve as **Yes** if, before April 5, 2024, Japan Meteorological Corporation (JMC) reports that cherry blossoms have reached 100% full bloom in Tokyo. Resolution will be determined according to whether JMC's \"Flowering Meter\" shows that Tokyo has reached 100% full bloom in its most recent update (likely on April 4, 2024).",
+        "actual_answer": "yes"
+    },
+    {
+        "question_id": 21972,
+        "question": "Will a non-Disney-nominated board member be elected to Disney's board at the April 3, 2024, shareholder meeting?",
+        "resolution_criteria_text": "This question will resolve as **Yes** if credible sources report that at least one non-Disney -nominated board member has been elected to Disney's board as a result of the April 3, 2024, shareholder vote.",
+        "actual_answer": "no"
+    },
+    {
+        "question_id": 21792,
+        "question": "Will there be a new confrontation between Chinese and Philippine military vessels before April 1, 2024?",
+        "resolution_criteria_text": "This question will resolve as **Yes** if, after March 6, 2024, and before April 1, 2024, credible sources report a new confrontation has occurred between Chinese and Philippine military vessels. A confrontation will be considered to be one where vessels collide or weapons, including water cannons, are used by one side against the other, and will not include aggressive behavior where no physical contact or use of weapons.",
+        "actual_answer": "yes"
+    },
+    {
+        "question_id": 21789,
+        "question": "Will Ariel Henry return to Haiti before March 13, 2024?",
+        "resolution_criteria_text": "This question will resolve as **Yes** if, before March 13, 2024, credible sources report that Ariel Henry has returned to Haiti.",
+        "actual_answer": "no"
+    },
+    {
+        "question_id": 21493,
+        "question": "Will Oppenheimer win the most Oscar awards?",
+        "resolution_criteria_text": "This question resolves to **Yes** if the official page of the 96th Academy Awards indicates that the Oppenheimer film has won more awards than any other film.\n\nIt resolves to **No** if there is a tie or another movie has the most awards.",
+        "actual_answer": "yes"
+    }
+]

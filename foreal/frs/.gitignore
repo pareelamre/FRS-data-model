@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual envs / tooling
+.venv/
+.env
+poetry.lock
+
+# Local caches
+metaculus_cache.sqlite
+*.sqlite
+
+# Data (large / reproducible)
+data/raw/
+data/interim/
+data/processed/
+data/release/
+
+# Reports (regenerable)
+reports/
+
+# OS junk
+.DS_Store
+Thumbs.db

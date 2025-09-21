@@ -1,0 +1,14 @@
+# Optional domain weights for credibility scoring
+# domain:
+#   genre: news|web|social|forecast_platform|report
+#   score: 0.0-1.0
+
+metaculus.com:
+  genre: forecast_platform
+  score: 0.7
+reuters.com:
+  genre: news
+  score: 0.8
+apnews.com:
+  genre: news
+  score: 0.8

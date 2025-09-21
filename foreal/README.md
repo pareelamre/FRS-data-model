@@ -1,64 +1,55 @@
-# foreal
+Metaculus Resolved Binary Questions + News Dataset (2025-01-20 to 2025-09-30)
 
-Forecasting pipeline for Metaculus and related data.
+Overview
+- Collects resolved binary Metaculus questions in the specified window.
+- Augments each question with related Google News RSS articles published at least 5 days before resolve_time to prevent leakage.
+- Scrapes full article text and appends a concise local (non‑LLM) summary as `summary_auto`.
 
-## Features
-- Scraping, enrichment, summarization, forecasting, scoring
-- Modular pipeline
-- CLI via Typer
+Outputs
+- Data folder: `data/`
+- Default outputs:
+  - `data/outputs/metaculus_2025Q1Q3.jsonl`
+  - `data/outputs/metaculus_2025Q1Q3_news.jsonl`
+  - `data/outputs/metaculus_2025Q1Q3_final.jsonl`
 
-## Setup
+Install
+1) Create/activate a Python 3.9+ environment
+2) Install deps: `pip install -r requirements.txt`
 
-```sh
-pip install -e .
-```
+Usage
+- Collect Metaculus:
+  `python -m src.collect_metaculus --start 2025-01-20 --end 2025-09-30 --out data/outputs/metaculus_2025Q1Q3.jsonl`
+  
+  If you already have a local dataset JSON/JSONL (e.g., `C:\Users\paree\Documents\Thesis\foreal\metaculus_after_jan20_2025.json`), you can skip the API and load from file:
+  
+  `python -m src.collect_metaculus --start 2025-01-20 --end 2025-09-30 --from-file "C:\Users\paree\Documents\Thesis\foreal\metaculus_after_jan20_2025.json" --out data/outputs/metaculus_2025Q1Q3.jsonl`
 
-## Usage
+- Augment with news (scrapes full article text):
+  `python -m src.augment_news --in data/outputs/metaculus_2025Q1Q3.jsonl --out data/outputs/metaculus_2025Q1Q3_news.jsonl`
 
-```sh
-python -m foreal --help
-```
+- Summarize news locally (no LLM):
+  `python -m src.summarize_news --in data/outputs/metaculus_2025Q1Q3_news.jsonl --out data/outputs/metaculus_2025Q1Q3_final.jsonl --max-sentences 3 --max-chars 600`
 
-## News Scraper
+- Convert to FRS data model (JSONL):
+  `python -m src.to_frs --in data/outputs/metaculus_2025Q1Q3_final.jsonl --out data/outputs/metaculus_2025Q1Q3_frs.jsonl`
 
-Standalone helper to build a dataset similar to your reference file by pulling Metaculus question details and related articles via GNews, then scraping article text.
+Environment
+- Network access is required for collection and augmentation (RSS + article pages).
 
-```sh
-# Ensure dependencies installed (requests, newspaper3k, python-dotenv optional)
-python new_scraper.py --questions questions.json --out questions_for_predicting.json --max-articles 5
+Design Notes
+- Robust pagination against Metaculus API using `next` links.
+- Automatic retries with exponential backoff and 429/5xx handling.
+- Rate-limit friendly requests (small sleeps between calls).
+- Dedupes near-identical questions via normalized text and similarity threshold.
+- Timestamps normalized to UTC ISO-8601 with `Z` suffix.
+- News via Google News RSS; filters out any article published <5 days before resolve time.
+- Article scraping: fetches article pages; extracts content via Trafilatura → Readability → BeautifulSoup fallback.
+- Summarization: extractive keyword/position-based; no LLM usage.
+- FRS model: maps question/resolve metadata to `predicted_future_event`, `predicted_attribute.date`, source fields, and packs news items under `evidence` with URLs, titles, publish dates, domains, and concise summaries.
 
-# Or pass API key explicitly
-python new_scraper.py --questions questions.json --out questions_for_predicting.json --gnews-key YOUR_KEY
+Config Example
+- See `configs/pipeline.example.yaml` for paths and parameters you can copy/edit.
 
-# Fetch latest Metaculus questions automatically; keep only those with >=3 articles; stop at 666
-python new_scraper.py --metaculus-latest 1500 --target-count 666 --min-articles 3 \
-  --out questions_for_predicting.json --gnews-key YOUR_KEY
-```
-
-`questions.json` format:
-
-```json
-[
-  {"id": 22050, "query": "Will the cherry blossoms reach full bloom in Tokyo?"}
-]
-```
-
-Environment variables:
-- `GNEWS_API_KEY`: API key for GNews (can be loaded from `.env` if `python-dotenv` is installed)
-
-Notes:
-- Output schema matches the reference file with fields like `description_text`, `resolution_criteria_text`, `gnews_query`, and `news_articles[*].summary` plus a `summary_llm` placeholder.
-- The script uses retries/timeouts and a small delay between article scrapes to be polite.
-- Use `--min-articles` to enforce a minimum per-question and `--target-count` to reach a desired dataset size when auto-fetching questions.
-
-## FRS Extraction
-
-Produce a dataset of Future-Referencing Statements (FRS) from scraped articles in the format shown in your example table (predicted event, attributes, genre, credibility, conditions, rationale, modality, timestamp).
-
-```sh
-python frs_extractor.py --input questions_for_predicting.json --out frs_dataset.json --per-article 1 --min-articles 3
-```
-
-Output fields:
-- predicted_future_event, predicted_attribute, genre, credibility, conditions, rationale, modality, timestamp
-- provenance: question_id, question, source_url, source_title
+Tests
+- Run unit tests for date filters and leakage checks:
+  `pytest`

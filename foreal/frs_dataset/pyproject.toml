@@ -1,0 +1,66 @@
+[tool.poetry]
+name = "frs-dataset"
+version = "0.1.0"
+description = "FRS Dataset utilities and CLI"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [
+  { include = "frs_dataset", from = "src" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+click = "^8.1.7"
+pydantic = "^2.8.0"
+jsonschema = "^4.23.0"
+requests = "^2.32.0"
+tenacity = "^9.0.0"
+feedparser = "^6.0.11"
+readability-lxml = "^0.8.1"
+beautifulsoup4 = "^4.13.0"
+lxml = "^5.4.0"
+python-dateutil = "^2.9.0.post0"
+dateparser = "^1.2.2"
+spacy = {version = "^3.7.5", optional = true}
+datasketch = "^1.6.5"
+pyyaml = "^6.0.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+ruff = "^0.6.9"
+mypy = "^1.11.0"
+types-click = "^7.1.8"
+
+[build-system]
+requires = ["poetry-core>=1.7.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "preserve"
+indent-style = "space"
+skip-magic-trailing-comma = false
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unreachable = true
+strict_equality = true
+check_untyped_defs = true
+ignore_missing_imports = true

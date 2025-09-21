@@ -1,0 +1,21 @@
+# Copy to configs/pipeline.yaml and edit paths as needed
+
+start: "2025-01-20"
+end: "2025-09-30"
+
+input_from_file: "C:\\Users\\paree\\Documents\\Thesis\\foreal\\metaculus_after_jan20_2025.json"
+
+outputs:
+  collected: "data/outputs/metaculus_2025Q1Q3.jsonl"
+  news: "data/outputs/metaculus_2025Q1Q3_news.jsonl"
+  final: "data/outputs/metaculus_2025Q1Q3_final.jsonl"
+
+news:
+  min_days_before: 5
+  min_articles: 3
+
+llm:
+  model: "deepseek-r1"
+  base_url: "https://llm.scads.ai/v1"
+  api_key_file: "C:\\Users\\paree\\Documents\\Thesis\\apiKey.txt"
+

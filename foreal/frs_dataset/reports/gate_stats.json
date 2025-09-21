@@ -1,0 +1,10 @@
+{
+  "total": 3641,
+  "kept": 3641,
+  "missing_required": 0,
+  "low_credibility": 0,
+  "no_time": 0,
+  "not_future_vs_doc": 0,
+  "leakage": 0,
+  "kept_negative": 0
+}

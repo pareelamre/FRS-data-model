@@ -1,32 +1,13 @@
 [project]
-name = "foreal"
+name = "metaculus-news-dataset"
 version = "0.1.0"
-description = "Forecasting pipeline for Metaculus and related data."
-authors = ["pareelamre <pareelamre@gmail.com>"]
-requires-python = ">=3.10"
+description = "Build a dataset of resolved binary Metaculus questions and related news articles."
+requires-python = ">=3.9"
 readme = "README.md"
+license = { text = "" }
 
-[tool.poetry.dependencies]
-requests = "*"
-tqdm = "*"
-pydantic = "*"
-python-dateutil = "*"
-beautifulsoup4 = "*"
-newspaper3k = "*"
-pandas = "*"
-numpy = "*"
-rapidfuzz = "*"
-dateparser = "*"
-tenacity = "*"
-pyyaml = "*"
-typer = "*"
-rich = "*"
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
 
-[tool.poetry.group.dev.dependencies]
-pytest = "*"
-ruff = "*"
-black = "*"
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"

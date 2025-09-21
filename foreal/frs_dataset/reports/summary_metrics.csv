@@ -1,0 +1,7 @@
+metric,value
+count_clean,0
+avg_credibility,0.000
+prop_time,0.000
+dup_rate,1.000
+conflict_rate,0.000
+past_future_drop_rate,0.000

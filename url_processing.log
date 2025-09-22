@@ -1,0 +1,34 @@
+2025-09-22 11:37:57,806 - INFO - Starting URL resolution batch processing
+2025-09-22 11:37:57,806 - INFO - Input file: frs/data/processed/frs_resolved_readable.json
+2025-09-22 11:37:57,806 - INFO - Output file: frs_resolved_readable_bulk_processed.json
+2025-09-22 11:37:57,808 - INFO - Batch size: 100
+2025-09-22 11:37:57,808 - INFO - Starting from index: 0
+2025-09-22 11:37:57,808 - INFO - Loading data from frs/data/processed/frs_resolved_readable.json
+2025-09-22 11:37:57,808 - ERROR - Processing failed: [Errno 2] No such file or directory: 'frs/data/processed/frs_resolved_readable.json'
+2025-09-22 11:38:20,091 - INFO - Starting URL resolution batch processing
+2025-09-22 11:38:20,091 - INFO - Input file: C:\Users\paree\Documents\Thesis\foreal\frs\data\processed\frs_resolved_readable.json
+2025-09-22 11:38:20,091 - INFO - Output file: C:\Users\paree\Documents\Thesis\foreal\frs_resolved_readable_bulk_processed.json
+2025-09-22 11:38:20,091 - INFO - Batch size: 100
+2025-09-22 11:38:20,091 - INFO - Starting from index: 0
+2025-09-22 11:38:20,091 - INFO - Loading data from C:\Users\paree\Documents\Thesis\foreal\frs\data\processed\frs_resolved_readable.json
+2025-09-22 11:38:20,135 - INFO - Found 4096 Google News URLs
+2025-09-22 11:38:20,136 - INFO - Processing batch: URLs 1 to 100 of 4096
+2025-09-22 11:38:20,136 - INFO - [1/4096] Processing URL...
+2025-09-22 11:38:20,136 - INFO - ====== WebDriver manager ======
+2025-09-22 11:38:22,154 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 11:38:22,504 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 11:38:22,857 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-22 11:38:24,006 - INFO - Browser started successfully
+2025-09-22 11:38:36,699 - INFO - [2/4096] Processing URL...
+2025-09-22 11:38:49,146 - INFO - [3/4096] Processing URL...
+2025-09-22 11:39:01,538 - INFO - [4/4096] Processing URL...
+2025-09-22 11:39:13,919 - INFO - [5/4096] Processing URL...
+2025-09-22 11:39:26,322 - INFO - [6/4096] Processing URL...
+2025-09-22 11:39:38,716 - INFO - [7/4096] Processing URL...
+2025-09-22 11:39:51,157 - INFO - [8/4096] Processing URL...
+2025-09-22 11:40:03,497 - INFO - [9/4096] Processing URL...
+2025-09-22 11:40:15,942 - INFO - [10/4096] Processing URL...
+2025-09-22 11:40:18,696 - INFO - Processing interrupted by user
+2025-09-22 11:40:18,776 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/66e5cae9454d32dd51be00c45311fae7
+2025-09-22 11:40:22,878 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000015BFCAFC2C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/66e5cae9454d32dd51be00c45311fae7
+2025-09-22 11:40:24,933 - INFO - Browser closed

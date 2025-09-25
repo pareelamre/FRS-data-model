@@ -1,0 +1,702 @@
+2025-09-23 17:11:24,510 - INFO - Starting OXYLABS batch processing: batches 2-81
+2025-09-23 17:11:24,523 - INFO - Found batch 2: frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:11:24,524 - INFO - Found batch 3: frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:11:24,525 - INFO - Found batch 4: frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:11:24,526 - INFO - Found batch 5: frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:11:24,527 - INFO - Found batch 6: frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:11:24,527 - INFO - Found batch 7: frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:11:24,528 - INFO - Found batch 8: frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:11:24,529 - INFO - Found batch 9: frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:11:24,530 - INFO - Found batch 10: frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:11:24,530 - INFO - Found batch 11: frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:11:24,531 - INFO - Found batch 12: frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:11:24,532 - INFO - Found batch 13: frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:11:24,533 - INFO - Found batch 14: frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:11:24,533 - INFO - Found batch 15: frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:11:24,534 - INFO - Found batch 16: frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:11:24,536 - INFO - Found batch 17: frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:11:24,537 - INFO - Found batch 18: frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:11:24,538 - INFO - Found batch 19: frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:11:24,538 - INFO - Found batch 20: frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:11:24,539 - INFO - Found batch 21: frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:11:24,540 - INFO - Found batch 22: frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:11:24,541 - INFO - Found batch 23: frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:11:24,542 - INFO - Found batch 24: frs_OXYLABS_batch_24_20250923_084327.json
+2025-09-23 17:11:24,542 - INFO - Found batch 25: frs_OXYLABS_batch_25_20250923_084441.json
+2025-09-23 17:11:24,543 - INFO - Found batch 26: frs_OXYLABS_batch_26_20250923_084600.json
+2025-09-23 17:11:24,543 - INFO - Found batch 27: frs_OXYLABS_batch_27_20250923_084714.json
+2025-09-23 17:11:24,544 - INFO - Found batch 28: frs_OXYLABS_batch_28_20250923_084828.json
+2025-09-23 17:11:24,545 - INFO - Found batch 29: frs_OXYLABS_batch_29_20250923_084941.json
+2025-09-23 17:11:24,545 - INFO - Found batch 30: frs_OXYLABS_batch_30_20250923_085050.json
+2025-09-23 17:11:24,546 - INFO - Found batch 31: frs_OXYLABS_batch_31_20250923_085149.json
+2025-09-23 17:11:24,547 - INFO - Found batch 32: frs_OXYLABS_batch_32_20250923_085303.json
+2025-09-23 17:11:24,547 - INFO - Found batch 33: frs_OXYLABS_batch_33_20250923_085415.json
+2025-09-23 17:11:24,548 - INFO - Found batch 34: frs_OXYLABS_batch_34_20250923_085528.json
+2025-09-23 17:11:24,548 - INFO - Found batch 35: frs_OXYLABS_batch_35_20250923_085644.json
+2025-09-23 17:11:24,549 - INFO - Found batch 36: frs_OXYLABS_batch_36_20250923_085803.json
+2025-09-23 17:11:24,550 - INFO - Found batch 37: frs_OXYLABS_batch_37_20250923_085915.json
+2025-09-23 17:11:24,550 - INFO - Found batch 38: frs_OXYLABS_batch_38_20250923_090030.json
+2025-09-23 17:11:24,551 - INFO - Found batch 39: frs_OXYLABS_batch_39_20250923_090141.json
+2025-09-23 17:11:24,553 - INFO - Found batch 40: frs_OXYLABS_batch_40_20250923_090249.json
+2025-09-23 17:11:24,554 - INFO - Found batch 41: frs_OXYLABS_batch_41_20250923_090354.json
+2025-09-23 17:11:24,555 - INFO - Found batch 42: frs_OXYLABS_batch_42_20250923_090501.json
+2025-09-23 17:11:24,555 - INFO - Found batch 43: frs_OXYLABS_batch_43_20250923_090619.json
+2025-09-23 17:11:24,556 - INFO - Found batch 44: frs_OXYLABS_batch_44_20250923_090737.json
+2025-09-23 17:11:24,557 - INFO - Found batch 45: frs_OXYLABS_batch_45_20250923_090827.json
+2025-09-23 17:11:24,558 - INFO - Found batch 46: frs_OXYLABS_batch_46_20250923_090921.json
+2025-09-23 17:11:24,558 - INFO - Found batch 47: frs_OXYLABS_batch_47_20250923_091035.json
+2025-09-23 17:11:24,559 - INFO - Found batch 48: frs_OXYLABS_batch_48_20250923_091143.json
+2025-09-23 17:11:24,560 - INFO - Found batch 49: frs_OXYLABS_batch_49_20250923_091257.json
+2025-09-23 17:11:24,560 - INFO - Found batch 50: frs_OXYLABS_batch_50_20250923_091409.json
+2025-09-23 17:11:24,561 - INFO - Found batch 51: frs_OXYLABS_batch_51_20250923_091531.json
+2025-09-23 17:11:24,562 - INFO - Found batch 52: frs_OXYLABS_batch_52_20250923_091649.json
+2025-09-23 17:11:24,563 - INFO - Found batch 53: frs_OXYLABS_batch_53_20250923_091814.json
+2025-09-23 17:11:24,564 - INFO - Found batch 54: frs_OXYLABS_batch_54_20250923_091935.json
+2025-09-23 17:11:24,564 - INFO - Found batch 55: frs_OXYLABS_batch_55_20250923_092052.json
+2025-09-23 17:11:24,565 - INFO - Found batch 56: frs_OXYLABS_batch_56_20250923_092151.json
+2025-09-23 17:11:24,565 - INFO - Found batch 57: frs_OXYLABS_batch_57_20250923_092303.json
+2025-09-23 17:11:24,566 - INFO - Found batch 58: frs_OXYLABS_batch_58_20250923_092417.json
+2025-09-23 17:11:24,567 - INFO - Found batch 59: frs_OXYLABS_batch_59_20250923_092521.json
+2025-09-23 17:11:24,568 - INFO - Found batch 60: frs_OXYLABS_batch_60_20250923_092637.json
+2025-09-23 17:11:24,568 - INFO - Found batch 61: frs_OXYLABS_batch_61_20250923_092750.json
+2025-09-23 17:11:24,570 - INFO - Found batch 62: frs_OXYLABS_batch_62_20250923_092910.json
+2025-09-23 17:11:24,570 - INFO - Found batch 63: frs_OXYLABS_batch_63_20250923_093030.json
+2025-09-23 17:11:24,571 - INFO - Found batch 64: frs_OXYLABS_batch_64_20250923_093136.json
+2025-09-23 17:11:24,572 - INFO - Found batch 65: frs_OXYLABS_batch_65_20250923_093251.json
+2025-09-23 17:11:24,573 - INFO - Found batch 66: frs_OXYLABS_batch_66_20250923_093405.json
+2025-09-23 17:11:24,573 - INFO - Found batch 67: frs_OXYLABS_batch_67_20250923_093518.json
+2025-09-23 17:11:24,574 - INFO - Found batch 68: frs_OXYLABS_batch_68_20250923_093636.json
+2025-09-23 17:11:24,575 - INFO - Found batch 69: frs_OXYLABS_batch_69_20250923_093740.json
+2025-09-23 17:11:24,576 - INFO - Found batch 70: frs_OXYLABS_batch_70_20250923_093850.json
+2025-09-23 17:11:24,577 - INFO - Found batch 71: frs_OXYLABS_batch_71_20250923_094004.json
+2025-09-23 17:11:24,577 - INFO - Found batch 72: frs_OXYLABS_batch_72_20250923_094119.json
+2025-09-23 17:11:24,578 - INFO - Found batch 73: frs_OXYLABS_batch_73_20250923_094236.json
+2025-09-23 17:11:24,579 - INFO - Found batch 74: frs_OXYLABS_batch_74_20250923_094352.json
+2025-09-23 17:11:24,579 - INFO - Found batch 75: frs_OXYLABS_batch_75_20250923_094513.json
+2025-09-23 17:11:24,580 - INFO - Found batch 76: frs_OXYLABS_batch_76_20250923_094619.json
+2025-09-23 17:11:24,581 - INFO - Found batch 77: frs_OXYLABS_batch_77_20250923_094729.json
+2025-09-23 17:11:24,581 - INFO - Found batch 78: frs_OXYLABS_batch_78_20250923_094846.json
+2025-09-23 17:11:24,582 - INFO - Found batch 79: frs_OXYLABS_batch_79_20250923_095005.json
+2025-09-23 17:11:24,583 - INFO - Found batch 80: frs_OXYLABS_batch_80_20250923_095130.json
+2025-09-23 17:11:24,583 - INFO - Found batch 81: frs_OXYLABS_batch_81_20250923_095154.json
+2025-09-23 17:11:24,583 - INFO - Found 80 batch files to process
+2025-09-23 17:11:24,584 - INFO - Processing batch 1/80
+2025-09-23 17:11:24,584 - INFO - Processing batch 2: frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:11:24,595 - INFO - Loaded 7 entries from frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:11:24,595 - INFO - Batch 2: Found 56 evidence URLs to process
+2025-09-23 17:11:25,131 - ERROR - Error processing batch 2: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:25,132 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:27,138 - INFO - Processing batch 2/80
+2025-09-23 17:11:27,139 - INFO - Processing batch 3: frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:11:27,141 - INFO - Loaded 7 entries from frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:11:27,141 - INFO - Batch 3: Found 56 evidence URLs to process
+2025-09-23 17:11:27,142 - ERROR - Error processing batch 3: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:27,142 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:29,144 - INFO - Processing batch 3/80
+2025-09-23 17:11:29,145 - INFO - Processing batch 4: frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:11:29,148 - INFO - Loaded 7 entries from frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:11:29,148 - INFO - Batch 4: Found 47 evidence URLs to process
+2025-09-23 17:11:29,148 - ERROR - Error processing batch 4: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:29,149 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:31,159 - INFO - Processing batch 4/80
+2025-09-23 17:11:31,160 - INFO - Processing batch 5: frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:11:31,164 - INFO - Loaded 7 entries from frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:11:31,164 - INFO - Batch 5: Found 56 evidence URLs to process
+2025-09-23 17:11:31,165 - ERROR - Error processing batch 5: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:31,165 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:33,176 - INFO - Processing batch 5/80
+2025-09-23 17:11:33,177 - INFO - Processing batch 6: frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:11:33,180 - INFO - Loaded 7 entries from frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:11:33,181 - INFO - Batch 6: Found 52 evidence URLs to process
+2025-09-23 17:11:33,181 - ERROR - Error processing batch 6: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:33,182 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:35,192 - INFO - Processing batch 6/80
+2025-09-23 17:11:35,193 - INFO - Processing batch 7: frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:11:35,196 - INFO - Loaded 7 entries from frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:11:35,197 - INFO - Batch 7: Found 56 evidence URLs to process
+2025-09-23 17:11:35,197 - ERROR - Error processing batch 7: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:35,197 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:37,212 - INFO - Processing batch 7/80
+2025-09-23 17:11:37,213 - INFO - Processing batch 8: frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:11:37,215 - INFO - Loaded 7 entries from frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:11:37,215 - INFO - Batch 8: Found 53 evidence URLs to process
+2025-09-23 17:11:37,215 - ERROR - Error processing batch 8: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:37,216 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:39,222 - INFO - Processing batch 8/80
+2025-09-23 17:11:39,223 - INFO - Processing batch 9: frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:11:39,227 - INFO - Loaded 7 entries from frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:11:39,227 - INFO - Batch 9: Found 49 evidence URLs to process
+2025-09-23 17:11:39,227 - ERROR - Error processing batch 9: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:39,228 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:41,237 - INFO - Processing batch 9/80
+2025-09-23 17:11:41,237 - INFO - Processing batch 10: frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:11:41,241 - INFO - Loaded 7 entries from frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:11:41,241 - INFO - Batch 10: Found 56 evidence URLs to process
+2025-09-23 17:11:41,242 - ERROR - Error processing batch 10: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:41,242 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:43,244 - INFO - Processing batch 10/80
+2025-09-23 17:11:43,245 - INFO - Processing batch 11: frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:11:43,247 - INFO - Loaded 7 entries from frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:11:43,247 - INFO - Batch 11: Found 56 evidence URLs to process
+2025-09-23 17:11:43,248 - ERROR - Error processing batch 11: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:43,248 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:45,258 - INFO - Processing batch 11/80
+2025-09-23 17:11:45,258 - INFO - Processing batch 12: frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:11:45,261 - INFO - Loaded 7 entries from frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:11:45,262 - INFO - Batch 12: Found 56 evidence URLs to process
+2025-09-23 17:11:45,262 - ERROR - Error processing batch 12: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:45,263 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:47,275 - INFO - Processing batch 12/80
+2025-09-23 17:11:47,275 - INFO - Processing batch 13: frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:11:47,277 - INFO - Loaded 7 entries from frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:11:47,277 - INFO - Batch 13: Found 51 evidence URLs to process
+2025-09-23 17:11:47,277 - ERROR - Error processing batch 13: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:47,278 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:49,281 - INFO - Processing batch 13/80
+2025-09-23 17:11:49,282 - INFO - Processing batch 14: frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:11:49,286 - INFO - Loaded 7 entries from frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:11:49,286 - INFO - Batch 14: Found 51 evidence URLs to process
+2025-09-23 17:11:49,286 - ERROR - Error processing batch 14: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:49,287 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:51,290 - INFO - Processing batch 14/80
+2025-09-23 17:11:51,291 - INFO - Processing batch 15: frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:11:51,296 - INFO - Loaded 7 entries from frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:11:51,296 - INFO - Batch 15: Found 54 evidence URLs to process
+2025-09-23 17:11:51,296 - ERROR - Error processing batch 15: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:51,297 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:53,307 - INFO - Processing batch 15/80
+2025-09-23 17:11:53,308 - INFO - Processing batch 16: frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:11:53,310 - INFO - Loaded 7 entries from frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:11:53,310 - INFO - Batch 16: Found 46 evidence URLs to process
+2025-09-23 17:11:53,311 - ERROR - Error processing batch 16: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:53,311 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:55,326 - INFO - Processing batch 16/80
+2025-09-23 17:11:55,327 - INFO - Processing batch 17: frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:11:55,329 - INFO - Loaded 7 entries from frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:11:55,329 - INFO - Batch 17: Found 51 evidence URLs to process
+2025-09-23 17:11:55,329 - ERROR - Error processing batch 17: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:55,330 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:57,343 - INFO - Processing batch 17/80
+2025-09-23 17:11:57,344 - INFO - Processing batch 18: frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:11:57,347 - INFO - Loaded 7 entries from frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:11:57,347 - INFO - Batch 18: Found 53 evidence URLs to process
+2025-09-23 17:11:57,348 - ERROR - Error processing batch 18: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:57,348 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:11:59,354 - INFO - Processing batch 18/80
+2025-09-23 17:11:59,355 - INFO - Processing batch 19: frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:11:59,358 - INFO - Loaded 7 entries from frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:11:59,358 - INFO - Batch 19: Found 51 evidence URLs to process
+2025-09-23 17:11:59,359 - ERROR - Error processing batch 19: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:11:59,359 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedResolverExtractor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:01,374 - INFO - Processing batch 19/80
+2025-09-23 17:12:01,375 - INFO - Processing batch 20: frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:12:01,377 - INFO - Loaded 7 entries from frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:12:01,377 - INFO - Batch 20: Found 53 evidence URLs to process
+2025-09-23 17:12:01,378 - ERROR - Error processing batch 20: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:12:01,378 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedProcessor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:03,386 - INFO - Processing batch 20/80
+2025-09-23 17:12:03,386 - INFO - Processing batch 21: frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:12:03,390 - INFO - Loaded 7 entries from frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:12:03,391 - INFO - Batch 21: Found 49 evidence URLs to process
+2025-09-23 17:12:03,391 - ERROR - Error processing batch 21: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:12:03,392 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedProcessor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:05,398 - INFO - Processing batch 21/80
+2025-09-23 17:12:05,399 - INFO - Processing batch 22: frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:12:05,402 - INFO - Loaded 7 entries from frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:12:05,402 - INFO - Batch 22: Found 55 evidence URLs to process
+2025-09-23 17:12:05,402 - ERROR - Error processing batch 22: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:12:05,403 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedProcessor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:07,405 - INFO - Processing batch 22/80
+2025-09-23 17:12:07,405 - INFO - Processing batch 23: frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:12:07,408 - INFO - Loaded 7 entries from frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:12:07,408 - INFO - Batch 23: Found 55 evidence URLs to process
+2025-09-23 17:12:07,409 - ERROR - Error processing batch 23: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:12:07,409 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedProcessor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:09,415 - INFO - Processing batch 23/80
+2025-09-23 17:12:09,416 - INFO - Processing batch 24: frs_OXYLABS_batch_24_20250923_084327.json
+2025-09-23 17:12:09,418 - INFO - Loaded 7 entries from frs_OXYLABS_batch_24_20250923_084327.json
+2025-09-23 17:12:09,418 - INFO - Batch 24: Found 45 evidence URLs to process
+2025-09-23 17:12:09,419 - ERROR - Error processing batch 24: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+2025-09-23 17:12:09,419 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 159, in process_single_batch
+    from frs_integrated_resolver_extractor import IntegratedProcessor
+ImportError: cannot import name 'IntegratedResolverExtractor' from 'frs_integrated_resolver_extractor' (C:\Users\paree\Documents\Thesis\frs_integrated_resolver_extractor.py)
+
+2025-09-23 17:12:33,691 - INFO - Starting OXYLABS batch processing: batches 2-81
+2025-09-23 17:12:33,692 - INFO - Found batch 2: frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:12:33,693 - INFO - Found batch 3: frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:12:33,693 - INFO - Found batch 4: frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:12:33,694 - INFO - Found batch 5: frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:12:33,694 - INFO - Found batch 6: frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:12:33,695 - INFO - Found batch 7: frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:12:33,695 - INFO - Found batch 8: frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:12:33,696 - INFO - Found batch 9: frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:12:33,697 - INFO - Found batch 10: frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:12:33,697 - INFO - Found batch 11: frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:12:33,698 - INFO - Found batch 12: frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:12:33,698 - INFO - Found batch 13: frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:12:33,699 - INFO - Found batch 14: frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:12:33,700 - INFO - Found batch 15: frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:12:33,700 - INFO - Found batch 16: frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:12:33,701 - INFO - Found batch 17: frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:12:33,701 - INFO - Found batch 18: frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:12:33,702 - INFO - Found batch 19: frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:12:33,703 - INFO - Found batch 20: frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:12:33,704 - INFO - Found batch 21: frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:12:33,704 - INFO - Found batch 22: frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:12:33,705 - INFO - Found batch 23: frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:12:33,705 - INFO - Found batch 24: frs_OXYLABS_batch_24_20250923_084327.json
+2025-09-23 17:12:33,706 - INFO - Found batch 25: frs_OXYLABS_batch_25_20250923_084441.json
+2025-09-23 17:12:33,707 - INFO - Found batch 26: frs_OXYLABS_batch_26_20250923_084600.json
+2025-09-23 17:12:33,707 - INFO - Found batch 27: frs_OXYLABS_batch_27_20250923_084714.json
+2025-09-23 17:12:33,708 - INFO - Found batch 28: frs_OXYLABS_batch_28_20250923_084828.json
+2025-09-23 17:12:33,708 - INFO - Found batch 29: frs_OXYLABS_batch_29_20250923_084941.json
+2025-09-23 17:12:33,709 - INFO - Found batch 30: frs_OXYLABS_batch_30_20250923_085050.json
+2025-09-23 17:12:33,710 - INFO - Found batch 31: frs_OXYLABS_batch_31_20250923_085149.json
+2025-09-23 17:12:33,710 - INFO - Found batch 32: frs_OXYLABS_batch_32_20250923_085303.json
+2025-09-23 17:12:33,711 - INFO - Found batch 33: frs_OXYLABS_batch_33_20250923_085415.json
+2025-09-23 17:12:33,711 - INFO - Found batch 34: frs_OXYLABS_batch_34_20250923_085528.json
+2025-09-23 17:12:33,712 - INFO - Found batch 35: frs_OXYLABS_batch_35_20250923_085644.json
+2025-09-23 17:12:33,712 - INFO - Found batch 36: frs_OXYLABS_batch_36_20250923_085803.json
+2025-09-23 17:12:33,713 - INFO - Found batch 37: frs_OXYLABS_batch_37_20250923_085915.json
+2025-09-23 17:12:33,714 - INFO - Found batch 38: frs_OXYLABS_batch_38_20250923_090030.json
+2025-09-23 17:12:33,714 - INFO - Found batch 39: frs_OXYLABS_batch_39_20250923_090141.json
+2025-09-23 17:12:33,715 - INFO - Found batch 40: frs_OXYLABS_batch_40_20250923_090249.json
+2025-09-23 17:12:33,716 - INFO - Found batch 41: frs_OXYLABS_batch_41_20250923_090354.json
+2025-09-23 17:12:33,716 - INFO - Found batch 42: frs_OXYLABS_batch_42_20250923_090501.json
+2025-09-23 17:12:33,717 - INFO - Found batch 43: frs_OXYLABS_batch_43_20250923_090619.json
+2025-09-23 17:12:33,717 - INFO - Found batch 44: frs_OXYLABS_batch_44_20250923_090737.json
+2025-09-23 17:12:33,718 - INFO - Found batch 45: frs_OXYLABS_batch_45_20250923_090827.json
+2025-09-23 17:12:33,718 - INFO - Found batch 46: frs_OXYLABS_batch_46_20250923_090921.json
+2025-09-23 17:12:33,719 - INFO - Found batch 47: frs_OXYLABS_batch_47_20250923_091035.json
+2025-09-23 17:12:33,719 - INFO - Found batch 48: frs_OXYLABS_batch_48_20250923_091143.json
+2025-09-23 17:12:33,720 - INFO - Found batch 49: frs_OXYLABS_batch_49_20250923_091257.json
+2025-09-23 17:12:33,721 - INFO - Found batch 50: frs_OXYLABS_batch_50_20250923_091409.json
+2025-09-23 17:12:33,722 - INFO - Found batch 51: frs_OXYLABS_batch_51_20250923_091531.json
+2025-09-23 17:12:33,723 - INFO - Found batch 52: frs_OXYLABS_batch_52_20250923_091649.json
+2025-09-23 17:12:33,724 - INFO - Found batch 53: frs_OXYLABS_batch_53_20250923_091814.json
+2025-09-23 17:12:33,724 - INFO - Found batch 54: frs_OXYLABS_batch_54_20250923_091935.json
+2025-09-23 17:12:33,725 - INFO - Found batch 55: frs_OXYLABS_batch_55_20250923_092052.json
+2025-09-23 17:12:33,726 - INFO - Found batch 56: frs_OXYLABS_batch_56_20250923_092151.json
+2025-09-23 17:12:33,726 - INFO - Found batch 57: frs_OXYLABS_batch_57_20250923_092303.json
+2025-09-23 17:12:33,727 - INFO - Found batch 58: frs_OXYLABS_batch_58_20250923_092417.json
+2025-09-23 17:12:33,727 - INFO - Found batch 59: frs_OXYLABS_batch_59_20250923_092521.json
+2025-09-23 17:12:33,728 - INFO - Found batch 60: frs_OXYLABS_batch_60_20250923_092637.json
+2025-09-23 17:12:33,728 - INFO - Found batch 61: frs_OXYLABS_batch_61_20250923_092750.json
+2025-09-23 17:12:33,729 - INFO - Found batch 62: frs_OXYLABS_batch_62_20250923_092910.json
+2025-09-23 17:12:33,730 - INFO - Found batch 63: frs_OXYLABS_batch_63_20250923_093030.json
+2025-09-23 17:12:33,731 - INFO - Found batch 64: frs_OXYLABS_batch_64_20250923_093136.json
+2025-09-23 17:12:33,731 - INFO - Found batch 65: frs_OXYLABS_batch_65_20250923_093251.json
+2025-09-23 17:12:33,732 - INFO - Found batch 66: frs_OXYLABS_batch_66_20250923_093405.json
+2025-09-23 17:12:33,733 - INFO - Found batch 67: frs_OXYLABS_batch_67_20250923_093518.json
+2025-09-23 17:12:33,733 - INFO - Found batch 68: frs_OXYLABS_batch_68_20250923_093636.json
+2025-09-23 17:12:33,734 - INFO - Found batch 69: frs_OXYLABS_batch_69_20250923_093740.json
+2025-09-23 17:12:33,734 - INFO - Found batch 70: frs_OXYLABS_batch_70_20250923_093850.json
+2025-09-23 17:12:33,735 - INFO - Found batch 71: frs_OXYLABS_batch_71_20250923_094004.json
+2025-09-23 17:12:33,735 - INFO - Found batch 72: frs_OXYLABS_batch_72_20250923_094119.json
+2025-09-23 17:12:33,736 - INFO - Found batch 73: frs_OXYLABS_batch_73_20250923_094236.json
+2025-09-23 17:12:33,737 - INFO - Found batch 74: frs_OXYLABS_batch_74_20250923_094352.json
+2025-09-23 17:12:33,738 - INFO - Found batch 75: frs_OXYLABS_batch_75_20250923_094513.json
+2025-09-23 17:12:33,739 - INFO - Found batch 76: frs_OXYLABS_batch_76_20250923_094619.json
+2025-09-23 17:12:33,739 - INFO - Found batch 77: frs_OXYLABS_batch_77_20250923_094729.json
+2025-09-23 17:12:33,740 - INFO - Found batch 78: frs_OXYLABS_batch_78_20250923_094846.json
+2025-09-23 17:12:33,741 - INFO - Found batch 79: frs_OXYLABS_batch_79_20250923_095005.json
+2025-09-23 17:12:33,741 - INFO - Found batch 80: frs_OXYLABS_batch_80_20250923_095130.json
+2025-09-23 17:12:33,742 - INFO - Found batch 81: frs_OXYLABS_batch_81_20250923_095154.json
+2025-09-23 17:12:33,742 - INFO - Found 80 batch files to process
+2025-09-23 17:12:33,742 - INFO - Processing batch 1/80
+2025-09-23 17:12:33,742 - INFO - Processing batch 2: frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:12:33,750 - INFO - Loaded 7 entries from frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 17:12:33,751 - INFO - Batch 2: Found 56 evidence URLs to process
+2025-09-23 17:12:34,041 - ERROR - Error processing batch 2: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:34,042 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:36,055 - INFO - Processing batch 2/80
+2025-09-23 17:12:36,055 - INFO - Processing batch 3: frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:12:36,056 - INFO - Loaded 7 entries from frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 17:12:36,056 - INFO - Batch 3: Found 56 evidence URLs to process
+2025-09-23 17:12:36,057 - ERROR - Error processing batch 3: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:36,057 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:38,064 - INFO - Processing batch 3/80
+2025-09-23 17:12:38,065 - INFO - Processing batch 4: frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:12:38,068 - INFO - Loaded 7 entries from frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 17:12:38,068 - INFO - Batch 4: Found 47 evidence URLs to process
+2025-09-23 17:12:38,069 - ERROR - Error processing batch 4: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:38,069 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:40,071 - INFO - Processing batch 4/80
+2025-09-23 17:12:40,071 - INFO - Processing batch 5: frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:12:40,074 - INFO - Loaded 7 entries from frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 17:12:40,074 - INFO - Batch 5: Found 56 evidence URLs to process
+2025-09-23 17:12:40,074 - ERROR - Error processing batch 5: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:40,075 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:42,085 - INFO - Processing batch 5/80
+2025-09-23 17:12:42,086 - INFO - Processing batch 6: frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:12:42,087 - INFO - Loaded 7 entries from frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 17:12:42,088 - INFO - Batch 6: Found 52 evidence URLs to process
+2025-09-23 17:12:42,088 - ERROR - Error processing batch 6: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:42,088 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:44,099 - INFO - Processing batch 6/80
+2025-09-23 17:12:44,100 - INFO - Processing batch 7: frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:12:44,101 - INFO - Loaded 7 entries from frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 17:12:44,102 - INFO - Batch 7: Found 56 evidence URLs to process
+2025-09-23 17:12:44,102 - ERROR - Error processing batch 7: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:44,103 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:46,113 - INFO - Processing batch 7/80
+2025-09-23 17:12:46,113 - INFO - Processing batch 8: frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:12:46,115 - INFO - Loaded 7 entries from frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 17:12:46,115 - INFO - Batch 8: Found 53 evidence URLs to process
+2025-09-23 17:12:46,115 - ERROR - Error processing batch 8: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:46,116 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:48,125 - INFO - Processing batch 8/80
+2025-09-23 17:12:48,125 - INFO - Processing batch 9: frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:12:48,127 - INFO - Loaded 7 entries from frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 17:12:48,128 - INFO - Batch 9: Found 49 evidence URLs to process
+2025-09-23 17:12:48,128 - ERROR - Error processing batch 9: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:48,129 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:50,140 - INFO - Processing batch 9/80
+2025-09-23 17:12:50,140 - INFO - Processing batch 10: frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:12:50,143 - INFO - Loaded 7 entries from frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 17:12:50,143 - INFO - Batch 10: Found 56 evidence URLs to process
+2025-09-23 17:12:50,143 - ERROR - Error processing batch 10: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:50,144 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:52,155 - INFO - Processing batch 10/80
+2025-09-23 17:12:52,156 - INFO - Processing batch 11: frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:12:52,158 - INFO - Loaded 7 entries from frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 17:12:52,158 - INFO - Batch 11: Found 56 evidence URLs to process
+2025-09-23 17:12:52,159 - ERROR - Error processing batch 11: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:52,159 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:54,172 - INFO - Processing batch 11/80
+2025-09-23 17:12:54,173 - INFO - Processing batch 12: frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:12:54,176 - INFO - Loaded 7 entries from frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 17:12:54,177 - INFO - Batch 12: Found 56 evidence URLs to process
+2025-09-23 17:12:54,177 - ERROR - Error processing batch 12: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:54,178 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:56,186 - INFO - Processing batch 12/80
+2025-09-23 17:12:56,186 - INFO - Processing batch 13: frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:12:56,188 - INFO - Loaded 7 entries from frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 17:12:56,188 - INFO - Batch 13: Found 51 evidence URLs to process
+2025-09-23 17:12:56,189 - ERROR - Error processing batch 13: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:56,189 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:12:58,199 - INFO - Processing batch 13/80
+2025-09-23 17:12:58,200 - INFO - Processing batch 14: frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:12:58,201 - INFO - Loaded 7 entries from frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 17:12:58,202 - INFO - Batch 14: Found 51 evidence URLs to process
+2025-09-23 17:12:58,202 - ERROR - Error processing batch 14: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:12:58,203 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:00,212 - INFO - Processing batch 14/80
+2025-09-23 17:13:00,213 - INFO - Processing batch 15: frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:13:00,216 - INFO - Loaded 7 entries from frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 17:13:00,216 - INFO - Batch 15: Found 54 evidence URLs to process
+2025-09-23 17:13:00,217 - ERROR - Error processing batch 15: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:00,217 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:02,218 - INFO - Processing batch 15/80
+2025-09-23 17:13:02,218 - INFO - Processing batch 16: frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:13:02,220 - INFO - Loaded 7 entries from frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 17:13:02,221 - INFO - Batch 16: Found 46 evidence URLs to process
+2025-09-23 17:13:02,221 - ERROR - Error processing batch 16: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:02,222 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:04,234 - INFO - Processing batch 16/80
+2025-09-23 17:13:04,234 - INFO - Processing batch 17: frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:13:04,236 - INFO - Loaded 7 entries from frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 17:13:04,237 - INFO - Batch 17: Found 51 evidence URLs to process
+2025-09-23 17:13:04,237 - ERROR - Error processing batch 17: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:04,237 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:06,241 - INFO - Processing batch 17/80
+2025-09-23 17:13:06,242 - INFO - Processing batch 18: frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:13:06,243 - INFO - Loaded 7 entries from frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 17:13:06,243 - INFO - Batch 18: Found 53 evidence URLs to process
+2025-09-23 17:13:06,243 - ERROR - Error processing batch 18: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:06,244 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:08,253 - INFO - Processing batch 18/80
+2025-09-23 17:13:08,254 - INFO - Processing batch 19: frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:13:08,256 - INFO - Loaded 7 entries from frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 17:13:08,257 - INFO - Batch 19: Found 51 evidence URLs to process
+2025-09-23 17:13:08,257 - ERROR - Error processing batch 19: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:08,258 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:10,264 - INFO - Processing batch 19/80
+2025-09-23 17:13:10,265 - INFO - Processing batch 20: frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:13:10,266 - INFO - Loaded 7 entries from frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 17:13:10,267 - INFO - Batch 20: Found 53 evidence URLs to process
+2025-09-23 17:13:10,267 - ERROR - Error processing batch 20: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:10,268 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:12,273 - INFO - Processing batch 20/80
+2025-09-23 17:13:12,274 - INFO - Processing batch 21: frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:13:12,276 - INFO - Loaded 7 entries from frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 17:13:12,276 - INFO - Batch 21: Found 49 evidence URLs to process
+2025-09-23 17:13:12,276 - ERROR - Error processing batch 21: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:12,277 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:14,290 - INFO - Processing batch 21/80
+2025-09-23 17:13:14,290 - INFO - Processing batch 22: frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:13:14,292 - INFO - Loaded 7 entries from frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 17:13:14,292 - INFO - Batch 22: Found 55 evidence URLs to process
+2025-09-23 17:13:14,292 - ERROR - Error processing batch 22: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:14,293 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+
+2025-09-23 17:13:16,294 - INFO - Processing batch 22/80
+2025-09-23 17:13:16,294 - INFO - Processing batch 23: frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:13:16,296 - INFO - Loaded 7 entries from frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 17:13:16,297 - INFO - Batch 23: Found 55 evidence URLs to process
+2025-09-23 17:13:16,298 - ERROR - Error processing batch 23: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+2025-09-23 17:13:16,299 - ERROR - Traceback (most recent call last):
+  File "C:\Users\paree\Documents\Thesis\process_oxylabs_batches_2_to_81.py", line 167, in process_single_batch
+    processor = IntegratedProcessor(
+        urls=evidence_urls,
+        output_file=str(output_path),
+        save_interval=5  # Save every 5 entries
+    )
+TypeError: IntegratedProcessor.__init__() got an unexpected keyword argument 'urls'
+

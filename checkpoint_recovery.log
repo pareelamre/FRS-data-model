@@ -1,0 +1,23 @@
+2025-09-22 18:01:50,617 - INFO - Starting checkpoint recovery process...
+2025-09-22 18:01:50,620 - INFO - ====== WebDriver manager ======
+2025-09-22 18:01:53,100 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 18:01:53,855 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 18:01:54,264 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-22 18:01:55,873 - INFO - Browser setup completed successfully
+2025-09-22 18:01:55,873 - INFO - Analyzing completed batch files to find checkpoint...
+2025-09-22 18:01:55,961 - INFO - frs_FULL_CONTENT_batch_1_20250922_160440.json: 562 entries
+2025-09-22 18:01:56,051 - INFO - frs_FULL_CONTENT_batch_2_20250922_163054.json: 562 entries
+2025-09-22 18:01:56,133 - INFO - frs_FULL_CONTENT_batch_3_20250922_164523.json: 562 entries
+2025-09-22 18:01:56,213 - INFO - frs_FULL_CONTENT_batch_4_20250922_170215.json: 562 entries
+2025-09-22 18:01:56,295 - INFO - frs_FULL_CONTENT_batch_5_20250922_171552.json: 562 entries
+2025-09-22 18:01:56,373 - INFO - frs_FULL_CONTENT_batch_6_20250922_173744.json: 562 entries
+2025-09-22 18:01:56,484 - INFO - frs_FULL_CONTENT_batch_7_20250922_173907.json: 562 entries
+2025-09-22 18:01:56,579 - INFO - frs_FULL_CONTENT_batch_8_20250922_174030.json: 562 entries
+2025-09-22 18:01:56,654 - INFO - frs_FULL_CONTENT_batch_9_20250922_174152.json: 562 entries
+2025-09-22 18:01:56,655 - INFO - Checkpoint found: 5058 entries completed
+2025-09-22 18:01:56,655 - INFO - Next entry to process: 5059
+2025-09-22 18:01:56,655 - INFO - Next batch number: 10
+2025-09-22 18:01:56,706 - INFO - Loaded 562 total entries from source file
+2025-09-22 18:01:56,706 - INFO - Processing 0 remaining entries starting from entry 5059
+2025-09-22 18:01:56,707 - INFO - Starting with batch 10
+2025-09-22 18:01:56,707 - INFO - Checkpoint recovery completed successfully!

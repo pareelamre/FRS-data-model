@@ -1,0 +1,19 @@
+2025-09-22 18:05:19,730 - INFO - Starting FRS full content extraction...
+2025-09-22 18:05:19,731 - INFO - ====== WebDriver manager ======
+2025-09-22 18:05:22,314 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 18:05:22,819 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-22 18:05:23,205 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-22 18:05:24,790 - INFO - Browser setup completed successfully
+2025-09-22 18:05:24,887 - INFO - Loaded 562 entries from source file
+2025-09-22 18:05:24,889 - INFO - No existing progress found, starting from beginning
+2025-09-22 18:05:24,889 - INFO - Processing 562 entries starting from entry 1
+2025-09-22 18:05:24,890 - INFO - Total entries in dataset: 562
+2025-09-22 18:05:24,890 - INFO - 
+=== Processing Entry 1/562 ===
+2025-09-22 18:05:24,890 - INFO - Processing entry with 8 evidence URLs
+2025-09-22 18:05:24,890 - INFO -   Evidence 1/8: https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2RBOFNlZlZRUFU1ODBLM0hlemxvMFNMOWloalAxN09sLWNwa0tmbTBWT19GRlBJMUljMGh3bGI0YWJxWjE2M2N5NTVET3ZiSXdNVUtaN2dtbVN0TW9jUmJ2UjN1V0FsbjYxNVlWY21pelk3SlU2M0xmcVRsQTR3UFVnZw?oc=5
+2025-09-22 18:05:31,383 - INFO -   Evidence 2/8: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbDZyU29oSWNEMkpobjY1SnE3UnlXUWxfSUNhdDJwZ2FOTG1nb1pHWndrOUVmWGhpUzdWbU1SQWtHUDVJeW5uS0pMWjBaRDVjbm1vWEVWYXA0eExoVlBZZ095UDRiMGR5VzdiVnpnbVl4ajhJaUlvY0FEaDRnVzVRRUhwVW9RVWxRb2ZlSVduQnEwU2k0Q1JUcmhkdTdlSlRsNG5NZmI0NWpBZjdkS3dQWm1lUEJVUEo1VnNPVnBQQmRreVFOYmpXOU1xX2YwYkxkQ2N1dFdMSW00N0Y3dkhGMFRSbVFpWGw2ODNTYU5ERDhnVmlNOXBiVQ?oc=5
+2025-09-22 18:07:02,160 - INFO -   Evidence 3/8: https://news.google.com/rss/articles/CBMid0FVX3lxTE85dmZlenBaZC12N095WFdVakE0enVjS01FRFFhdnhIZ2k5SmU2OTRPN04zbWxCa1hEN3czU18wOVRVRWdyNG41ME9aSE16UWJwTlBPbGc2cEpubU9PTHhrUWFrSlZ1R25QeU80WW1kVXVwamdQZGxz0gF8QVVfeXFMT3RTN1lHY0lscjdOY1hEbkJQSWJjOG1NYVFwSEJvQUJ6UE9QR3RGVng4bWhRZ2piZ0kybnJDU0tJRjZFOThtTDV2TWxFQ3E5VUJtTnlOakExOVBxRUhNZE5xeGllQzBBMFRTeWFYTUMxT0NHd3hBVHU3SUJ3eA?oc=5
+2025-09-22 18:07:14,394 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/79aae4ca4aceb5b756619234232a419d
+2025-09-22 18:07:18,529 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002CE24929F90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/79aae4ca4aceb5b756619234232a419d
+2025-09-22 18:07:22,641 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002CE24F80910>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/79aae4ca4aceb5b756619234232a419d

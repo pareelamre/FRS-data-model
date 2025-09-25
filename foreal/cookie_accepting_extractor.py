@@ -273,10 +273,13 @@ class CookieAcceptingExtractor:
         if result and result.get('content'):
             content = result['content']
             
-            if len(content) > max_length:
+            # Only truncate if max_length is specified
+            if max_length and len(content) > max_length:
                 content = content[:max_length] + "..."
                 result['content'] = content
                 result['truncated'] = True
+            else:
+                result['truncated'] = False
             
             logger.info(f"✓ Success with browser: {result['word_count']} words")
             return result, None
@@ -302,9 +305,10 @@ class CookieAcceptingExtractor:
                     content_parts.append(text)
             
             if content_parts:
-                content = ' '.join(content_parts[:10])
+                content = ' '.join(content_parts)  # Get all content, not just first 10 paragraphs
                 if len(content) > 100:
-                    if len(content) > max_length:
+                    # Only truncate if max_length is specified
+                    if max_length and len(content) > max_length:
                         content = content[:max_length] + "..."
                     
                     return {

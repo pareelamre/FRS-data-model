@@ -1,0 +1,1035 @@
+2025-09-23 16:01:20,941 - INFO - Loaded batch 1 with 7 entries
+2025-09-23 16:01:22,591 - INFO - Google consent pre-warmed successfully
+2025-09-23 16:01:22,592 - INFO - Processing entry 6041efc3-4522-4bc4-9f90-c6d8fb6b9126 (1/7)
+2025-09-23 16:01:22,592 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2RBOFNlZlZRUFU1ODBLM0hlemxvMFNMOWloalAxN09sLWNwa0tmbTBWT19GRlBJMUljMGh3bGI0YWJxWjE2M2N5NTVET3ZiSXdNVUtaN2dtbVN0TW9jUmJ2UjN1V0FsbjYxNVlWY21pelk3SlU2M0xmcVRsQTR3UFVnZw?oc=5
+2025-09-23 16:01:27,330 - INFO - Resolved to: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:27,331 - INFO - Extracting content from: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:27,331 - INFO - ====== WebDriver manager ======
+2025-09-23 16:01:30,138 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:01:30,667 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:01:31,053 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:01:32,553 - INFO - Loading page: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:38,746 - INFO - Processing consent layer 1/5 for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:38,834 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 9 matches, is_consent: True
+2025-09-23 16:01:40,740 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:01:42,758 - INFO - Processing consent layer 2/5 for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:42,851 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 9 matches, is_consent: True
+2025-09-23 16:01:48,890 - INFO - Clicking MANAGE element: 'more sharing options ...' (pattern: \boptions\b)
+2025-09-23 16:01:52,927 - INFO - Clicking SAVE element: 'save article for reading later...' (pattern: \bsave\b)
+2025-09-23 16:01:55,123 - INFO - Processing consent layer 3/5 for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:01:55,132 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:01:55,132 - INFO - No consent page detected at layer 3
+2025-09-23 16:01:55,139 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:01:57,680 - INFO - Successfully extracted 0 characters
+2025-09-23 16:01:57,680 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbDZyU29oSWNEMkpobjY1SnE3UnlXUWxfSUNhdDJwZ2FOTG1nb1pHWndrOUVmWGhpUzdWbU1SQWtHUDVJeW5uS0pMWjBaRDVjbm1vWEVWYXA0eExoVlBZZ095UDRiMGR5VzdiVnpnbVl4ajhJaUlvY0FEaDRnVzVRRUhwVW9RVWxRb2ZlSVduQnEwU2k0Q1JUcmhkdTdlSlRsNG5NZmI0NWpBZjdkS3dQWm1lUEJVUEo1VnNPVnBQQmRreVFOYmpXOU1xX2YwYkxkQ2N1dFdMSW00N0Y3dkhGMFRSbVFpWGw2ODNTYU5ERDhnVmlNOXBiVQ?oc=5
+2025-09-23 16:02:03,192 - ERROR - Failed to process evidence URL https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbDZyU29oSWNEMkpobjY1SnE3UnlXUWxfSUNhdDJwZ2FOTG1nb1pHWndrOUVmWGhpUzdWbU1SQWtHUDVJeW5uS0pMWjBaRDVjbm1vWEVWYXA0eExoVlBZZ095UDRiMGR5VzdiVnpnbVl4ajhJaUlvY0FEaDRnVzVRRUhwVW9RVWxRb2ZlSVduQnEwU2k0Q1JUcmhkdTdlSlRsNG5NZmI0NWpBZjdkS3dQWm1lUEJVUEo1VnNPVnBQQmRreVFOYmpXOU1xX2YwYkxkQ2N1dFdMSW00N0Y3dkhGMFRSbVFpWGw2ODNTYU5ERDhnVmlNOXBiVQ?oc=5: BrowserContext.new_page() got an unexpected keyword argument 'ignore_https_errors'
+2025-09-23 16:02:03,192 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE85dmZlenBaZC12N095WFdVakE0enVjS01FRFFhdnhIZ2k5SmU2OTRPN04zbWxCa1hEN3czU18wOVRVRWdyNG41ME9aSE16UWJwTlBPbGc2cEpubU9PTHhrUWFrSlZ1R25QeU80WW1kVXVwamdQZGxz0gF8QVVfeXFMT3RTN1lHY0lscjdOY1hEbkJQSWJjOG1NYVFwSEJvQUJ6UE9QR3RGVng4bWhRZ2piZ0kybnJDU0tJRjZFOThtTDV2TWxFQ3E5VUJtTnlOakExOVBxRUhNZE5xeGllQzBBMFRTeWFYTUMxT0NHd3hBVHU3SUJ3eA?oc=5
+2025-09-23 16:02:13,339 - INFO - Resolved to: https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:02:13,339 - INFO - Extracting content from: https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:02:13,340 - INFO - ====== WebDriver manager ======
+2025-09-23 16:02:16,090 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:02:16,390 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:02:16,711 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:02:17,879 - INFO - Loading page: https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:02:23,700 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:02:23,906 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 12 matches, is_consent: True
+2025-09-23 16:02:28,605 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:02:30,674 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:02:33,556 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:02:56,224 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:03:08,042 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:03:08,289 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:03:32,884 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:03:43,107 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:03:43,395 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:04:08,392 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:04:18,138 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html
+2025-09-23 16:04:18,406 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:04:41,285 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:04:50,981 - INFO - Consent detection for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:04:50,982 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:04:50,991 - WARNING - Consent handling failed for https://www.cnbc.com/2025/06/05/stock-market-today-live-updates.html, proceeding anyway
+2025-09-23 16:04:54,317 - INFO - Successfully extracted 18731 characters
+2025-09-23 16:04:54,318 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5
+2025-09-23 16:04:59,727 - INFO - Resolved to: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:04:59,727 - INFO - Extracting content from: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:04:59,727 - INFO - ====== WebDriver manager ======
+2025-09-23 16:05:03,202 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:05:03,530 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:05:03,952 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:05:05,235 - INFO - Loading page: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:05:09,109 - INFO - Processing consent layer 1/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:05:09,232 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:05:13,771 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:05:15,822 - INFO - Processing consent layer 2/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:05:16,137 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:05:31,764 - INFO - Clicking REJECT element: 'larger-than-anticipated profit decline' (pattern: \bdecline\b)
+2025-09-23 16:05:33,793 - INFO - Processing consent layer 3/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:05:33,862 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:05:44,142 - WARNING - No consent patterns found at layer 3, may need manual check
+2025-09-23 16:05:44,202 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:05:44,203 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:05:44,208 - WARNING - Consent handling failed for https://www.investopedia.com/stock-market-today-11759095, proceeding anyway
+2025-09-23 16:05:46,661 - INFO - Successfully extracted 2749 characters
+2025-09-23 16:05:46,661 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMihAJBVV95cUxNRDVJSmt2T0tIbm9IWU1PSWtlRzkxQnJCYjJBVnpyNnkwZnVfdVJ6dVpObzMzS1dHVEFMeHUyT1pIMDJOZGpUZDVpRTk4dVhrdDhuN3NJQUY1R2l4N09DaVpWa25OenAzMFVSMVVjRTc1MFRXaG84T2EwVGJORGJJY0wxdndXUm5iVU0xZWdubUduRS1DbDVkODNIRlR6bHpmd3pFb0I2anhJWlBCMFd6V25ldGx3VzZWOXFrbm1CVFlWR2JPbkgzeFRtblJkc0FvOHdQRVFZREU1WHoyVldueGl3VERsNDZtdzVYdnVPYU9NRFpianZrM1doc3NmVF9qckVsX9IBigJBVV95cUxPZ0taLXBaZHdhdGlwWll5Z2hGMG10QzF2MmVXTEI2NlAycFU3SkdSdmVCWnZ5S1dqLWYwdy04OHdlaE5ZeG1kSFVoX09IZ1A4YWZMaDNEY3hEX19jT0NjaFlNNUZZS0RHQVh1Tm1pSXp2M0NoYTh2dG1JVHBXd0hrdFp0bkRkR1lkZWk2b1VUay0ySVNPSWJud0FzcExMTHpwT1BEdEh1LUZRLWV0SGxqc21aQi1IbFhXZDctZXRZNm9sV3hueUZFZHpNVzdBUXkxSnIxaUR0UHltcmxaMnJ4YkhYLUNWQTFQOWczTzdHVTZCM0RjalFrZmxKUTEyOFB4ejE5Rm16WUFQZw?oc=5
+2025-09-23 16:06:13,373 - INFO - Resolved to: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:06:13,373 - INFO - Extracting content from: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:06:13,373 - INFO - ====== WebDriver manager ======
+2025-09-23 16:06:16,033 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:06:16,405 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:06:16,772 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:06:17,913 - INFO - Loading page: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:06:24,368 - INFO - Processing consent layer 1/5 for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:06:24,417 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 8 matches, is_consent: True
+2025-09-23 16:06:42,728 - INFO - Clicking MANAGE element: 'manage options' (pattern: \bmanage\b)
+2025-09-23 16:06:50,634 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:06:53,080 - INFO - Processing consent layer 2/5 for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:06:53,202 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 5 matches, is_consent: True
+2025-09-23 16:06:57,847 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:06:57,962 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 5 matches, is_consent: True
+2025-09-23 16:06:57,963 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:06:57,969 - WARNING - Consent handling failed for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/, proceeding anyway
+2025-09-23 16:07:00,563 - INFO - Successfully extracted 6738 characters
+2025-09-23 16:07:00,563 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HaDMxcHZBekEyUXpXLThneHBZMDgtNnpfWjNyejRlUEVYMjVUU0l4OW5zUDloZzc2blNCbVpZRk5EdlRrUnVLLWp2WE0zNUN0bHJDOUE3U0VQTE5QRmc?oc=5
+2025-09-23 16:07:05,935 - INFO - Resolved to: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:05,935 - INFO - Extracting content from: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:05,935 - INFO - ====== WebDriver manager ======
+2025-09-23 16:07:08,589 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:07:09,094 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:07:09,540 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:07:10,708 - INFO - Loading page: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:15,106 - INFO - Processing consent layer 1/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:15,164 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:07:20,330 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:07:22,345 - INFO - Processing consent layer 2/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:22,456 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:07:40,496 - INFO - Clicking MANAGE element: 'profitable choice' (pattern: \bchoices?\b)
+2025-09-23 16:07:47,125 - INFO - Processing consent layer 3/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:47,161 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:07:53,122 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:07:57,471 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:07:59,485 - INFO - Processing consent layer 4/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:07:59,530 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:08:07,195 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:08:11,767 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:08:13,795 - INFO - Processing consent layer 5/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:08:13,835 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:08:21,703 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:08:26,322 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:08:28,422 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:08:28,422 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:08:28,426 - WARNING - Consent handling failed for https://www.shopify.com/ng/blog/trending-products, proceeding anyway
+2025-09-23 16:08:30,911 - INFO - Successfully extracted 5204 characters
+2025-09-23 16:08:30,911 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREFmX0NhVzFRckI0eW5TYzJxZmo5RUpsODROQzNPUmI2QXJ6TzZ1UG9sUTlDQTlaUExoS0RiVC13NS1BYmVOSlhMTDBfUXNkR3p0RW9OendhNkNoRFpMQ0g1RDFPbTQ0TUFVX01BZXJFTUU1WUZQRlR3RG9MWHExUVhSVksybW90X2k3M1JmbkM1WmtyNnVWNm5ENjktOG5pT1llUXRUT1JacmtQT3o1ajA2MDFhOGFoSGJWX0VvUm1hTE9qUmlUNXY4RllRcks0NGJmcmZWZ3lmLVB3Z0HSAeQBQVVfeXFMUFN0QVA5RktaMGpEcDdiYlByeEhOYkNRNjBtQkI1UXhRVXplNDlIUnJDWFJLX2dKSDRHcF90OW4tcG1TT1VKQTNMQldZcDhTbGZwSGstbVZwczdPd1d6cmVhU1VXSjBqWVZqSHpRTS1GWjJDWnE4aF9qVmoxVGNQenZnZWNmdm50U1dVQTBoVVExa2ZCVGJlZnRzc2Z1VE9mSTJNZ25EVTBEcjljN25zRFc1NHdrOG8xNXJfei1UanFTdm94QXVpa25QZFlIY3Z5Qml3UEd1aFpDcWU0MS1yZE5oc1J1?oc=5
+2025-09-23 16:08:57,754 - INFO - Resolved to: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:08:57,755 - INFO - Extracting content from: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:08:57,755 - INFO - ====== WebDriver manager ======
+2025-09-23 16:09:00,570 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:09:00,914 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:09:01,311 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:09:02,593 - INFO - Loading page: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:09:08,435 - INFO - Processing consent layer 1/5 for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:09:08,477 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 8 matches, is_consent: True
+2025-09-23 16:09:17,997 - INFO - Clicking ACCEPT element: 'accept all
+and continue' (pattern: \baccept all\b)
+2025-09-23 16:09:20,839 - INFO - Processing consent layer 2/5 for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:09:20,983 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 7 matches, is_consent: True
+2025-09-23 16:09:37,218 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:09:37,258 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 7 matches, is_consent: True
+2025-09-23 16:09:37,258 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:09:37,261 - WARNING - Consent handling failed for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece, proceeding anyway
+2025-09-23 16:09:41,228 - INFO - Successfully extracted 10000 characters
+2025-09-23 16:09:41,228 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2VSbFl3SHdVSFBNdlBORHlCNC1WcWllNnlQSEVzNTA2dDhkVl8xZ3c5WVA5Z2tvUXJGaFBpNW1XMkRRaXJwNXZtZVlPQU5qVVBVWWJBV0tHMzZKdklRLTZaZWI2U2FIRDctSXdnbmlqbnBEekUtZjBxckhneEJwN3dsSUsyUk8wZDJHSWt4Nl9iQUd4d2c4OC11R2xQUy1zOXJheA?oc=5
+2025-09-23 16:09:46,716 - INFO - Resolved to: https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025
+2025-09-23 16:09:46,717 - INFO - Extracting content from: https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025
+2025-09-23 16:09:46,717 - INFO - ====== WebDriver manager ======
+2025-09-23 16:09:49,394 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:09:49,829 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:09:50,154 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:09:51,382 - INFO - Loading page: https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025
+2025-09-23 16:09:57,055 - INFO - Processing consent layer 1/5 for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025
+2025-09-23 16:09:57,090 - INFO - Consent detection for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025: 7 matches, is_consent: True
+2025-09-23 16:10:02,650 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:10:04,674 - INFO - Processing consent layer 2/5 for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025
+2025-09-23 16:10:04,719 - INFO - Consent detection for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025: 7 matches, is_consent: True
+2025-09-23 16:10:19,174 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:10:19,201 - INFO - Consent detection for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025: 7 matches, is_consent: True
+2025-09-23 16:10:19,201 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:10:19,204 - WARNING - Consent handling failed for https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2025, proceeding anyway
+2025-09-23 16:10:21,553 - INFO - Successfully extracted 96 characters
+2025-09-23 16:10:21,554 - INFO - Processing entry b2951411-0e39-45f1-9959-7f8fc0940bc5 (2/7)
+2025-09-23 16:10:21,554 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Obkt3bkhPaHN5RXNNS0o3LWVSS2F5ZDh4dEhnLVZkNzlkWExlZGp0cTJNd2VBejZxT1VFREFfV1FiQ2xnX2hLU05tdTBMX0RROVViY0xCVFprQTRFZ1dyR1VR?oc=5
+2025-09-23 16:10:28,226 - INFO - Resolved to: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:10:28,226 - INFO - Extracting content from: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:10:28,226 - INFO - ====== WebDriver manager ======
+2025-09-23 16:10:30,888 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:10:31,244 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:10:31,625 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:10:32,849 - INFO - Loading page: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:10:38,570 - INFO - Processing consent layer 1/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:10:38,628 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 9 matches, is_consent: True
+2025-09-23 16:10:49,312 - INFO - Clicking ACCEPT element: 'accept all cookies' (pattern: \baccept all\b)
+2025-09-23 16:10:51,324 - INFO - Processing consent layer 2/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:10:51,413 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:11:03,922 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:11:08,913 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:11:11,804 - INFO - Processing consent layer 3/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:11:11,852 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:11:22,607 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:11:27,644 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:11:30,484 - INFO - Processing consent layer 4/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:11:30,532 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:11:41,962 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:11:47,264 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:11:50,023 - INFO - Processing consent layer 5/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:11:50,069 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:12:00,940 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:12:06,133 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:12:08,930 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:12:08,930 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:12:08,933 - WARNING - Consent handling failed for https://www.pwc.com/gx/en/services/deals/trends.html, proceeding anyway
+2025-09-23 16:12:11,363 - INFO - Successfully extracted 522 characters
+2025-09-23 16:12:11,363 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiX0FVX3lxTE90Q1JXc0ZqeFpTMUwzc3A4YWJPRDRXWkdmZVNLWEdlVUNOSGlJN3o5SHFxLVJKaDc4bl9qWDliSTV0S2U3WVpYV3pzVGFPTFd5MlpNUXJMZGdjMTRaNHJF?oc=5
+2025-09-23 16:12:16,745 - INFO - Resolved to: https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:16,745 - INFO - Extracting content from: https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:16,745 - INFO - ====== WebDriver manager ======
+2025-09-23 16:12:19,427 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:12:19,800 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:12:20,211 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:12:21,435 - INFO - Loading page: https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:27,531 - INFO - Processing consent layer 1/5 for https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:27,619 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:12:30,529 - INFO - Clicking REJECT element: 'deny all' (pattern: \bdeny\b)
+2025-09-23 16:12:32,544 - INFO - Processing consent layer 2/5 for https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:32,640 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:12:42,760 - INFO - Clicking MANAGE element: 'consumers expect multiple payment options' (pattern: \boptions\b)
+2025-09-23 16:12:47,870 - INFO - Processing consent layer 3/5 for https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:12:47,969 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:12:56,435 - INFO - Clicking MANAGE element: 'consumers expect multiple payment options' (pattern: \boptions\b)
+2025-09-23 16:13:02,296 - INFO - Processing consent layer 4/5 for https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:13:02,385 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:13:10,695 - INFO - Clicking MANAGE element: 'consumers expect multiple payment options' (pattern: \boptions\b)
+2025-09-23 16:13:15,474 - INFO - Processing consent layer 5/5 for https://explodingtopics.com/blog/consumer-behavior
+2025-09-23 16:13:15,561 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:13:24,548 - INFO - Clicking MANAGE element: 'consumers expect multiple payment options' (pattern: \boptions\b)
+2025-09-23 16:13:29,548 - INFO - Consent detection for https://explodingtopics.com/blog/consumer-behavior: 7 matches, is_consent: True
+2025-09-23 16:13:29,548 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:13:29,554 - WARNING - Consent handling failed for https://explodingtopics.com/blog/consumer-behavior, proceeding anyway
+2025-09-23 16:13:32,092 - INFO - Successfully extracted 594 characters
+2025-09-23 16:13:32,092 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE9UV1l4Q2diLTJ5ZlZrb1U3Y2ZrZzEyZEdmMEVIYjF4dzRHQ2NsZE96TkNEWnA5VzFZNWZkSXJEOHA0dzQ5RFF5Zl9iNWZqN19oeUUtaUdTelpJbmpWV19zclk4X1VqZXY4NzNDaElKbEwxc3ZPSml3?oc=5
+2025-09-23 16:13:58,797 - INFO - Resolved to: https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:13:58,798 - INFO - Extracting content from: https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:13:58,798 - INFO - ====== WebDriver manager ======
+2025-09-23 16:14:01,667 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:14:01,993 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:14:02,334 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:14:03,533 - INFO - Loading page: https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:10,274 - INFO - Processing consent layer 1/5 for https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:10,365 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:16,338 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:14:18,345 - INFO - Processing consent layer 2/5 for https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:18,429 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:24,110 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:14:26,113 - INFO - Processing consent layer 3/5 for https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:26,195 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:31,360 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:14:33,363 - INFO - Processing consent layer 4/5 for https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:33,443 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:38,754 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:14:40,758 - INFO - Processing consent layer 5/5 for https://datareportal.com/reports/digital-2025-global-overview-report
+2025-09-23 16:14:40,836 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:45,841 - INFO - Clicking REJECT element: 'decline' (pattern: \bdecline\b)
+2025-09-23 16:14:47,926 - INFO - Consent detection for https://datareportal.com/reports/digital-2025-global-overview-report: 9 matches, is_consent: True
+2025-09-23 16:14:47,927 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:14:47,932 - WARNING - Consent handling failed for https://datareportal.com/reports/digital-2025-global-overview-report, proceeding anyway
+2025-09-23 16:14:50,660 - INFO - Successfully extracted 139441 characters
+2025-09-23 16:14:50,661 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMia0FVX3lxTE5ncFFadl9GNVJiMUxrTUhiM1RFWHcwNk0zMVFmbW5QZWY2WnVQLTZWdnRzb0ZNbF9VQjhFc0o0cHNhd01lT3BQUkJQdnd0X2dfTFZsSWxvMk9tcnJvd21fVlhncUhUWm1UQUVB?oc=5
+2025-09-23 16:15:17,208 - INFO - Resolved to: https://www.nerdwallet.com/article/banking/current-cd-rates
+2025-09-23 16:15:17,208 - INFO - Extracting content from: https://www.nerdwallet.com/article/banking/current-cd-rates
+2025-09-23 16:15:17,208 - INFO - ====== WebDriver manager ======
+2025-09-23 16:15:19,859 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:15:20,563 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:15:20,927 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:15:22,073 - INFO - Loading page: https://www.nerdwallet.com/article/banking/current-cd-rates
+2025-09-23 16:15:31,458 - INFO - Processing consent layer 1/5 for https://www.nerdwallet.com/article/banking/current-cd-rates
+2025-09-23 16:15:31,549 - INFO - Consent detection for https://www.nerdwallet.com/article/banking/current-cd-rates: 7 matches, is_consent: True
+2025-09-23 16:15:49,011 - INFO - Clicking MANAGE element: 'manage preferences' (pattern: \bmanage\b)
+2025-09-23 16:15:55,241 - INFO - Clicking SAVE element: 'save' (pattern: \bsave\b)
+2025-09-23 16:15:57,261 - INFO - Processing consent layer 2/5 for https://www.nerdwallet.com/article/banking/current-cd-rates
+2025-09-23 16:15:57,337 - INFO - Consent detection for https://www.nerdwallet.com/article/banking/current-cd-rates: 7 matches, is_consent: True
+2025-09-23 16:16:14,157 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:16:14,262 - INFO - Consent detection for https://www.nerdwallet.com/article/banking/current-cd-rates: 7 matches, is_consent: True
+2025-09-23 16:16:14,262 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:16:14,268 - WARNING - Consent handling failed for https://www.nerdwallet.com/article/banking/current-cd-rates, proceeding anyway
+2025-09-23 16:16:17,513 - INFO - Successfully extracted 5831 characters
+2025-09-23 16:16:17,513 - INFO - Processing entry a650a599-03f2-4386-bf13-a456ebe0ab6d (3/7)
+2025-09-23 16:16:17,513 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Obkt3bkhPaHN5RXNNS0o3LWVSS2F5ZDh4dEhnLVZkNzlkWExlZGp0cTJNd2VBejZxT1VFREFfV1FiQ2xnX2hLU05tdTBMX0RROVViY0xCVFprQTRFZ1dyR1VR?oc=5
+2025-09-23 16:16:23,387 - INFO - Resolved to: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:16:23,388 - INFO - Extracting content from: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:16:23,388 - INFO - ====== WebDriver manager ======
+2025-09-23 16:16:26,097 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:16:26,456 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:16:26,798 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:16:27,944 - INFO - Loading page: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:16:32,560 - INFO - Processing consent layer 1/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:16:32,635 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 9 matches, is_consent: True
+2025-09-23 16:16:40,272 - INFO - Clicking ACCEPT element: 'accept all cookies' (pattern: \baccept all\b)
+2025-09-23 16:16:42,285 - INFO - Processing consent layer 2/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:16:42,992 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:16:53,697 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:16:58,733 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:17:01,640 - INFO - Processing consent layer 3/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:17:01,699 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:17:11,729 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:17:16,531 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:17:19,358 - INFO - Processing consent layer 4/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:17:19,407 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:17:29,566 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:17:34,577 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:17:37,340 - INFO - Processing consent layer 5/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:17:37,387 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:17:47,781 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:17:52,636 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:17:55,423 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:17:55,424 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:17:55,429 - WARNING - Consent handling failed for https://www.pwc.com/gx/en/services/deals/trends.html, proceeding anyway
+2025-09-23 16:17:57,855 - INFO - Successfully extracted 522 characters
+2025-09-23 16:17:57,855 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2RBOFNlZlZRUFU1ODBLM0hlemxvMFNMOWloalAxN09sLWNwa0tmbTBWT19GRlBJMUljMGh3bGI0YWJxWjE2M2N5NTVET3ZiSXdNVUtaN2dtbVN0TW9jUmJ2UjN1V0FsbjYxNVlWY21pelk3SlU2M0xmcVRsQTR3UFVnZw?oc=5
+2025-09-23 16:18:06,334 - INFO - Resolved to: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:18:06,335 - INFO - Extracting content from: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:18:06,335 - INFO - ====== WebDriver manager ======
+2025-09-23 16:18:09,014 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:18:09,514 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:18:10,065 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:18:11,227 - INFO - Loading page: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:18:15,489 - INFO - Processing consent layer 1/5 for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:18:15,509 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:18:15,510 - INFO - No consent page detected at layer 1
+2025-09-23 16:18:15,523 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:18:18,046 - INFO - Successfully extracted 0 characters
+2025-09-23 16:18:18,047 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEZXbnVJZFh3cEpGWnU4eWx0VmRycnpjNGczZ0NQRVJMUGs4TjdvTVpUSEZLUVhaMlRLbHh0b2V0NWNMc3hKNHFBOHlObUViUjdWUEVTRGpGY3prLXZxclhTcjVIaUZZZGc5TTZMUUxsQURVLWplN04zdThfdUpWWnRmM1B5RjBudVHSAY8BQVVfeXFMT1Z6Q1otanFoTUExcTYtRk5PdDBVVEtvMU1peUJCZ3lITE1SaU1XYXE5X3FHYktybFVVdUlUU3lxYmhYVUVLM1pYdXY2cjE1cjZTQ1FyNFlmNTJ0UklPNkg0N19aajVRMmhWWnBzQ0JLUG5ibmxka1d0cjUya3BLMDZOTjd0amRhS2VrcjQ3TXc?oc=5
+2025-09-23 16:18:38,011 - INFO - Resolved to: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:18:38,011 - INFO - Extracting content from: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:18:38,012 - INFO - ====== WebDriver manager ======
+2025-09-23 16:18:40,750 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:18:41,249 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:18:41,611 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:18:42,821 - INFO - Loading page: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:18:59,677 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:19:00,082 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 12 matches, is_consent: True
+2025-09-23 16:19:13,203 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:19:15,301 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:19:17,660 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:19:46,607 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:20:02,620 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:20:02,898 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:20:44,777 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:20:59,537 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:20:59,854 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:21:43,189 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:21:58,369 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:21:58,665 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:22:39,269 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:22:55,166 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:22:55,167 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:22:55,177 - WARNING - Consent handling failed for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html, proceeding anyway
+2025-09-23 16:22:59,050 - INFO - Successfully extracted 37994 characters
+2025-09-23 16:22:59,051 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5
+2025-09-23 16:23:26,061 - INFO - Resolved to: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:26,062 - INFO - Extracting content from: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:26,062 - INFO - ====== WebDriver manager ======
+2025-09-23 16:23:29,198 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:23:29,684 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:23:30,026 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:23:31,256 - INFO - Loading page: https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:35,398 - INFO - Processing consent layer 1/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:35,485 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:23:39,428 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:23:41,472 - INFO - Processing consent layer 2/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:41,957 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:23:56,365 - INFO - Clicking REJECT element: 'larger-than-anticipated profit decline' (pattern: \bdecline\b)
+2025-09-23 16:23:58,392 - INFO - Processing consent layer 3/5 for https://www.investopedia.com/stock-market-today-11759095
+2025-09-23 16:23:58,447 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:24:09,286 - WARNING - No consent patterns found at layer 3, may need manual check
+2025-09-23 16:24:09,341 - INFO - Consent detection for https://www.investopedia.com/stock-market-today-11759095: 8 matches, is_consent: True
+2025-09-23 16:24:09,342 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:24:09,347 - WARNING - Consent handling failed for https://www.investopedia.com/stock-market-today-11759095, proceeding anyway
+2025-09-23 16:24:11,798 - INFO - Successfully extracted 2749 characters
+2025-09-23 16:24:11,798 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREFmX0NhVzFRckI0eW5TYzJxZmo5RUpsODROQzNPUmI2QXJ6TzZ1UG9sUTlDQTlaUExoS0RiVC13NS1BYmVOSlhMTDBfUXNkR3p0RW9OendhNkNoRFpMQ0g1RDFPbTQ0TUFVX01BZXJFTUU1WUZQRlR3RG9MWHExUVhSVksybW90X2k3M1JmbkM1WmtyNnVWNm5ENjktOG5pT1llUXRUT1JacmtQT3o1ajA2MDFhOGFoSGJWX0VvUm1hTE9qUmlUNXY4RllRcks0NGJmcmZWZ3lmLVB3Z0HSAeQBQVVfeXFMUFN0QVA5RktaMGpEcDdiYlByeEhOYkNRNjBtQkI1UXhRVXplNDlIUnJDWFJLX2dKSDRHcF90OW4tcG1TT1VKQTNMQldZcDhTbGZwSGstbVZwczdPd1d6cmVhU1VXSjBqWVZqSHpRTS1GWjJDWnE4aF9qVmoxVGNQenZnZWNmdm50U1dVQTBoVVExa2ZCVGJlZnRzc2Z1VE9mSTJNZ25EVTBEcjljN25zRFc1NHdrOG8xNXJfei1UanFTdm94QXVpa25QZFlIY3Z5Qml3UEd1aFpDcWU0MS1yZE5oc1J1?oc=5
+2025-09-23 16:24:38,438 - INFO - Resolved to: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:24:38,439 - INFO - Extracting content from: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:24:38,439 - INFO - ====== WebDriver manager ======
+2025-09-23 16:24:41,215 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:24:41,523 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:24:42,044 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:24:43,198 - INFO - Loading page: https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:24:47,999 - INFO - Processing consent layer 1/5 for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:24:48,041 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 8 matches, is_consent: True
+2025-09-23 16:24:56,643 - INFO - Clicking ACCEPT element: 'accept all
+and continue' (pattern: \baccept all\b)
+2025-09-23 16:24:59,502 - INFO - Processing consent layer 2/5 for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece
+2025-09-23 16:24:59,597 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 7 matches, is_consent: True
+2025-09-23 16:25:14,484 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:25:14,539 - INFO - Consent detection for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece: 7 matches, is_consent: True
+2025-09-23 16:25:14,540 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:25:14,543 - WARNING - Consent handling failed for https://www.thehindu.com/business/markets/trump-us-tariffs-take-effect-live-asia-india-stock-markets-china-trade-april-9-2025/article69429621.ece, proceeding anyway
+2025-09-23 16:25:18,401 - INFO - Successfully extracted 10000 characters
+2025-09-23 16:25:18,402 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1JpeWpGNy1UbngxRWljNEozWFhyMUhfYUhEc0pmQVhKTnZ6U01ZNHZaOHpyWVdNQko1MDFHYjdveUhtb3pJMEJsbEtCNEwyVDRMU3plM2hLNjdkWHBhY2JGZVVyakYyTHFUdkc4X1d6VjBheFRLb191SkFsUVZGaUxiNjRYb25nRDhjWXFpZ1BJYU5tNm5KaDFSM0Zha0t5SjdSam1BVQ?oc=5
+2025-09-23 16:25:28,519 - INFO - Resolved to: https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:25:28,519 - INFO - Extracting content from: https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:25:28,519 - INFO - ====== WebDriver manager ======
+2025-09-23 16:25:31,151 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:25:31,484 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:25:31,939 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:25:33,152 - INFO - Loading page: https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:25:40,665 - INFO - Processing consent layer 1/5 for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:25:40,729 - INFO - Consent detection for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices: 12 matches, is_consent: True
+2025-09-23 16:25:51,465 - INFO - Clicking ACCEPT element: 'accept all cookies' (pattern: \baccept all\b)
+2025-09-23 16:25:53,494 - INFO - Processing consent layer 2/5 for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:25:53,557 - INFO - Consent detection for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices: 12 matches, is_consent: True
+2025-09-23 16:26:10,227 - INFO - Clicking MANAGE element: 'manage options' (pattern: \bmanage\b)
+2025-09-23 16:26:17,939 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:26:20,021 - INFO - Processing consent layer 3/5 for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices
+2025-09-23 16:26:20,070 - INFO - Consent detection for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices: 11 matches, is_consent: True
+2025-09-23 16:26:24,811 - WARNING - No consent patterns found at layer 3, may need manual check
+2025-09-23 16:26:24,851 - INFO - Consent detection for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices: 11 matches, is_consent: True
+2025-09-23 16:26:24,851 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:26:24,856 - WARNING - Consent handling failed for https://www.dtnpf.com/agriculture/web/ag/crops/article/2025/02/05/urea-uan32-lead-fertilizer-prices, proceeding anyway
+2025-09-23 16:26:27,435 - INFO - Successfully extracted 5642 characters
+2025-09-23 16:26:27,436 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNemFsRzE0eHNmSmRBU3NZUnBVOU5wUWRPR3RoSTFsbjREZUVXSm5EcGhjT0RnZjlnRHQzNE9uSUJMNWNxUXdDSnUyWUdCZS1OSUtDYXQ0eW5BajhTeFE5dkp4SVFUX2diRmN4NW5kMEVXNFhZU2xzem1RTFl1a1daSHNKOUM1M3l4M1hsbC05RFBaUXlZZ2N3ZEZtMVdKQjJ2bmROSFBEUy1GZ3AwdXRkU1VBdVhVNnRBR3JnZmdpYU5nMXlsMHpNX1VqbFAySzFTXzd6RU9ndlZUZWNLWkVaVTFMT2JrUXdSamhz?oc=5
+2025-09-23 16:26:32,152 - ERROR - Failed to process evidence URL https://news.google.com/rss/articles/CBMi6wFBVV95cUxNemFsRzE0eHNmSmRBU3NZUnBVOU5wUWRPR3RoSTFsbjREZUVXSm5EcGhjT0RnZjlnRHQzNE9uSUJMNWNxUXdDSnUyWUdCZS1OSUtDYXQ0eW5BajhTeFE5dkp4SVFUX2diRmN4NW5kMEVXNFhZU2xzem1RTFl1a1daSHNKOUM1M3l4M1hsbC05RFBaUXlZZ2N3ZEZtMVdKQjJ2bmROSFBEUy1GZ3AwdXRkU1VBdVhVNnRBR3JnZmdpYU5nMXlsMHpNX1VqbFAySzFTXzd6RU9ndlZUZWNLWkVaVTFMT2JrUXdSamhz?oc=5: BrowserContext.new_page() got an unexpected keyword argument 'ignore_https_errors'
+2025-09-23 16:26:32,153 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMid0FVX3lxTFBuRW5ZdTM3WVc0OXVzOVo0ejZyMFVqRm96RXVBanlvZTNvaGJkbmRwcFhITHd0ZGhjUjNpVDhjTjZkXzNwOElqMDdEdEpyLW5fQXMyejdxMkNaSndqLVVta0ljVWRtcVdFZEc1akx3QlJsLU00Qkln0gF8QVVfeXFMTldOQ1BaTXRuRjMwS0Q2V0xmSzBCX25YQ0l2N0prRnQtbTh5YjdlWkdRQkFLUEQzY3oxU21jakhuNGdvTjRXS3ZYYzM3dnVnX2NvU1Ntb3FKVlFWSDRuUkxNT2tZYW1RNWlpWVdvRVFoSFl2d2M5OFIwZU5Wbg?oc=5
+2025-09-23 16:26:40,861 - INFO - Resolved to: https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:26:40,861 - INFO - Extracting content from: https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:26:40,861 - INFO - ====== WebDriver manager ======
+2025-09-23 16:26:43,677 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:26:44,072 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:26:44,494 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:26:45,637 - INFO - Loading page: https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:26:50,670 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:26:50,863 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 12 matches, is_consent: True
+2025-09-23 16:26:55,654 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:26:57,720 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:26:57,953 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:27:14,370 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:27:26,314 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:27:26,573 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:27:53,590 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:28:05,696 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:28:05,991 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:28:29,953 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:28:39,254 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html
+2025-09-23 16:28:39,566 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:29:00,505 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:29:10,129 - INFO - Consent detection for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html: 11 matches, is_consent: True
+2025-09-23 16:29:10,129 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:29:10,139 - WARNING - Consent handling failed for https://www.cnbc.com/2025/04/13/stock-market-today-live-updates.html, proceeding anyway
+2025-09-23 16:29:13,311 - INFO - Successfully extracted 24424 characters
+2025-09-23 16:29:13,312 - INFO - Processing entry 176157ef-6806-4fe4-bbde-4b45c871cf31 (4/7)
+2025-09-23 16:29:13,313 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMib0FVX3lxTE5fZkdLQlFBRVFNSFgteGIybjd2Uk5vdnRZZkQyUW5pbExGT0VzNEIyQy1SdjZaZ0t0REh3cEo3X2dvQUJZejVnazlOOHNhX0tMLVdtVW80SE10V0R6Qm5pY0lEMEpnTzQ5bEpZWVlubw?oc=5
+2025-09-23 16:29:39,971 - INFO - Resolved to: https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:29:39,972 - INFO - Extracting content from: https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:29:39,972 - INFO - ====== WebDriver manager ======
+2025-09-23 16:29:42,579 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:29:43,034 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:29:43,446 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:29:44,797 - INFO - Loading page: https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:29:48,486 - INFO - Processing consent layer 1/5 for https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:29:48,541 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-09032025-11802406: 8 matches, is_consent: True
+2025-09-23 16:29:50,942 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:29:52,988 - INFO - Processing consent layer 2/5 for https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:29:53,139 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-09032025-11802406: 8 matches, is_consent: True
+2025-09-23 16:30:13,088 - INFO - Clicking MANAGE element: 'explore more eat-at-home options' (pattern: \boptions\b)
+2025-09-23 16:30:19,791 - INFO - Processing consent layer 3/5 for https://www.investopedia.com/dow-jones-today-09032025-11802406
+2025-09-23 16:30:19,887 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-09032025-11802406: 8 matches, is_consent: True
+2025-09-23 16:30:29,473 - WARNING - No consent patterns found at layer 3, may need manual check
+2025-09-23 16:30:29,531 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-09032025-11802406: 8 matches, is_consent: True
+2025-09-23 16:30:29,531 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:30:29,535 - WARNING - Consent handling failed for https://www.investopedia.com/dow-jones-today-09032025-11802406, proceeding anyway
+2025-09-23 16:30:31,943 - INFO - Successfully extracted 3004 characters
+2025-09-23 16:30:31,943 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Obkt3bkhPaHN5RXNNS0o3LWVSS2F5ZDh4dEhnLVZkNzlkWExlZGp0cTJNd2VBejZxT1VFREFfV1FiQ2xnX2hLU05tdTBMX0RROVViY0xCVFprQTRFZ1dyR1VR?oc=5
+2025-09-23 16:30:36,807 - INFO - Resolved to: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:30:36,808 - INFO - Extracting content from: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:30:36,808 - INFO - ====== WebDriver manager ======
+2025-09-23 16:30:39,505 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:30:39,910 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:30:40,217 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:30:41,407 - INFO - Loading page: https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:30:46,702 - INFO - Processing consent layer 1/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:30:46,751 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 9 matches, is_consent: True
+2025-09-23 16:30:55,251 - INFO - Clicking ACCEPT element: 'accept all cookies' (pattern: \baccept all\b)
+2025-09-23 16:30:57,272 - INFO - Processing consent layer 2/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:30:57,342 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:31:09,986 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:31:15,177 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:31:17,907 - INFO - Processing consent layer 3/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:31:17,954 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:31:29,298 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:31:34,572 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:31:37,498 - INFO - Processing consent layer 4/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:31:37,543 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:31:48,882 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:31:54,136 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:31:56,829 - INFO - Processing consent layer 5/5 for https://www.pwc.com/gx/en/services/deals/trends.html
+2025-09-23 16:31:56,879 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:32:09,490 - INFO - Clicking MANAGE element: 'manage cookie settings' (pattern: \bmanage\b)
+2025-09-23 16:32:14,540 - INFO - Clicking SAVE element: 'i accept all cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:32:17,428 - INFO - Consent detection for https://www.pwc.com/gx/en/services/deals/trends.html: 8 matches, is_consent: True
+2025-09-23 16:32:17,428 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:32:17,431 - WARNING - Consent handling failed for https://www.pwc.com/gx/en/services/deals/trends.html, proceeding anyway
+2025-09-23 16:32:19,858 - INFO - Successfully extracted 522 characters
+2025-09-23 16:32:19,858 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2RBOFNlZlZRUFU1ODBLM0hlemxvMFNMOWloalAxN09sLWNwa0tmbTBWT19GRlBJMUljMGh3bGI0YWJxWjE2M2N5NTVET3ZiSXdNVUtaN2dtbVN0TW9jUmJ2UjN1V0FsbjYxNVlWY21pelk3SlU2M0xmcVRsQTR3UFVnZw?oc=5
+2025-09-23 16:32:27,123 - INFO - Resolved to: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:32:27,124 - INFO - Extracting content from: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:32:27,124 - INFO - ====== WebDriver manager ======
+2025-09-23 16:32:29,752 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:32:30,159 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:32:30,473 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:32:31,641 - INFO - Loading page: https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:32:35,619 - INFO - Processing consent layer 1/5 for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy
+2025-09-23 16:32:35,636 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:32:35,636 - INFO - No consent page detected at layer 1
+2025-09-23 16:32:35,646 - INFO - Consent detection for https://www.nytimes.com/live/2025/04/04/business/trump-tariffs-stocks-economy: 1 matches, is_consent: False
+2025-09-23 16:32:38,119 - INFO - Successfully extracted 0 characters
+2025-09-23 16:32:38,120 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEZXbnVJZFh3cEpGWnU4eWx0VmRycnpjNGczZ0NQRVJMUGs4TjdvTVpUSEZLUVhaMlRLbHh0b2V0NWNMc3hKNHFBOHlObUViUjdWUEVTRGpGY3prLXZxclhTcjVIaUZZZGc5TTZMUUxsQURVLWplN04zdThfdUpWWnRmM1B5RjBudVHSAY8BQVVfeXFMT1Z6Q1otanFoTUExcTYtRk5PdDBVVEtvMU1peUJCZ3lITE1SaU1XYXE5X3FHYktybFVVdUlUU3lxYmhYVUVLM1pYdXY2cjE1cjZTQ1FyNFlmNTJ0UklPNkg0N19aajVRMmhWWnBzQ0JLUG5ibmxka1d0cjUya3BLMDZOTjd0amRhS2VrcjQ3TXc?oc=5
+2025-09-23 16:32:57,799 - INFO - Resolved to: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:32:57,799 - INFO - Extracting content from: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:32:57,799 - INFO - ====== WebDriver manager ======
+2025-09-23 16:33:00,525 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:33:01,006 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:33:01,408 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:33:02,551 - INFO - Loading page: https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:33:09,918 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:33:10,124 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 12 matches, is_consent: True
+2025-09-23 16:33:21,042 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:33:23,127 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:33:30,963 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:34:02,684 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:34:17,391 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:34:17,652 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:34:53,890 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:35:08,620 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:35:08,870 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:35:44,725 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:36:00,033 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html
+2025-09-23 16:36:00,350 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:36:38,472 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:36:53,075 - INFO - Consent detection for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html: 11 matches, is_consent: True
+2025-09-23 16:36:53,075 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:36:53,083 - WARNING - Consent handling failed for https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html, proceeding anyway
+2025-09-23 16:36:56,686 - INFO - Successfully extracted 38010 characters
+2025-09-23 16:36:56,687 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMib0FVX3lxTE9GQzlhdEZENG44OWJZbEprRzZaTTlVTVVSUXlCZThjT0NHakN2dER4ZkN3VUxBUnVMSW1wRUl0YlBzcTRmSWRpbFBjYXUxdFE1Qm5iVUNDa1BKR1FFeEJiWDk5YkpoeGtURjlESGFnQQ?oc=5
+2025-09-23 16:37:23,760 - INFO - Resolved to: https://www.investopedia.com/dow-jones-today-08262025-11797453
+2025-09-23 16:37:23,761 - INFO - Extracting content from: https://www.investopedia.com/dow-jones-today-08262025-11797453
+2025-09-23 16:37:23,761 - INFO - ====== WebDriver manager ======
+2025-09-23 16:37:26,724 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:37:27,185 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:37:27,587 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:37:28,880 - INFO - Loading page: https://www.investopedia.com/dow-jones-today-08262025-11797453
+2025-09-23 16:37:32,823 - INFO - Processing consent layer 1/5 for https://www.investopedia.com/dow-jones-today-08262025-11797453
+2025-09-23 16:37:32,928 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-08262025-11797453: 8 matches, is_consent: True
+2025-09-23 16:37:35,635 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:37:37,679 - INFO - Processing consent layer 2/5 for https://www.investopedia.com/dow-jones-today-08262025-11797453
+2025-09-23 16:37:37,850 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-08262025-11797453: 8 matches, is_consent: True
+2025-09-23 16:37:56,844 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:37:56,911 - INFO - Consent detection for https://www.investopedia.com/dow-jones-today-08262025-11797453: 8 matches, is_consent: True
+2025-09-23 16:37:56,911 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:37:56,916 - WARNING - Consent handling failed for https://www.investopedia.com/dow-jones-today-08262025-11797453, proceeding anyway
+2025-09-23 16:37:59,316 - INFO - Successfully extracted 24733 characters
+2025-09-23 16:37:59,317 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HaDMxcHZBekEyUXpXLThneHBZMDgtNnpfWjNyejRlUEVYMjVUU0l4OW5zUDloZzc2blNCbVpZRk5EdlRrUnVLLWp2WE0zNUN0bHJDOUE3U0VQTE5QRmc?oc=5
+2025-09-23 16:38:04,910 - INFO - Resolved to: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:04,910 - INFO - Extracting content from: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:04,911 - INFO - ====== WebDriver manager ======
+2025-09-23 16:38:08,040 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:38:08,459 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:38:08,886 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:38:10,072 - INFO - Loading page: https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:15,299 - INFO - Processing consent layer 1/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:15,350 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:38:20,916 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:38:22,930 - INFO - Processing consent layer 2/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:23,002 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:38:38,645 - INFO - Clicking MANAGE element: 'profitable choice' (pattern: \bchoices?\b)
+2025-09-23 16:38:43,853 - INFO - Processing consent layer 3/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:43,894 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:38:50,372 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:38:54,787 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:38:56,800 - INFO - Processing consent layer 4/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:38:56,840 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:39:04,658 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:39:09,190 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:39:11,214 - INFO - Processing consent layer 5/5 for https://www.shopify.com/ng/blog/trending-products
+2025-09-23 16:39:11,253 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:39:18,105 - INFO - Clicking MANAGE element: 'manage cookies' (pattern: \bmanage\b)
+2025-09-23 16:39:22,374 - INFO - Clicking SAVE element: 'accept cookies' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:39:24,435 - INFO - Consent detection for https://www.shopify.com/ng/blog/trending-products: 10 matches, is_consent: True
+2025-09-23 16:39:24,435 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:39:24,438 - WARNING - Consent handling failed for https://www.shopify.com/ng/blog/trending-products, proceeding anyway
+2025-09-23 16:39:26,930 - INFO - Successfully extracted 5204 characters
+2025-09-23 16:39:26,930 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1VzVWVhR3VIcldlVkNuRzg4RGprYV82VkI4V0N0TWd2RUN4QlY2Ry1xeGNHTEVvdTlFaDVKMU9Wa1lfNnJhVnRYSHByV3ExREF3Q3BYbF9SaElCdnZ6VUlkYVpYQ29GSHFuRDQyNHVjVkN1LVRpSzdVWnptZVhyNUg0Mk8?oc=5
+2025-09-23 16:39:53,522 - INFO - Resolved to: https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025
+2025-09-23 16:39:53,522 - INFO - Extracting content from: https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025
+2025-09-23 16:39:53,522 - INFO - ====== WebDriver manager ======
+2025-09-23 16:39:56,243 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:39:56,566 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:39:56,969 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:39:58,109 - INFO - Loading page: https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025
+2025-09-23 16:40:03,367 - INFO - Processing consent layer 1/5 for https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025
+2025-09-23 16:40:03,405 - INFO - Consent detection for https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025: 8 matches, is_consent: True
+2025-09-23 16:40:08,986 - WARNING - No consent patterns found at layer 1, may need manual check
+2025-09-23 16:40:09,015 - INFO - Consent detection for https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025: 8 matches, is_consent: True
+2025-09-23 16:40:09,016 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:40:09,019 - WARNING - Consent handling failed for https://www.mofo.com/resources/insights/250109-m-a-in-2024-and-trends-for-2025, proceeding anyway
+2025-09-23 16:40:11,589 - INFO - Successfully extracted 1807 characters
+2025-09-23 16:40:11,589 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMihAJBVV95cUxNRDVJSmt2T0tIbm9IWU1PSWtlRzkxQnJCYjJBVnpyNnkwZnVfdVJ6dVpObzMzS1dHVEFMeHUyT1pIMDJOZGpUZDVpRTk4dVhrdDhuN3NJQUY1R2l4N09DaVpWa25OenAzMFVSMVVjRTc1MFRXaG84T2EwVGJORGJJY0wxdndXUm5iVU0xZWdubUduRS1DbDVkODNIRlR6bHpmd3pFb0I2anhJWlBCMFd6V25ldGx3VzZWOXFrbm1CVFlWR2JPbkgzeFRtblJkc0FvOHdQRVFZREU1WHoyVldueGl3VERsNDZtdzVYdnVPYU9NRFpianZrM1doc3NmVF9qckVsX9IBigJBVV95cUxPZ0taLXBaZHdhdGlwWll5Z2hGMG10QzF2MmVXTEI2NlAycFU3SkdSdmVCWnZ5S1dqLWYwdy04OHdlaE5ZeG1kSFVoX09IZ1A4YWZMaDNEY3hEX19jT0NjaFlNNUZZS0RHQVh1Tm1pSXp2M0NoYTh2dG1JVHBXd0hrdFp0bkRkR1lkZWk2b1VUay0ySVNPSWJud0FzcExMTHpwT1BEdEh1LUZRLWV0SGxqc21aQi1IbFhXZDctZXRZNm9sV3hueUZFZHpNVzdBUXkxSnIxaUR0UHltcmxaMnJ4YkhYLUNWQTFQOWczTzdHVTZCM0RjalFrZmxKUTEyOFB4ejE5Rm16WUFQZw?oc=5
+2025-09-23 16:40:38,231 - INFO - Resolved to: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:40:38,231 - INFO - Extracting content from: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:40:38,231 - INFO - ====== WebDriver manager ======
+2025-09-23 16:40:41,100 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:40:41,443 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:40:41,904 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:40:43,125 - INFO - Loading page: https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:40:49,690 - INFO - Processing consent layer 1/5 for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:40:49,746 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 8 matches, is_consent: True
+2025-09-23 16:41:09,525 - INFO - Clicking MANAGE element: 'manage options' (pattern: \bmanage\b)
+2025-09-23 16:41:22,699 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:41:25,218 - INFO - Processing consent layer 2/5 for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/
+2025-09-23 16:41:25,257 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 5 matches, is_consent: True
+2025-09-23 16:41:31,164 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:41:31,196 - INFO - Consent detection for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/: 5 matches, is_consent: True
+2025-09-23 16:41:31,196 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:41:31,200 - WARNING - Consent handling failed for https://cleantechnica.com/2025/03/13/interest-in-buying-a-tesla-triples-in-the-us-as-popular-president-trump-gives-conservatives-permission-to-buy-the-best-ev-sold-in-the-us/, proceeding anyway
+2025-09-23 16:41:33,757 - INFO - Successfully extracted 6633 characters
+2025-09-23 16:41:33,757 - INFO - Processing entry c7bde6eb-0e64-4d34-89cf-796f8d359ba8 (5/7)
+2025-09-23 16:41:33,757 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0tHS3d0UnJka1kzdF9yWmxHdHZTSmNTN2t0bC1UVGU0QnJxOUFKOVgySFBHeE9RalJQOGNtUFpnbGNRcjVMRFlQNWl2WXNhcXY2al96TTRDQVJtTFh4TFBfLUdZVllSR0xkNEVpcUVYVHJEUl8yaXVyUndqenp0M0lZeG1pVm1GZ1VDczZpRk15UkRvM2lqVks3M25LM2xhSmhESTNZQkNDRVU?oc=5
+2025-09-23 16:42:00,440 - INFO - Resolved to: https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know
+2025-09-23 16:42:00,440 - INFO - Extracting content from: https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know
+2025-09-23 16:42:00,440 - INFO - ====== WebDriver manager ======
+2025-09-23 16:42:03,124 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:42:03,808 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:42:04,284 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:42:05,554 - INFO - Loading page: https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know
+2025-09-23 16:42:10,704 - INFO - Processing consent layer 1/5 for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know
+2025-09-23 16:42:10,778 - INFO - Consent detection for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know: 10 matches, is_consent: True
+2025-09-23 16:42:17,071 - INFO - Clicking REJECT element: 'no, reject all' (pattern: \breject all\b)
+2025-09-23 16:42:19,240 - INFO - Processing consent layer 2/5 for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know
+2025-09-23 16:42:19,374 - INFO - Consent detection for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know: 10 matches, is_consent: True
+2025-09-23 16:42:53,965 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:42:54,014 - INFO - Consent detection for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know: 10 matches, is_consent: True
+2025-09-23 16:42:54,015 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:42:54,022 - WARNING - Consent handling failed for https://www.wtatennis.com/news/4345509/us-open-2025-draws-dates-stats-prize-money-and-what-you-need-to-know, proceeding anyway
+2025-09-23 16:42:56,715 - INFO - Successfully extracted 12515 characters
+2025-09-23 16:42:56,715 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUW5pQlpqZnVCOWwwYmtBNmNLekxLVTJ1S0pua2w2Sk4yaDYxTFY0cWJOUDJKWXpPRlVRTHJ6Z1gycXJxcVJmTUVFaWx4TXJqU0RSdXJXZGJ1YUYtOHAwSnRlZlNTNlo1MnFkWHlPd3FEWkFnRFE3ZGFn0gGCAUFVX3lxTE5mSFgyRkRXem9DU2FmMmRnRTBvU0lKUG9Ud1FuZWc4b0VJNzNhbjF1b0xJOHZ6alVvRmg2ZGhyUXkzVzdRM0RQckthSXVRXzFxZ0hiMjI4bU1XSmpva29uR2trdVZtbmxZeTVpNTN4QXZfYnB5c2tycXVZdUpYam9HdGc?oc=5
+2025-09-23 16:42:59,997 - INFO - Resolved to: https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/
+2025-09-23 16:42:59,997 - INFO - Extracting content from: https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/
+2025-09-23 16:42:59,997 - INFO - ====== WebDriver manager ======
+2025-09-23 16:43:03,088 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:43:03,736 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:43:04,163 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:43:05,383 - INFO - Loading page: https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/
+2025-09-23 16:43:08,512 - INFO - Processing consent layer 1/5 for https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/
+2025-09-23 16:43:08,534 - INFO - Consent detection for https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/: 0 matches, is_consent: False
+2025-09-23 16:43:08,534 - INFO - No consent page detected at layer 1
+2025-09-23 16:43:08,542 - INFO - Consent detection for https://www.nbcbayarea.com/news/sports/us-open-2025-day-three/3939558/: 0 matches, is_consent: False
+2025-09-23 16:43:11,060 - INFO - Successfully extracted 60 characters
+2025-09-23 16:43:11,061 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxPckNtY0lnNEFocmVVRnlsMTFwWGlIUzhxX1V2Y3lTdXVTN09jbEtjVjFiZHJfRmVvbjlrM0tyc3k3N2VXM3ctSy1DbXR6NlJ3ZGhYTG8ydjRlZUFkTk9KNUdTdTh1NVFJNUk1M3R0NUNIMjFZOFVYSUEwYTRhdFJFb0dOS0Z2YnM1d3pKR1B2NjRKLVY4OEdCSHNqSmVQdXY2YW1MadIBqgFBVV95cUxNc1U4TDJJbXBIZkJlakZUQWJJT2dsR0hCVFFIaE1wM2hYVkFpUHpPUXhMcUQ1WnZ6M0hjUGMzUVVOeDNuQnRmYzhCU3RrN2JqQnhJc0RpaUJ2MlNkQm1XNjFBQVB0Nl9aTm1HMG51ZFJaR1lqaVd4ZDhTZ2N2bjVVUHZPVTNNUXU3TUZaUEExZmRJa3RtdDVvV19jYXlGUDE3cEJrWU8zOTdXQQ?oc=5
+2025-09-23 16:43:16,993 - INFO - Resolved to: https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open
+2025-09-23 16:43:16,993 - INFO - Extracting content from: https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open
+2025-09-23 16:43:16,993 - INFO - ====== WebDriver manager ======
+2025-09-23 16:43:19,731 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:43:20,095 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:43:20,503 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:43:21,672 - INFO - Loading page: https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open
+2025-09-23 16:43:26,445 - INFO - Processing consent layer 1/5 for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open
+2025-09-23 16:43:26,492 - INFO - Consent detection for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open: 7 matches, is_consent: True
+2025-09-23 16:43:28,154 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:43:30,321 - INFO - Processing consent layer 2/5 for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open
+2025-09-23 16:43:30,376 - INFO - Consent detection for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open: 7 matches, is_consent: True
+2025-09-23 16:43:40,964 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:43:41,013 - INFO - Consent detection for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open: 7 matches, is_consent: True
+2025-09-23 16:43:41,013 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:43:41,019 - WARNING - Consent handling failed for https://www.aljazeera.com/sports/2025/8/27/easy-wins-for-sinner-swiatek-but-gauff-struggles-at-us-open, proceeding anyway
+2025-09-23 16:43:43,476 - INFO - Successfully extracted 5863 characters
+2025-09-23 16:43:43,476 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzVhc2NfSWZDWGtPSy1mYjVHU2hRcHppWjh3dWZvem54Nk5BdXo5QWpRa29LMmkxajNyckN5OTVOYjhkZElhSU9qckVvS29zdXZKUFl2ZlhTb1Vib08ybHZfQkVvSEJLNVM2aXB3eE9fSmp3TkZ3TnBEdEhmY1BNT2VGVE1GLXc3bWFaUnNzaWxySnNRUUh0TkZKUzNUTXVjS1ZHd1M0emU0SW8?oc=5
+2025-09-23 16:44:10,271 - INFO - Resolved to: https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:44:10,271 - INFO - Extracting content from: https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:44:10,271 - INFO - ====== WebDriver manager ======
+2025-09-23 16:44:13,126 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:44:13,669 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:44:14,219 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:44:15,523 - INFO - Loading page: https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:44:24,004 - INFO - Processing consent layer 1/5 for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:44:24,098 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:44:50,084 - INFO - Clicking MANAGE element: 'manage privacy preferences' (pattern: \bmanage\b)
+2025-09-23 16:44:59,025 - INFO - Processing consent layer 2/5 for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:44:59,101 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:45:24,742 - INFO - Clicking MANAGE element: 'manage privacy preferences' (pattern: \bmanage\b)
+2025-09-23 16:45:34,956 - INFO - Processing consent layer 3/5 for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:45:35,023 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:45:58,763 - INFO - Clicking MANAGE element: 'manage privacy preferences' (pattern: \bmanage\b)
+2025-09-23 16:46:09,450 - INFO - Processing consent layer 4/5 for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:46:09,506 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:46:34,110 - INFO - Clicking MANAGE element: 'manage privacy preferences' (pattern: \bmanage\b)
+2025-09-23 16:46:43,918 - INFO - Processing consent layer 5/5 for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff
+2025-09-23 16:46:43,993 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:47:08,029 - INFO - Clicking MANAGE element: 'manage privacy preferences' (pattern: \bmanage\b)
+2025-09-23 16:47:18,665 - INFO - Consent detection for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff: 4 matches, is_consent: True
+2025-09-23 16:47:18,666 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:47:18,669 - WARNING - Consent handling failed for https://www.espn.com/tennis/story/_/id/46051016/us-open-expert-picks-alcaraz-sinner-sabalenka-swiatek-gauff, proceeding anyway
+2025-09-23 16:47:21,357 - INFO - Successfully extracted 19844 characters
+2025-09-23 16:47:21,357 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDFjTmt0cUJKdFF5YThXS0JjT2NBLVZrUThrSG1VYUtkX3NodWpmekhaRXdwOFJGQW9wR0I1VjBWODZnYmZTNG44bmoyMGxUVGhOX0tMUUFkUFV1SS1NQ2RVbElrbnB4Q2g3bVE3OUZJOWdMa1U4SGNNNVJUVlFVQUZjb29tdFA3NV9iQ3BSQlRBQ3JfallYdzhVcUE0NVNMS1NJb1V6X1ZKLVRfQWNha1c1U2M3QVJlZUtUWQ?oc=5
+2025-09-23 16:47:29,894 - INFO - Resolved to: https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket
+2025-09-23 16:47:29,894 - INFO - Extracting content from: https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket
+2025-09-23 16:47:29,894 - INFO - ====== WebDriver manager ======
+2025-09-23 16:47:32,985 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:47:33,550 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:47:34,214 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:47:35,487 - INFO - Loading page: https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket
+2025-09-23 16:47:41,307 - INFO - Processing consent layer 1/5 for https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket
+2025-09-23 16:47:41,783 - INFO - Consent detection for https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket: 9 matches, is_consent: True
+2025-09-23 16:47:49,760 - WARNING - No consent patterns found at layer 1, may need manual check
+2025-09-23 16:47:50,119 - INFO - Consent detection for https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket: 9 matches, is_consent: True
+2025-09-23 16:47:50,120 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:47:50,127 - WARNING - Consent handling failed for https://bleacherreport.com/articles/25242526-us-open-tennis-2025-results-winners-losers-and-highlights-thursdays-bracket, proceeding anyway
+2025-09-23 16:47:52,968 - INFO - Successfully extracted 5187 characters
+2025-09-23 16:47:52,968 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlIyZWJCV3FIdDRyLWpkbjlxczZfM2pvMzFFS2VuSUFWdndYbDR3R1VCczBsQnczWUE5MWpEaTJoVzI3ZmRSQl9sTzlpZzhxTzRCMzc0ekZjMkdoWi1xWmNvalFMMzB6QXdkS0JWMjZJQlYtMDZhQ2pUZFB4NEhxLUhoYWszUms1MnhNQ0JMWU56TUl0Z016TzV3TWpIRktEV0xiNW9RVjhJbmN2ZU0zcHp0SEJzNFlpTzdOejlzbW9yeEXSAcgBQVVfeXFMTllrS0dnVWhzZVFxSVBZVmVjLUhTTHFpaWVRSEJUTnV3WlhqRkpwekxIRmpZZ19PX1VHTktNMlJKS0Y3d29JaEg4VzZ4NHFCczJvWVQ2MkJCeWtOcGc2UDhiZWpUWlA0VjlCTGdBa19pZW5qdTFXbE5HVHdVWjJzWG9neEtuTi1Pa1RjS3J5dnRtcDVqN2U4dkgxejVORUUzYjVzb2IxcmZTOUZmVDZkVFMtTzFjYVZGWjh2YnVmWTh2TlRNS2JDdDY?oc=5
+2025-09-23 16:47:55,999 - ERROR - Failed to process evidence URL https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlIyZWJCV3FIdDRyLWpkbjlxczZfM2pvMzFFS2VuSUFWdndYbDR3R1VCczBsQnczWUE5MWpEaTJoVzI3ZmRSQl9sTzlpZzhxTzRCMzc0ekZjMkdoWi1xWmNvalFMMzB6QXdkS0JWMjZJQlYtMDZhQ2pUZFB4NEhxLUhoYWszUms1MnhNQ0JMWU56TUl0Z016TzV3TWpIRktEV0xiNW9RVjhJbmN2ZU0zcHp0SEJzNFlpTzdOejlzbW9yeEXSAcgBQVVfeXFMTllrS0dnVWhzZVFxSVBZVmVjLUhTTHFpaWVRSEJUTnV3WlhqRkpwekxIRmpZZ19PX1VHTktNMlJKS0Y3d29JaEg4VzZ4NHFCczJvWVQ2MkJCeWtOcGc2UDhiZWpUWlA0VjlCTGdBa19pZW5qdTFXbE5HVHdVWjJzWG9neEtuTi1Pa1RjS3J5dnRtcDVqN2U4dkgxejVORUUzYjVzb2IxcmZTOUZmVDZkVFMtTzFjYVZGWjh2YnVmWTh2TlRNS2JDdDY?oc=5: BrowserContext.new_page() got an unexpected keyword argument 'ignore_https_errors'
+2025-09-23 16:47:56,000 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMipgFBVV95cUxOVk9NS3FPamhNMnVwc2Z3QXRaN1dLMi1WS0dHbDJKVjcyY09yN21JUmsxa3RxRVZfMVo4QS1jYkc5ODUtd25lVkMxRnlaX3lKYjNIMk9Wb1VmdjhuZmpreExMLWR0Z0thdldKZEpkajFxbXBWWkZlR0RVeTQ2Uk9DdkpDYWYxQko1MkZGcnV1ZlBXZDlyemlKTXAxZE1rVUxhNkg5THNn?oc=5
+2025-09-23 16:48:02,254 - INFO - Resolved to: https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:02,254 - INFO - Extracting content from: https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:02,254 - INFO - ====== WebDriver manager ======
+2025-09-23 16:48:05,019 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:48:05,534 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:48:05,915 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:48:07,208 - INFO - Loading page: https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:12,295 - INFO - Processing consent layer 1/5 for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:12,329 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:48:19,597 - INFO - Clicking MANAGE element: 'your ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:48:26,210 - INFO - Processing consent layer 2/5 for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:26,250 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:48:36,928 - INFO - Clicking MANAGE element: 'your ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:48:42,442 - INFO - Processing consent layer 3/5 for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:42,484 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:48:52,189 - INFO - Clicking MANAGE element: 'your ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:48:57,496 - INFO - Processing consent layer 4/5 for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:48:57,547 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:49:08,391 - INFO - Clicking MANAGE element: 'your ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:49:13,733 - INFO - Processing consent layer 5/5 for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/
+2025-09-23 16:49:13,778 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:49:23,513 - INFO - Clicking MANAGE element: 'your ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:49:28,833 - INFO - Consent detection for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/: 6 matches, is_consent: True
+2025-09-23 16:49:28,833 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:49:28,837 - WARNING - Consent handling failed for https://www.nytimes.com/athletic/6559423/2025/08/19/tennis-us-open-mixed-doubles-teams-format-schedule/, proceeding anyway
+2025-09-23 16:49:31,890 - INFO - Successfully extracted 2952 characters
+2025-09-23 16:49:31,890 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjVjYW5aUTZVOUlNMkRVMzJfNEZsY0lwMWhOZzktQVJibW95TE8wRWlvbDFxamV0TGZobHE1VlV2RVRvdldUNnBqRDZsTWtmVWZicm9fTkJuLTV3eTVKWHVTdzFoNmFQNUk4aGdIazEzS1o0NkFnYnJlU0pCNUREVG1LNnoxR3BNZU5idmNBc3dYbnU3aEFtM2hwZS1hTDBmMzJ0bHJCSDNvTi0wV0E0dA?oc=5
+2025-09-23 16:49:39,047 - INFO - Resolved to: https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final
+2025-09-23 16:49:39,048 - INFO - Extracting content from: https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final
+2025-09-23 16:49:39,048 - INFO - ====== WebDriver manager ======
+2025-09-23 16:49:41,878 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:49:42,380 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:49:42,684 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:49:43,974 - INFO - Loading page: https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final
+2025-09-23 16:49:48,847 - INFO - Processing consent layer 1/5 for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final
+2025-09-23 16:49:48,880 - INFO - Consent detection for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final: 10 matches, is_consent: True
+2025-09-23 16:49:51,014 - INFO - Clicking REJECT element: 'no, reject all' (pattern: \breject all\b)
+2025-09-23 16:49:53,100 - INFO - Processing consent layer 2/5 for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final
+2025-09-23 16:49:53,150 - INFO - Consent detection for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final: 10 matches, is_consent: True
+2025-09-23 16:50:07,176 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:50:07,217 - INFO - Consent detection for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final: 10 matches, is_consent: True
+2025-09-23 16:50:07,218 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:50:07,222 - WARNING - Consent handling failed for https://www.wtatennis.com/news/4343565/swiatek-vs-paolini-what-you-need-to-know-about-the-2025-cincinnati-final, proceeding anyway
+2025-09-23 16:50:09,992 - INFO - Successfully extracted 7985 characters
+2025-09-23 16:50:10,045 - INFO - Progress saved: 5 processed, 33 successful
+2025-09-23 16:50:10,045 - INFO - Processing entry eccac00c-aef2-4aa5-ae97-432da90c9a6a (6/7)
+2025-09-23 16:50:10,045 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFZ4NGlZYjdLeUJYcmlzTFg4djRLQUo2d05DSVNhYUZKTTN5d0s2d1EtSXREemRUSHdrMGM2aGVnVFJZNDNjd2pDMHZyeEU2Q1Zwc0VJaG03UWZkc2htLVotSkVPdU5wS28zbkFmUGNCYTAyVk5zT2VHaG12T0RBT2RrbGdnYlhWMkNJSHVvazZOQjZNRTlj0gGcAUFVX3lxTE15MHhNY2RFWXRNa1hxZHA4WVpZUFM4ZXcwdEJfSjRGcWZYYTM2U05uT3c1RGtfS1pGWGlmRmttZE1PcjZfclIwbjZGR0tVMGM3Q2dWQ2JXUjhiVGF5RWhsclctNElOYkZBdzdER29Fd1RsdE51SG1BdzM2bEg3ZmpOclJpd0RfZXhUSGpYcmN4SzlCcDdUNnVJbWRZRA?oc=5
+2025-09-23 16:50:36,604 - INFO - Resolved to: https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/
+2025-09-23 16:50:36,604 - INFO - Extracting content from: https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/
+2025-09-23 16:50:36,604 - INFO - ====== WebDriver manager ======
+2025-09-23 16:50:39,368 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:50:39,799 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:50:40,194 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:50:41,345 - INFO - Loading page: https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/
+2025-09-23 16:50:46,899 - INFO - Processing consent layer 1/5 for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/
+2025-09-23 16:50:46,949 - INFO - Consent detection for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/: 10 matches, is_consent: True
+2025-09-23 16:50:49,941 - INFO - Clicking ACCEPT element: 'accept all' (pattern: \baccept all\b)
+2025-09-23 16:50:51,985 - INFO - Processing consent layer 2/5 for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/
+2025-09-23 16:50:52,011 - INFO - Consent detection for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/: 10 matches, is_consent: True
+2025-09-23 16:50:57,051 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:50:57,081 - INFO - Consent detection for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/: 10 matches, is_consent: True
+2025-09-23 16:50:57,081 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:50:57,083 - WARNING - Consent handling failed for https://www.etftrends.com/innovative-etfs-channel/new-home-sales-inch-down-0-6-percent-july/, proceeding anyway
+2025-09-23 16:50:59,636 - INFO - Successfully extracted 4324 characters
+2025-09-23 16:50:59,636 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE1fejJRbnRPdUlYdnhQS29Mc3I1UTlXd29fc0J6Tjdfa2ExRXdzd1pXQWxhZFRXb28xTnJnVVVxcEpGTmZ6cjYwZmVmaHdMSE1Ldm1xMnVoME9naE8zUlh0cmZ6dmg2R0ROX3k4VnRvcFNTODZadE95QS1JVGdpTEE?oc=5
+2025-09-23 16:51:08,068 - INFO - Resolved to: https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html
+2025-09-23 16:51:08,068 - INFO - Extracting content from: https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html
+2025-09-23 16:51:08,068 - INFO - ====== WebDriver manager ======
+2025-09-23 16:51:10,862 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:11,330 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:11,722 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:51:12,891 - INFO - Loading page: https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html
+2025-09-23 16:51:16,801 - INFO - Processing consent layer 1/5 for https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html
+2025-09-23 16:51:16,814 - INFO - Consent detection for https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html: 1 matches, is_consent: False
+2025-09-23 16:51:16,814 - INFO - No consent page detected at layer 1
+2025-09-23 16:51:16,820 - INFO - Consent detection for https://www.nytimes.com/2025/07/15/business/cpi-report-inflation-june.html: 1 matches, is_consent: False
+2025-09-23 16:51:19,275 - INFO - Successfully extracted 0 characters
+2025-09-23 16:51:19,276 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXJiaFBjenpIYzRfd044YmF5RjJCVnBnVDBEV0RwdjZINjZkeWliUWhXeElQdk5GdTY4WlpOdjVtNDNZSGEtblNYQmhWRGNMYW90WmlUM2hZN0NFeGN6SDRIYk1nRXc1eDJweTYzUm9IMVBiX2J5RDIyTS1EUnpTYWZaRUhEdGVGdHpsOFJYYXlmcWdITUhiNzZldVpoczl1Smk2Nw?oc=5
+2025-09-23 16:51:22,441 - INFO - Resolved to: https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/
+2025-09-23 16:51:22,441 - INFO - Extracting content from: https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/
+2025-09-23 16:51:22,441 - INFO - ====== WebDriver manager ======
+2025-09-23 16:51:25,174 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:25,543 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:25,852 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:51:27,011 - INFO - Loading page: https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/
+2025-09-23 16:51:30,430 - INFO - Processing consent layer 1/5 for https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/
+2025-09-23 16:51:30,443 - INFO - Consent detection for https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/: 1 matches, is_consent: False
+2025-09-23 16:51:30,443 - INFO - No consent page detected at layer 1
+2025-09-23 16:51:30,449 - INFO - Consent detection for https://www.reuters.com/world/us/us-producer-inflation-heats-up-goods-services-prices-soar-2025-08-14/: 1 matches, is_consent: False
+2025-09-23 16:51:32,938 - INFO - Successfully extracted 0 characters
+2025-09-23 16:51:32,938 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUHRXdGtvMVNtVkNoVnU2a3FOb2RzR182emp3RGVZb0RqM25XZzVMZHNSc3psMkEwUGR2cWs3ZDdoMHZWa0Z3TzdQMVJXbTVvUExyVXFJX2YyMW0wdTQxWHNxOE1oQkVscnJERGYtTjZ3OGRGYUHSAX5BVV95cUxNQUM1LUt4VjJpQnA4eUYwU1pJVUtRZ0pCc2F4VXhXZU1IVjNtSkhjV0p3RFhETnZSVU5NM1ZMU0VwWWxraWctRVJ6WGJrRFpFS2F4S0VITWExRE1fbUZZa01iYVE2eEhuQW45U0U2U2tMbm8tcWZuTVRxU3lzUnc?oc=5
+2025-09-23 16:51:38,434 - INFO - Resolved to: https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/
+2025-09-23 16:51:38,434 - INFO - Extracting content from: https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/
+2025-09-23 16:51:38,436 - INFO - ====== WebDriver manager ======
+2025-09-23 16:51:41,111 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:41,471 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:51:41,825 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:51:42,975 - INFO - Loading page: https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/
+2025-09-23 16:51:48,039 - INFO - Processing consent layer 1/5 for https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/
+2025-09-23 16:51:48,074 - INFO - Consent detection for https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/: 4 matches, is_consent: True
+2025-09-23 16:51:52,416 - WARNING - No consent patterns found at layer 1, may need manual check
+2025-09-23 16:51:52,439 - INFO - Consent detection for https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/: 4 matches, is_consent: True
+2025-09-23 16:51:52,439 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:51:52,442 - WARNING - Consent handling failed for https://theshopmag.com/features/kpi-july-2025-state-of-the-economy/, proceeding anyway
+2025-09-23 16:51:54,858 - INFO - Successfully extracted 7315 characters
+2025-09-23 16:51:54,858 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlMzR09fdE1lNURzdlRfcl9oa2ZwOHdCN3Qxb0JzNERkRi1OOFNLME9DcjljUXVnN0RVRjFJSUpWV3ZGN0h2d1ZrM096N1hISi03VGVLSmZfeE85ZllvMWdfWUVDUVhEbExxNUNtUHdZLTZiNlV4X1FXVmZRaUdiRQ?oc=5
+2025-09-23 16:51:58,369 - INFO - Resolved to: https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/
+2025-09-23 16:51:58,369 - INFO - Extracting content from: https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/
+2025-09-23 16:51:58,369 - INFO - ====== WebDriver manager ======
+2025-09-23 16:52:01,256 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:01,707 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:02,064 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:52:03,217 - INFO - Loading page: https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/
+2025-09-23 16:52:09,533 - INFO - Processing consent layer 1/5 for https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/
+2025-09-23 16:52:09,553 - INFO - Consent detection for https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/: 2 matches, is_consent: True
+2025-09-23 16:52:16,338 - WARNING - No consent patterns found at layer 1, may need manual check
+2025-09-23 16:52:16,380 - INFO - Consent detection for https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/: 2 matches, is_consent: True
+2025-09-23 16:52:16,380 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:52:16,385 - WARNING - Consent handling failed for https://yieldpro.com/2025/07/national-median-rent-nearly-unchanged-in-july/, proceeding anyway
+2025-09-23 16:52:19,271 - INFO - Successfully extracted 4998 characters
+2025-09-23 16:52:19,271 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUJEVkoyX3JxcVYwNFEtWDFkQ2Q2dUJNTEdBUTJ4cEE5WDhLSGw0MklhLTc3X1dEWlVPaGNSU3hSdDF5UG9iT1lvTnlkeUJfQzgxa1hJNTN0RTBNUl9LN1VjakVNMGZtV1JYWkdkaTd0Z2VscWZ3RDdsellIR2ctTQ?oc=5
+2025-09-23 16:52:25,327 - INFO - Resolved to: https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025
+2025-09-23 16:52:25,327 - INFO - Extracting content from: https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025
+2025-09-23 16:52:25,327 - INFO - ====== WebDriver manager ======
+2025-09-23 16:52:28,026 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:28,398 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:28,946 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:52:30,103 - INFO - Loading page: https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025
+2025-09-23 16:52:33,501 - INFO - Processing consent layer 1/5 for https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025
+2025-09-23 16:52:35,328 - INFO - Consent detection for https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025: 1 matches, is_consent: False
+2025-09-23 16:52:35,328 - INFO - No consent page detected at layer 1
+2025-09-23 16:52:35,336 - INFO - Consent detection for https://www.forexfactory.com/news/1355981-us-consumer-price-index-july-2025: 1 matches, is_consent: False
+2025-09-23 16:52:37,785 - INFO - Successfully extracted 162 characters
+2025-09-23 16:52:37,785 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMidkFVX3lxTFA4OW5SOXBndFZEYi16eE5mSWVCS1doVmZJMlZ1cXNtS2dFLTU1bFdkZ2xPeDJCY1lqWW1vMDZoWjBLaGRaSzlwYXlsU0VKWkloS3pTYVpqb0c5clRfcnYyb1haODJ5a3B2TTAzcFZiNmlKa2ZRUkHSAXtBVV95cUxQU29PU3dhaEtYajFYdmRGVzhzTU0wdDlYczlPRE9mUHY4bGV3N1AtMEdlcVF5NC1RVGxlVW1LV3VSbVREYWoydkNUWF92RzgxMTJWOExzaU1VWkhPV2R2N2g0bElYYlZrVFNsNGQ5dlZ0WFdqRk9RUE5lTE0?oc=5
+2025-09-23 16:52:47,223 - INFO - Resolved to: https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:52:47,224 - INFO - Extracting content from: https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:52:47,224 - INFO - ====== WebDriver manager ======
+2025-09-23 16:52:50,050 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:50,447 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:52:50,799 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:52:51,959 - INFO - Loading page: https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:52:57,740 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:52:58,005 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 12 matches, is_consent: True
+2025-09-23 16:53:02,831 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:53:04,924 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:53:05,918 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 11 matches, is_consent: True
+2025-09-23 16:53:19,329 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:53:26,209 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:53:26,450 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 11 matches, is_consent: True
+2025-09-23 16:53:38,038 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:53:43,513 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:53:43,747 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 11 matches, is_consent: True
+2025-09-23 16:53:54,467 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:54:00,007 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html
+2025-09-23 16:54:00,253 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 11 matches, is_consent: True
+2025-09-23 16:54:11,797 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:54:17,840 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html: 11 matches, is_consent: True
+2025-09-23 16:54:17,841 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:54:17,851 - WARNING - Consent handling failed for https://www.cnbc.com/2025/08/12/cpi-inflation-report-july-2025.html, proceeding anyway
+2025-09-23 16:54:20,631 - INFO - Successfully extracted 6362 characters
+2025-09-23 16:54:20,631 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDNaU2UtVk9qMUZBTE9menZlM3dGYmtGUDVNSmlEMm1idjdrZlV6TkVydnNDZWI0QUZmb1VJUDhLV1M0aUNURThIZHZHOVlVOWdNRnZ5aFBCc0N5amRFU3BCVS1Fd2QzbXQtdm9YTjBTb3NQMFlhUDF3V2tzOUpIazgtSDVhU2NELUd3eDRXM3dDS1I4XzFDSNIBngFBVV95cUxOTk9Ub3N3bnBfNkpjV0hRRWcxN0U5WnlIR1ExN1A1c2NRazhva29rdWdSUWtCMWtaT3ZYV29ocUFIZkhNQjFHeVQzY0tOVEdLSC04LVN0aFhjV0t5U3ctTWxULTBiZy1tVHd1aVhCU0lmcW1GLTVQX2duRnQ4OVZHSGpoaWQ4cnMyYWhYVHZMZjE2aXR3cXhYY3VYME5Ydw?oc=5
+2025-09-23 16:54:28,738 - INFO - Resolved to: https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:54:28,738 - INFO - Extracting content from: https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:54:28,738 - INFO - ====== WebDriver manager ======
+2025-09-23 16:54:31,409 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:54:31,760 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:54:32,125 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:54:33,251 - INFO - Loading page: https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:54:39,184 - INFO - Processing consent layer 1/5 for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:54:39,440 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 12 matches, is_consent: True
+2025-09-23 16:54:42,564 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 16:54:44,660 - INFO - Processing consent layer 2/5 for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:54:45,675 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 11 matches, is_consent: True
+2025-09-23 16:54:57,427 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:55:04,480 - INFO - Processing consent layer 3/5 for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:55:04,698 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 11 matches, is_consent: True
+2025-09-23 16:55:15,843 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:55:22,138 - INFO - Processing consent layer 4/5 for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:55:22,424 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 11 matches, is_consent: True
+2025-09-23 16:55:33,467 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:55:39,130 - INFO - Processing consent layer 5/5 for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html
+2025-09-23 16:55:39,361 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 11 matches, is_consent: True
+2025-09-23 16:55:50,949 - INFO - Clicking MANAGE element: 'ad choices' (pattern: \bchoices?\b)
+2025-09-23 16:55:56,984 - INFO - Consent detection for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html: 11 matches, is_consent: True
+2025-09-23 16:55:56,985 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:55:56,993 - WARNING - Consent handling failed for https://www.cnbc.com/2025/08/12/heres-the-inflation-breakdown-for-july-2025-in-one-chart.html, proceeding anyway
+2025-09-23 16:55:59,828 - INFO - Successfully extracted 6258 characters
+2025-09-23 16:55:59,829 - INFO - Processing entry 812316c8-fa0d-4227-80bd-c3a1b1c8ea07 (7/7)
+2025-09-23 16:55:59,829 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWNvb0xyYjJLZ1J1eFZYMWZrMzlVaXB6b0pKX0tIS3JIYTdqd1NaSmR5MHRfUGtCdVJDdElyMnkzUy1hcS1LR0ZzbThtc0ZmRDdpZE9DOVdORFdDUFdfMmVvVXVvVXF2Q1hUdURKSXBwOWloN2xabGhUa2RGaDlRTmJ0VVd1Wk9BVWotMnYtZ29YVngyR19CcEhDb1I0bGZPSVRENFJDbUdxcDJ4eVh0MlRn?oc=5
+2025-09-23 16:56:26,829 - INFO - Resolved to: https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275
+2025-09-23 16:56:26,829 - INFO - Extracting content from: https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275
+2025-09-23 16:56:26,829 - INFO - ====== WebDriver manager ======
+2025-09-23 16:56:29,546 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:56:29,967 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:56:30,328 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:56:31,664 - INFO - Loading page: https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275
+2025-09-23 16:56:35,726 - INFO - Processing consent layer 1/5 for https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275
+2025-09-23 16:56:35,742 - INFO - Consent detection for https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275: 1 matches, is_consent: False
+2025-09-23 16:56:35,742 - INFO - No consent page detected at layer 1
+2025-09-23 16:56:35,751 - INFO - Consent detection for https://www.politico.com/live-updates/2025/04/28/congress/big-six-budget-negotiators-set-to-meet-monday-00312275: 1 matches, is_consent: False
+2025-09-23 16:56:38,129 - INFO - Successfully extracted 154 characters
+2025-09-23 16:56:38,129 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak5pNUxteElocnJFSXFfWnJsS0RkdUtvTXNyX01wcW5xZE1yODFsRGFUMk52RVZzVWViSG1Fb0xSODlQTmNnMUFONS1QZmFKeDJpQXVGcjlPVWZxMTdQMTNfTjExTU5iWHN0TWRkM0dPX0JjUzVWQnRPY2l4Qlo0UHlIcEUzSzl2bUNTeUhmR3AxQ1JZdDR4TGRxRVF1SFg0WGxHcXJoNHoyZ9IBrwFBVV95cUxOQjJnN1JYQkY1a0V4OUxadjhxNld0Mm9GU1gwV2VYMy1aMFd0Tzh0NU9wank1cGVhM3pmeVBGeWhHMF8wd2RVY3NPWF9iVzd3ZDBiUUdwX3huX19SSFhuZ1Y4WXpOLWpXTVc3SnF3LW9Uc0ZVQldsYjRWSFpCOUhPMXZlWS1adm42Z3MzM0FvN2F2cUJDdW9UMGQwU2t6TGR2ODZDWWZQNm1uZzNQTUln?oc=5
+2025-09-23 16:56:49,920 - INFO - Resolved to: https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962
+2025-09-23 16:56:49,920 - INFO - Extracting content from: https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962
+2025-09-23 16:56:49,920 - INFO - ====== WebDriver manager ======
+2025-09-23 16:56:52,510 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:56:52,950 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:56:53,315 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:56:54,470 - INFO - Loading page: https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962
+2025-09-23 16:57:01,689 - INFO - Processing consent layer 1/5 for https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962
+2025-09-23 16:57:02,301 - INFO - Consent detection for https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962: 5 matches, is_consent: True
+2025-09-23 16:57:09,622 - WARNING - No consent patterns found at layer 1, may need manual check
+2025-09-23 16:57:09,737 - INFO - Consent detection for https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962: 5 matches, is_consent: True
+2025-09-23 16:57:09,738 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:57:09,745 - WARNING - Consent handling failed for https://abcnews.go.com/International/trump-inauguration-putin-other-world-leaders-react/story?id=117889962, proceeding anyway
+2025-09-23 16:57:12,853 - INFO - Successfully extracted 8681 characters
+2025-09-23 16:57:12,853 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkdlcmU0cWhmanpxVWV2QktMeVAwRUZjWGJuNEpkLV9peTM0TmV2a1NJZDVfZG1fdlpDbHh5M3loeXo1aTJoeXFRSHFwTldEZjlRTzNoeGxQYWdzYnZxWUhlemJxVjFmSE5xdEx5Vl9QQUlTOFNhZUljUy1iM1hJaHRFS0ZRWjMzNTl4TU5lYVBrNWJPdGFURWVBWndUUWdUMmVCSHUydTZmUEZyTGlYVlJkRW5odmZr?oc=5
+2025-09-23 16:57:23,107 - INFO - Resolved to: https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says
+2025-09-23 16:57:23,107 - INFO - Extracting content from: https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says
+2025-09-23 16:57:23,107 - INFO - ====== WebDriver manager ======
+2025-09-23 16:57:25,766 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:57:26,259 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:57:26,769 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:57:27,917 - INFO - Loading page: https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says
+2025-09-23 16:57:37,739 - INFO - Processing consent layer 1/5 for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says
+2025-09-23 16:57:37,837 - INFO - Consent detection for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says: 8 matches, is_consent: True
+2025-09-23 16:57:55,828 - INFO - Clicking MANAGE element: 'manage options' (pattern: \bmanage\b)
+2025-09-23 16:58:04,839 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:58:06,930 - INFO - Processing consent layer 2/5 for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says
+2025-09-23 16:58:07,002 - INFO - Consent detection for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says: 5 matches, is_consent: True
+2025-09-23 16:58:12,493 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:58:12,553 - INFO - Consent detection for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says: 5 matches, is_consent: True
+2025-09-23 16:58:12,554 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:58:12,558 - WARNING - Consent handling failed for https://www.straitstimes.com/world/europe/norway-to-meet-5-nato-goal-on-defence-security-spending-prime-minister-says, proceeding anyway
+2025-09-23 16:58:15,391 - INFO - Successfully extracted 3509 characters
+2025-09-23 16:58:15,393 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiqANBVV95cUxNemdXN1pCNFRaUFdtNURFbjg2WGh2eVJLT2NkYVVRTGd6bFl3TEhCWkd2LW12Uko2OTFHeXRWUzJNenZhX201SW56SEYtTkdST0dzRlhsdUloeXV3U2RiYjVNR0lIMS1EQlR6ZUkxb1NJVFoxOUc0OUM2X0s1UWxkNjZEUDJCUFVLVTJkS2xNOWxYU3hNV1RfVE1taXEyR19CUFNOUG9NNXlYWGc3d3hWdEJOU0p2RWEyU2xKZHAxTlFGYU10Y01Cc0RPLVFfM28zZndwZlI4MFdwYnA2NENrOU1SV0FGMjNlWXAxZ3lrcEF2NXM3LVBBbk9LZHBPTHdOeE03bWVzMVg1dXVjMFJtTUVORFpGU2tUZmZUUnZrS2pJZ29VY1ZxQ2d1NXZGOUpodmlLbHZkMWZjTE5fYUFfT0xTZndIV0hEc1J3aUxVcmVTUTk2NmFENmFuYkJzeC1sN3VPWmdVdTdFWVhlOHN3cHYyMEd2Tmx4UnhHSkZhYTRTUl8zWVBpeGRpeVRLVGJ2cjdvMDc3SzNvVUp3YjdjYXZpZXBKQ1Y30gGuA0FVX3lxTFBIVmlEek9XUlBVM0NucVdWdnA3alB5QWlXTnBJLWtlQ3l0NzQwZWhkaG1PaDRmQjVKNUVwX2xXbm43T1VNcEI3cXhFVU9ESXJnQ1lmc1dIZDVRbzRjTV9uZ0NoOFM0WTVwSWZxSHZHeTJ5TjM3bTZyRmcteU9walRZems3YlFVRXJ5YUJFdU9xUjVpNmluZkREMmlURndVc2tUOWV4U18zLXBrQlN4MlBwTW1oVnlnbmhlZEhXMWZSdFhOdFlOczBQVy1ibFpicjh1dkFwbTJyaG5NSlhwYnNidGk4ZUlHZ0JaWlFhUVNLdWJPUEJXbkFpTW15UHN0SWNPQ01raWs2aE1BcVFlT0pBOHdXd0x6QlFfWTB2cnptMUxFRmNkVk9wUk9qZHdFVGdiTDJMQmhIb3RPMlNFM1h2TVdTaHJpWHFOQ285dFI5T3lpSlFtMlVIR0NaRmNIZjlsUTFqQWpqTk1VLUdZdDFDMWE5MUxjZWZuMjBuWWxKQVdLOGpGMk1TV1pXUDRwNkljelQ4VEVDX0F4bHpUMVI2VnFqZ05oU0RnRDlLUHc?oc=5
+2025-09-23 16:58:42,091 - INFO - Resolved to: https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr
+2025-09-23 16:58:42,092 - INFO - Extracting content from: https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr
+2025-09-23 16:58:42,092 - INFO - ====== WebDriver manager ======
+2025-09-23 16:58:44,799 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:58:45,122 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 16:58:45,540 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 16:58:46,719 - INFO - Loading page: https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr
+2025-09-23 16:58:53,659 - INFO - Processing consent layer 1/5 for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr
+2025-09-23 16:58:53,738 - INFO - Consent detection for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr: 8 matches, is_consent: True
+2025-09-23 16:59:19,938 - INFO - Clicking MANAGE element: 'manage options' (pattern: \bmanage\b)
+2025-09-23 16:59:31,453 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 16:59:33,663 - INFO - Processing consent layer 2/5 for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr
+2025-09-23 16:59:33,879 - INFO - Consent detection for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr: 5 matches, is_consent: True
+2025-09-23 16:59:49,164 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 16:59:49,219 - INFO - Consent detection for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr: 5 matches, is_consent: True
+2025-09-23 16:59:49,219 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 16:59:49,227 - WARNING - Consent handling failed for https://economictimes.indiatimes.com/news/newsblogs/india-breaking-news-live-updates-jd-vance-usha-vance-india-visit-congress-save-constitution-campaign-pm-modi-rahul-gandhi-sonia-gandhi-national-herald-case-waqf-board-supreme-court-trump-us-trade-russia-ukraine-war-easter-ceasefire/liveblog/120468111.cms?from=mdr, proceeding anyway
+2025-09-23 16:59:52,008 - INFO - Successfully extracted 100 characters
+2025-09-23 16:59:52,008 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxPa205aHI1dXpKQ0xtMFI1UFBfb2laX3ZKYmpGUlBtNWc4d1RLb2paMlQ5SUhWbGFFbDVIbWI1WlZRU0dXU0I3R3RYSjhSdGIwSk1QZlZnWFpwUTZydFlqaFFFWGhDQUVJN3NmNkdUdm5nak1JcDlZdE1kWlp1MmZHcFlMS0JuVEduT2IyQzZsZnV4OE0?oc=5
+2025-09-23 16:59:57,271 - INFO - Resolved to: https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals
+2025-09-23 16:59:57,271 - INFO - Extracting content from: https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals
+2025-09-23 16:59:57,271 - INFO - ====== WebDriver manager ======
+2025-09-23 17:00:00,035 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:00:00,370 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:00:00,761 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 17:00:01,998 - INFO - Loading page: https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals
+2025-09-23 17:00:07,810 - INFO - Processing consent layer 1/5 for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals
+2025-09-23 17:00:07,846 - INFO - Consent detection for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals: 4 matches, is_consent: True
+2025-09-23 17:00:10,783 - INFO - Clicking REJECT element: 'reject' (pattern: \breject\b)
+2025-09-23 17:00:12,791 - INFO - Processing consent layer 2/5 for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals
+2025-09-23 17:00:12,835 - INFO - Consent detection for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals: 3 matches, is_consent: True
+2025-09-23 17:00:21,977 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 17:00:22,020 - INFO - Consent detection for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals: 3 matches, is_consent: True
+2025-09-23 17:00:22,020 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 17:00:22,026 - WARNING - Consent handling failed for https://www.thebulwark.com/p/when-will-trump-dump-pete-hegseth-defense-secretary-scandals, proceeding anyway
+2025-09-23 17:00:24,467 - INFO - Successfully extracted 15307 characters
+2025-09-23 17:00:24,467 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiywFBVV95cUxNTy1NdWNqSzJiM09wRUFNMDdLYUpRdUlaWGdQNE4zUGV6aThjUHRxLXdTTnpfNFA5VTdzd29aZzIzam1ma1N6WkRzUDlJUl9FTWVkWmZkN0Z6TzZUcnY5bEVNU0RWZTdTQUVWWEkzaDFuR1NyOEtWSUJwN1ZGMXMyVnhtbGI3dlRGcW5keU84X0NVTFNRd2Z0ZnR4WDRYVzhsN2ktbk5idXBzQmJaRVlzNXhRS0RLb1lWMk1rZ2JSSnF3QXBFbGRGMk1Eaw?oc=5
+2025-09-23 17:00:30,050 - INFO - Resolved to: https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:30,050 - INFO - Extracting content from: https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:30,051 - INFO - ====== WebDriver manager ======
+2025-09-23 17:00:32,882 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:00:33,250 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:00:33,730 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 17:00:34,878 - INFO - Loading page: https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:38,821 - INFO - Processing consent layer 1/5 for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:38,858 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 6 matches, is_consent: True
+2025-09-23 17:00:46,627 - INFO - Clicking MANAGE element: 'more options' (pattern: \boptions\b)
+2025-09-23 17:00:52,253 - INFO - Clicking SAVE element: 'accept all' (pattern: \baccept(?: & close)?\b)
+2025-09-23 17:00:54,317 - INFO - Processing consent layer 2/5 for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:54,342 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 8 matches, is_consent: True
+2025-09-23 17:00:56,710 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 17:00:58,761 - INFO - Processing consent layer 3/5 for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:00:58,789 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 8 matches, is_consent: True
+2025-09-23 17:01:01,675 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 17:01:03,756 - INFO - Processing consent layer 4/5 for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:01:03,781 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 8 matches, is_consent: True
+2025-09-23 17:01:06,189 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 17:01:08,246 - INFO - Processing consent layer 5/5 for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975
+2025-09-23 17:01:08,275 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 8 matches, is_consent: True
+2025-09-23 17:01:10,699 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 17:01:12,799 - INFO - Consent detection for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975: 8 matches, is_consent: True
+2025-09-23 17:01:12,799 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 17:01:12,802 - WARNING - Consent handling failed for https://www.sciencenorway.no/china-politics-security/top-politicians-are-not-allowed-to-have-tiktok-on-their-phones-but-why/2176975, proceeding anyway
+2025-09-23 17:01:15,312 - INFO - Successfully extracted 12458 characters
+2025-09-23 17:01:15,312 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxOSHVPVXhyVU9fTnppV2JkUmY5UTAtMzY0a1JKY0dZSmFQdnlvbm1nOFR0R2NJekU2aFlFLU9rcWxnY1NRUTVubldreVgtYWczN2o0XzBMS3BmTS1oZk5WV29LdlNWbXQ2MHFtZWh2T3QzYWc1REFmQnlzVE5oRFpiLVRDRFdPbmdGNGZBRnlmQ3hHR2tPVlpRRE1CbHMtRTRIUW44?oc=5
+2025-09-23 17:01:42,066 - INFO - Resolved to: https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757
+2025-09-23 17:01:42,067 - INFO - Extracting content from: https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757
+2025-09-23 17:01:42,067 - INFO - ====== WebDriver manager ======
+2025-09-23 17:01:44,856 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:01:45,194 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:01:45,519 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 17:01:46,673 - INFO - Loading page: https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757
+2025-09-23 17:01:50,678 - INFO - Processing consent layer 1/5 for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757
+2025-09-23 17:01:50,722 - INFO - Consent detection for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757: 8 matches, is_consent: True
+2025-09-23 17:01:52,204 - INFO - Clicking REJECT element: 'reject all' (pattern: \breject all\b)
+2025-09-23 17:01:54,254 - INFO - Processing consent layer 2/5 for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757
+2025-09-23 17:01:54,308 - INFO - Consent detection for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757: 8 matches, is_consent: True
+2025-09-23 17:02:02,599 - WARNING - No consent patterns found at layer 2, may need manual check
+2025-09-23 17:02:02,679 - INFO - Consent detection for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757: 8 matches, is_consent: True
+2025-09-23 17:02:02,680 - WARNING - Still on consent page after 5 layers, adding to manual check
+2025-09-23 17:02:02,690 - WARNING - Consent handling failed for https://people.com/king-harald-crown-princess-mette-marit-norway-host-president-barack-obama-11733757, proceeding anyway
+2025-09-23 17:02:05,866 - INFO - Successfully extracted 3071 characters
+2025-09-23 17:02:05,866 - INFO - Resolving URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHRoRzh3MXN3LWNaXzVWVWU2UFliZmowdEIyaGdpQ1ZmRFhoY3h6UEZQUExpQzRHeEVsQjNXdmRFdmZ2d0RwR3Y1WVctWGMxM0JXTHBkbnhRNV9oenNFak9fNGEzODZrTUtQeVFITzVFNmV5aktOQUtOdy1GVjhmeEZ4TWJNdzVJWE5wcER3dUF5QQ?oc=5
+2025-09-23 17:02:12,742 - INFO - Resolved to: https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/
+2025-09-23 17:02:12,743 - INFO - Extracting content from: https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/
+2025-09-23 17:02:12,743 - INFO - ====== WebDriver manager ======
+2025-09-23 17:02:15,416 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:02:15,718 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 17:02:16,045 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 17:02:17,245 - INFO - Loading page: https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/
+2025-09-23 17:02:22,099 - INFO - Processing consent layer 1/5 for https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/
+2025-09-23 17:02:22,115 - INFO - Consent detection for https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/: 1 matches, is_consent: False
+2025-09-23 17:02:22,115 - INFO - No consent page detected at layer 1
+2025-09-23 17:02:22,122 - INFO - Consent detection for https://247wallst.com/special-report/2023/05/29/the-most-disliked-world-leaders-in-2023/: 1 matches, is_consent: False
+2025-09-23 17:02:24,739 - INFO - Successfully extracted 148 characters
+2025-09-23 17:02:25,752 - INFO - Batch 1 processing complete!
+2025-09-23 17:02:25,752 - INFO - Total processed: 7
+2025-09-23 17:02:25,752 - INFO - Successful extractions: 49
+2025-09-23 17:02:25,752 - INFO - Errors: 3
+2025-09-23 17:02:25,752 - INFO - Skipped: 0
+2025-09-23 17:02:25,752 - INFO - Results saved to: frs_data/processed/frs_INTEGRATED_batch_1_20250923_160120.json
+2025-09-23 17:02:25,759 - INFO - Processing complete! Output saved to: frs_data/processed/frs_INTEGRATED_batch_1_20250923_160120.json

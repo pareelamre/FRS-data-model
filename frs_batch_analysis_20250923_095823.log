@@ -1,0 +1,116 @@
+2025-09-23 09:58:23,157 - INFO - 🔍 Starting comprehensive batch analysis...
+2025-09-23 09:58:23,160 - INFO - 📊 Found 81 batch files to analyze
+2025-09-23 09:58:23,160 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_10_20250923_082608.json
+2025-09-23 09:58:23,165 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_11_20250923_082727.json
+2025-09-23 09:58:23,169 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_12_20250923_082848.json
+2025-09-23 09:58:23,174 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_13_20250923_083001.json
+2025-09-23 09:58:23,178 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_14_20250923_083114.json
+2025-09-23 09:58:23,181 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_15_20250923_083232.json
+2025-09-23 09:58:23,185 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_16_20250923_083338.json
+2025-09-23 09:58:23,188 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_17_20250923_083450.json
+2025-09-23 09:58:23,193 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_18_20250923_083606.json
+2025-09-23 09:58:23,197 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_19_20250923_083719.json
+2025-09-23 09:58:23,200 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_1_20250923_020455.json
+2025-09-23 09:58:23,252 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_20_20250923_083835.json
+2025-09-23 09:58:23,255 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_21_20250923_083944.json
+2025-09-23 09:58:23,260 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_22_20250923_084103.json
+2025-09-23 09:58:23,264 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_23_20250923_084222.json
+2025-09-23 09:58:23,268 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_24_20250923_084327.json
+2025-09-23 09:58:23,271 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_25_20250923_084441.json
+2025-09-23 09:58:23,274 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_26_20250923_084600.json
+2025-09-23 09:58:23,278 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_27_20250923_084714.json
+2025-09-23 09:58:23,282 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_28_20250923_084828.json
+2025-09-23 09:58:23,286 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_29_20250923_084941.json
+2025-09-23 09:58:23,291 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_2_20250923_041614.json
+2025-09-23 09:58:23,319 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_30_20250923_085050.json
+2025-09-23 09:58:23,323 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_31_20250923_085149.json
+2025-09-23 09:58:23,327 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_32_20250923_085303.json
+2025-09-23 09:58:23,331 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_33_20250923_085415.json
+2025-09-23 09:58:23,335 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_34_20250923_085528.json
+2025-09-23 09:58:23,338 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_35_20250923_085644.json
+2025-09-23 09:58:23,342 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_36_20250923_085803.json
+2025-09-23 09:58:23,346 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_37_20250923_085915.json
+2025-09-23 09:58:23,350 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_38_20250923_090030.json
+2025-09-23 09:58:23,353 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_39_20250923_090141.json
+2025-09-23 09:58:23,357 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_3_20250923_071244.json
+2025-09-23 09:58:23,361 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_40_20250923_090249.json
+2025-09-23 09:58:23,367 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_41_20250923_090354.json
+2025-09-23 09:58:23,371 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_42_20250923_090501.json
+2025-09-23 09:58:23,375 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_43_20250923_090619.json
+2025-09-23 09:58:23,380 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_44_20250923_090737.json
+2025-09-23 09:58:23,383 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_45_20250923_090827.json
+2025-09-23 09:58:23,386 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_46_20250923_090921.json
+2025-09-23 09:58:23,389 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_47_20250923_091035.json
+2025-09-23 09:58:23,393 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_48_20250923_091143.json
+2025-09-23 09:58:23,396 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_49_20250923_091257.json
+2025-09-23 09:58:23,400 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_4_20250923_081829.json
+2025-09-23 09:58:23,403 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_50_20250923_091409.json
+2025-09-23 09:58:23,407 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_51_20250923_091531.json
+2025-09-23 09:58:23,412 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_52_20250923_091649.json
+2025-09-23 09:58:23,416 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_53_20250923_091814.json
+2025-09-23 09:58:23,419 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_54_20250923_091935.json
+2025-09-23 09:58:23,423 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_55_20250923_092052.json
+2025-09-23 09:58:23,428 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_56_20250923_092151.json
+2025-09-23 09:58:23,431 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_57_20250923_092303.json
+2025-09-23 09:58:23,434 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_58_20250923_092417.json
+2025-09-23 09:58:23,438 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_59_20250923_092521.json
+2025-09-23 09:58:23,442 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_5_20250923_081950.json
+2025-09-23 09:58:23,447 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_60_20250923_092637.json
+2025-09-23 09:58:23,451 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_61_20250923_092750.json
+2025-09-23 09:58:23,455 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_62_20250923_092910.json
+2025-09-23 09:58:23,459 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_63_20250923_093030.json
+2025-09-23 09:58:23,463 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_64_20250923_093136.json
+2025-09-23 09:58:23,466 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_65_20250923_093251.json
+2025-09-23 09:58:23,469 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_66_20250923_093405.json
+2025-09-23 09:58:23,474 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_67_20250923_093518.json
+2025-09-23 09:58:23,478 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_68_20250923_093636.json
+2025-09-23 09:58:23,481 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_69_20250923_093740.json
+2025-09-23 09:58:23,484 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_6_20250923_082104.json
+2025-09-23 09:58:23,488 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_70_20250923_093850.json
+2025-09-23 09:58:23,491 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_71_20250923_094004.json
+2025-09-23 09:58:23,495 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_72_20250923_094119.json
+2025-09-23 09:58:23,498 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_73_20250923_094236.json
+2025-09-23 09:58:23,502 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_74_20250923_094352.json
+2025-09-23 09:58:23,506 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_75_20250923_094513.json
+2025-09-23 09:58:23,510 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_76_20250923_094619.json
+2025-09-23 09:58:23,513 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_77_20250923_094729.json
+2025-09-23 09:58:23,516 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_78_20250923_094846.json
+2025-09-23 09:58:23,519 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_79_20250923_095005.json
+2025-09-23 09:58:23,523 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_7_20250923_082223.json
+2025-09-23 09:58:23,527 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_80_20250923_095130.json
+2025-09-23 09:58:23,531 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_81_20250923_095154.json
+2025-09-23 09:58:23,533 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_8_20250923_082339.json
+2025-09-23 09:58:23,536 - INFO - 📄 Analyzing batch file: frs_OXYLABS_batch_9_20250923_082449.json
+2025-09-23 09:58:23,540 - INFO - 
+================================================================================
+2025-09-23 09:58:23,540 - INFO - 📊 FRS BATCH ANALYSIS SUMMARY
+2025-09-23 09:58:23,540 - INFO - ================================================================================
+2025-09-23 09:58:23,541 - INFO - 📁 Total batch files analyzed: 81
+2025-09-23 09:58:23,541 - INFO - 📄 Total entries processed: 562
+2025-09-23 09:58:23,541 - INFO - 🔗 Total evidence URLs: 4096
+2025-09-23 09:58:23,541 - INFO - 
+📈 EXTRACTION STATISTICS:
+2025-09-23 09:58:23,542 - INFO - ✅ Successful extractions: 83 (2.0%)
+2025-09-23 09:58:23,542 - INFO - 🚨 Consent page failures: 4006 (97.8%)
+2025-09-23 09:58:23,542 - INFO - ❌ Other failures: 0
+2025-09-23 09:58:23,542 - INFO - 📝 Empty content: 7
+2025-09-23 09:58:23,542 - INFO - 🎯 Good extractions: 83
+2025-09-23 09:58:23,543 - INFO - 
+🎯 ENTRY CATEGORIZATION:
+2025-09-23 09:58:23,543 - INFO - ✅ Entries with good extractions: 11 (2.0%)
+2025-09-23 09:58:23,543 - INFO - 🚨 Entries affected by consent pages: 551 (98.0%)
+2025-09-23 09:58:23,543 - INFO - ❌ Completely failed entries: 0
+2025-09-23 09:58:23,543 - INFO - 
+💡 RECOMMENDATIONS:
+2025-09-23 09:58:23,543 - INFO - 🚨 HIGH consent page failure rate detected!
+2025-09-23 09:58:23,543 - INFO -    → Use the enhanced extractor with consent detection
+2025-09-23 09:58:23,544 - INFO -    → Re-process consent-affected entries
+2025-09-23 09:58:23,544 - INFO - ⚠️ Low overall success rate detected
+2025-09-23 09:58:23,544 - INFO -    → Consider using different extraction strategies
+2025-09-23 09:58:23,544 - INFO -    → Check for network or rate limiting issues
+2025-09-23 09:58:23,544 - INFO - ================================================================================
+2025-09-23 09:58:23,654 - INFO - 📊 Analysis report saved: frs_batch_analysis_report_20250923_095823.json
+2025-09-23 09:58:23,654 - INFO - 🚨 Consent page entries saved: frs_consent_page_affected_entries_20250923_095823.json
+2025-09-23 09:58:23,654 - INFO - ✅ Good entries summary saved: frs_successful_entries_summary_20250923_095823.json
+2025-09-23 09:58:23,654 - INFO - 
+🎉 Batch analysis completed successfully!

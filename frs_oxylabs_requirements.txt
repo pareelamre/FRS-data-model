@@ -1,0 +1,18 @@
+# Requirements for FRS Oxylabs Google News Content Extractor
+# Install with: pip install -r frs_oxylabs_requirements.txt
+
+# HTTP and web scraping
+httpx>=0.25.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Browser automation (for fallback)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Data processing
+pydantic>=2.5.0
+typing-extensions>=4.8.0
+
+# Additional utilities
+python-dateutil>=2.8.2

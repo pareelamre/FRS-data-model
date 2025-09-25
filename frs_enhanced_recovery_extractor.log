@@ -1,0 +1,44 @@
+2025-09-23 12:44:47,930 - INFO - 🚀 Starting Enhanced FRS Recovery Extractor
+2025-09-23 12:44:47,931 - INFO - 📂 Loading progress from: foreal/frs/data/processed/frs_enhanced_oxylabs_progress_20250923_124029.json
+2025-09-23 12:44:48,099 - INFO - 📂 Loaded progress: 1098 entries remaining, 12 already processed
+2025-09-23 12:44:48,099 - INFO - 🔄 Resuming from batch 2
+2025-09-23 12:44:48,100 - INFO - 🎯 Processing 1098 remaining entries
+2025-09-23 12:44:48,100 - INFO - ====== WebDriver manager ======
+2025-09-23 12:44:51,204 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 12:44:51,704 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 12:44:52,091 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 12:44:53,456 - INFO - ✅ Enhanced browser setup completed successfully
+2025-09-23 12:44:53,456 - INFO - 🔄 Processing Batch 2, 7 entries
+2025-09-23 12:44:53,456 - INFO - 📋 Processing Entry 1/7: 9a860b68-0a8a-4454-bc0e-a7cc4a120a13
+2025-09-23 12:44:53,457 - INFO - 🔍 Processing 8 evidence URLs for entry 9a860b68-0a8a-4454-bc0e-a7cc4a120a13
+2025-09-23 12:44:53,457 - INFO - 📄 Processing evidence 1/8: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5
+2025-09-23 12:44:53,457 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5 (Attempt 1/3)
+2025-09-23 12:44:57,309 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:44:57,310 - WARNING - ⚠️ Consent page detected, retrying attempt 2
+2025-09-23 12:45:02,963 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5 (Attempt 2/3)
+2025-09-23 12:45:06,333 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:45:06,333 - WARNING - ⚠️ Consent page detected, retrying attempt 3
+2025-09-23 12:45:09,641 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVzVPcTk4VWN6c2JrTVdlMVdIaUd5azJ3dENka2QwVVlPc0JHSkQ5amhhUFdPaTZSNzEtSFRKQWszb1ZIdVhqR3lCbVFIYUlxVnp0VmxYM0pKNG01YWhnVTFrT0NtOUU?oc=5 (Attempt 3/3)
+2025-09-23 12:45:12,672 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:45:12,673 - ERROR - ❌ All 3 attempts failed due to consent pages
+2025-09-23 12:45:12,673 - WARNING - ❌ Failed to extract content: All 3 extraction attempts failed
+2025-09-23 12:45:14,645 - INFO - 📄 Processing evidence 2/8: https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1FIVXRDZFR1RU1XNU8zVG9IVTliX3NTdHc5X2E1c0VSQzlKWS1VSWFFSXRqelJXMGdvZ0ZnZHZWZ2VoNFJidURNMWduM2Z2MHlRT1VoX3VYQmtRclZHWElUcGcyRlpHZnJBX1JjaXcyTGhlZlZCSnVSdXI2d0hHWA?oc=5
+2025-09-23 12:45:14,645 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1FIVXRDZFR1RU1XNU8zVG9IVTliX3NTdHc5X2E1c0VSQzlKWS1VSWFFSXRqelJXMGdvZ0ZnZHZWZ2VoNFJidURNMWduM2Z2MHlRT1VoX3VYQmtRclZHWElUcGcyRlpHZnJBX1JjaXcyTGhlZlZCSnVSdXI2d0hHWA?oc=5 (Attempt 1/3)
+2025-09-23 12:45:17,635 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:45:17,636 - WARNING - ⚠️ Consent page detected, retrying attempt 2
+2025-09-23 12:45:20,814 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1FIVXRDZFR1RU1XNU8zVG9IVTliX3NTdHc5X2E1c0VSQzlKWS1VSWFFSXRqelJXMGdvZ0ZnZHZWZ2VoNFJidURNMWduM2Z2MHlRT1VoX3VYQmtRclZHWElUcGcyRlpHZnJBX1JjaXcyTGhlZlZCSnVSdXI2d0hHWA?oc=5 (Attempt 2/3)
+2025-09-23 12:45:24,941 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:45:24,942 - WARNING - ⚠️ Consent page detected, retrying attempt 3
+2025-09-23 12:45:28,075 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1FIVXRDZFR1RU1XNU8zVG9IVTliX3NTdHc5X2E1c0VSQzlKWS1VSWFFSXRqelJXMGdvZ0ZnZHZWZ2VoNFJidURNMWduM2Z2MHlRT1VoX3VYQmtRclZHWElUcGcyRlpHZnJBX1JjaXcyTGhlZlZCSnVSdXI2d0hHWA?oc=5 (Attempt 3/3)
+2025-09-23 12:45:32,383 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 consent indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:45:32,383 - ERROR - ❌ All 3 attempts failed due to consent pages
+2025-09-23 12:45:32,384 - WARNING - ❌ Failed to extract content: All 3 extraction attempts failed
+2025-09-23 12:45:33,611 - INFO - 📄 Processing evidence 3/8: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREhmLVBVTHY4aWtoMjd6amRTV1ZMVjAtUjNfeDk0WEFHa0wtakVDbWtoRF9wbHc2dlFveVlYRUlkakFiLWNSaU9ONEE4dmp6eHlOVkhhcGdWYjdoU3NSYmdHRHJZT2JLV05PWE9lOE5MNVBGbVpZUlFKZkxObXZSR1VHWE1hVkEtTnNxdkRQbnlCaTFnRFRwVHNEU001OE11ZFV6bzFWaXBrbWxnSktWNlFrTEZUZ3MwRGRCRTUwWEFRdWhnb3VQTVVMaUM3ZExJTjVfQ1VsZVdITHlwaFFR?oc=5
+2025-09-23 12:45:33,612 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREhmLVBVTHY4aWtoMjd6amRTV1ZMVjAtUjNfeDk0WEFHa0wtakVDbWtoRF9wbHc2dlFveVlYRUlkakFiLWNSaU9ONEE4dmp6eHlOVkhhcGdWYjdoU3NSYmdHRHJZT2JLV05PWE9lOE5MNVBGbVpZUlFKZkxObXZSR1VHWE1hVkEtTnNxdkRQbnlCaTFnRFRwVHNEU001OE11ZFV6bzFWaXBrbWxnSktWNlFrTEZUZ3MwRGRCRTUwWEFRdWhnb3VQTVVMaUM3ZExJTjVfQ1VsZVdITHlwaFFR?oc=5 (Attempt 1/3)
+2025-09-23 12:45:35,820 - INFO - ⏹️ Recovery extraction interrupted by user
+2025-09-23 12:45:35,996 - INFO - 💾 Progress saved: 1091 entries remaining
+2025-09-23 12:45:40,081 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000016FB0752270>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/a65451f009695a8668620a59bbc584be
+2025-09-23 12:45:44,168 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000016FAC8A6210>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/a65451f009695a8668620a59bbc584be
+2025-09-23 12:45:48,269 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000016FB07260D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/a65451f009695a8668620a59bbc584be
+2025-09-23 12:45:52,380 - INFO - 🔧 Browser closed successfully
+2025-09-23 12:45:52,380 - INFO - 🔧 Cleanup completed

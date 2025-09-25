@@ -1,0 +1,52 @@
+2025-09-23 12:48:01,637 - INFO - 🚀 Starting Consent Bypass Extractor from Batch 2
+2025-09-23 12:48:01,638 - INFO - 📂 Loading progress from: foreal/frs/data/processed/frs_enhanced_oxylabs_progress_20250923_124029.json
+2025-09-23 12:48:01,727 - INFO - 📂 Loaded progress: 1091 entries remaining, 12 already processed
+2025-09-23 12:48:01,727 - INFO - 🔄 Resuming from batch 2
+2025-09-23 12:48:01,727 - INFO - 🎯 Processing 1091 remaining entries starting from Batch 2
+2025-09-23 12:48:01,727 - INFO - ====== WebDriver manager ======
+2025-09-23 12:48:04,997 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 12:48:05,440 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-23 12:48:05,773 - INFO - Driver [C:\Users\paree\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-23 12:48:07,269 - INFO - ✅ Consent bypass browser setup completed successfully
+2025-09-23 12:48:07,270 - INFO - 🔄 Processing Batch 2, 7 entries
+2025-09-23 12:48:07,270 - INFO - 📋 Processing Entry 1/7: 18530478-7dee-4046-8abc-4cbfb511d935
+2025-09-23 12:48:07,270 - INFO - 🔍 Processing 8 evidence URLs for entry 18530478-7dee-4046-8abc-4cbfb511d935
+2025-09-23 12:48:07,270 - INFO - 📄 Processing evidence 1/8: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1a3Z5WXB1d2lrZDlPaEFUclFybXNNX0JXMFlXR2lmVUNvRjBDdUtoN3BpN2lkOXNSaXYxVmJidmp3NTE2OTFWTWNHQi1CQm5vOVZYY2FhMzRraXBO?oc=5
+2025-09-23 12:48:07,270 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1a3Z5WXB1d2lrZDlPaEFUclFybXNNX0JXMFlXR2lmVUNvRjBDdUtoN3BpN2lkOXNSaXYxVmJidmp3NTE2OTFWTWNHQi1CQm5vOVZYY2FhMzRraXBO?oc=5 (Attempt 1/3)
+2025-09-23 12:48:10,789 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 5 indicators: ['Accept all', 'Reject all', 'Privacy settings', 'Terms of Service', 'Continue to Google']
+2025-09-23 12:48:10,790 - INFO - 🚨 Consent page detected, attempting to bypass...
+2025-09-23 12:48:10,790 - INFO - 🎯 Attempting to handle consent page...
+2025-09-23 12:48:25,046 - INFO - 🎯 Clicking reject button with selector: button[aria-label*='Reject']
+2025-09-23 12:48:27,455 - INFO - ✅ Successfully handled consent page, waiting for redirect...
+2025-09-23 12:48:32,418 - INFO - 🎉 Successfully bypassed consent page!
+2025-09-23 12:49:01,198 - INFO - ✅ Successfully extracted content (64619 chars)
+2025-09-23 12:49:01,199 - INFO - ✅ Successfully extracted 64619 characters
+2025-09-23 12:49:03,476 - INFO - 📄 Processing evidence 2/8: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV85TzVEdmM1ZVFLUVNqUWZlbFFSYVRiOWI4TTd2aW04dW42SFdIcFZNMEdLOEE5QVVnMXA1RGh2c1k5dGxLaDRNaUhzR2gybFB2MFlxR1gxdU41b0FNdnE4T3JDcm1lVGdSQkpmMU93ckY5RV9yYzM1a3NLVDZtbWpQT01GUnVSNGhQNXZsLXVDWU1UMVhHSUgtYXQ0XzRiTl9qOE16emc4YWdLd2lkaXI5NTZZelNlQ0JUbDVBb28?oc=5
+2025-09-23 12:49:03,477 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV85TzVEdmM1ZVFLUVNqUWZlbFFSYVRiOWI4TTd2aW04dW42SFdIcFZNMEdLOEE5QVVnMXA1RGh2c1k5dGxLaDRNaUhzR2gybFB2MFlxR1gxdU41b0FNdnE4T3JDcm1lVGdSQkpmMU93ckY5RV9yYzM1a3NLVDZtbWpQT01GUnVSNGhQNXZsLXVDWU1UMVhHSUgtYXQ0XzRiTl9qOE16emc4YWdLd2lkaXI5NTZZelNlQ0JUbDVBb28?oc=5 (Attempt 1/3)
+2025-09-23 12:49:06,653 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 4 indicators: ['GDPR', 'cookie policy', 'privacy notice', 'Terms of Service']
+2025-09-23 12:49:06,654 - INFO - 🚨 Consent page detected, attempting to bypass...
+2025-09-23 12:49:06,654 - INFO - 🎯 Attempting to handle consent page...
+2025-09-23 12:49:39,159 - WARNING - ⚠️ Could not find reject button on consent page
+2025-09-23 12:49:39,160 - WARNING - ⚠️ Failed to handle consent page
+2025-09-23 12:49:39,160 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV85TzVEdmM1ZVFLUVNqUWZlbFFSYVRiOWI4TTd2aW04dW42SFdIcFZNMEdLOEE5QVVnMXA1RGh2c1k5dGxLaDRNaUhzR2gybFB2MFlxR1gxdU41b0FNdnE4T3JDcm1lVGdSQkpmMU93ckY5RV9yYzM1a3NLVDZtbWpQT01GUnVSNGhQNXZsLXVDWU1UMVhHSUgtYXQ0XzRiTl9qOE16emc4YWdLd2lkaXI5NTZZelNlQ0JUbDVBb28?oc=5 (Attempt 2/3)
+2025-09-23 12:49:42,246 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 4 indicators: ['GDPR', 'cookie policy', 'privacy notice', 'Terms of Service']
+2025-09-23 12:49:42,247 - INFO - 🚨 Consent page detected, attempting to bypass...
+2025-09-23 12:49:42,247 - INFO - 🎯 Attempting to handle consent page...
+2025-09-23 12:50:14,821 - WARNING - ⚠️ Could not find reject button on consent page
+2025-09-23 12:50:14,821 - WARNING - ⚠️ Failed to handle consent page
+2025-09-23 12:50:14,821 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUV85TzVEdmM1ZVFLUVNqUWZlbFFSYVRiOWI4TTd2aW04dW42SFdIcFZNMEdLOEE5QVVnMXA1RGh2c1k5dGxLaDRNaUhzR2gybFB2MFlxR1gxdU41b0FNdnE4T3JDcm1lVGdSQkpmMU93ckY5RV9yYzM1a3NLVDZtbWpQT01GUnVSNGhQNXZsLXVDWU1UMVhHSUgtYXQ0XzRiTl9qOE16emc4YWdLd2lkaXI5NTZZelNlQ0JUbDVBb28?oc=5 (Attempt 3/3)
+2025-09-23 12:50:17,601 - WARNING - 🚨 CONSENT PAGE DETECTED: Found 4 indicators: ['GDPR', 'cookie policy', 'privacy notice', 'Terms of Service']
+2025-09-23 12:50:17,601 - INFO - 🚨 Consent page detected, attempting to bypass...
+2025-09-23 12:50:17,601 - INFO - 🎯 Attempting to handle consent page...
+2025-09-23 12:50:50,199 - WARNING - ⚠️ Could not find reject button on consent page
+2025-09-23 12:50:50,200 - WARNING - ⚠️ Failed to handle consent page
+2025-09-23 12:50:50,200 - WARNING - ❌ Failed to extract content: Could not handle consent page
+2025-09-23 12:50:51,595 - INFO - 📄 Processing evidence 3/8: https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVjdrd1ZwbWNNWFVoQnVBbHlyVm5KdHllWk9GSVBKemlrVjNXMDJJQy1MSjVTeUhIRk1uYVhqOTN5b0RXeHBWazF4bFFkQ1dITUJOLXFkOWNwakJXTzlKZzV1Rm5YMjNlWTBVZVRB?oc=5
+2025-09-23 12:50:51,596 - INFO - 🌐 Extracting content from: https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVjdrd1ZwbWNNWFVoQnVBbHlyVm5KdHllWk9GSVBKemlrVjNXMDJJQy1MSjVTeUhIRk1uYVhqOTN5b0RXeHBWazF4bFFkQ1dITUJOLXFkOWNwakJXTzlKZzV1Rm5YMjNlWTBVZVRB?oc=5 (Attempt 1/3)
+2025-09-23 12:50:53,480 - INFO - ⏹️ Extraction interrupted by user
+2025-09-23 12:50:53,690 - INFO - 💾 Progress saved: 1084 entries remaining
+2025-09-23 12:50:57,772 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000275C1F55A90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/efd1d68b75f472af01246aa89abff3c5
+2025-09-23 12:51:01,891 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000275BE0E6210>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/efd1d68b75f472af01246aa89abff3c5
+2025-09-23 12:51:05,989 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000275C1F25E50>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/efd1d68b75f472af01246aa89abff3c5
+2025-09-23 12:51:10,078 - INFO - 🔧 Browser closed successfully
+2025-09-23 12:51:10,079 - INFO - 🔧 Cleanup completed
